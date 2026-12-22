@@ -1,1 +1,2192 @@
-{"updatedAt": null, "items": []}
+{
+  "updatedAt": "2026-12-22T08:02:08.663Z",
+  "feedFailures": 0,
+  "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
+      "title": "네덜란드, 설탕 함유량 비례 차등 세율 도입…유럽 설탕세 정밀화 흐름 선도 - 유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-12-19T20:28:39.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "네덜란드, 설탕 함유량 비례 차등 세율 도입…유럽 설탕세 정밀화 흐름 선도 &nbsp;&nbsp; 유스연합",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13cDdLcnhjSjByVHBvb25oX1NmYUpMVkJPTGE1aVk2VVJsN2pVNlhaRm5POU9YRlVkaC1MNTNXTUtJOVVWZDBRU3d3?oc=5",
+      "title": "설탕 함유량 비례 차등 과세…네덜란드, 가공식품 전반 설탕세 개편 추진 - 얼리어답터뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13cDdLcnhjSjByVHBvb25oX1NmYUpMVkJPTGE1aVk2VVJsN2pVNlhaRm5POU9YRlVkaC1MNTNXTUtJOVVWZDBRU3d3?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-12-18T20:23:52.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕 함유량 비례 차등 과세…네덜란드, 가공식품 전반 설탕세 개편 추진 &nbsp;&nbsp; 얼리어답터뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14NjNnUjhNeEhRMFdwc2pWR2ZodDhSQ3haSlF4WC1PVTEtaFpuS2VTOU0xYzJyMmtpUzExMEI0cTFOT25sWXhBT3lRQWVoRGVjNThJVzdWUGVaSWxNS3N6Wm5hUy1pUUtTakwwSHRR?oc=5",
+      "title": "초콜릿·과자·시리얼까지… ‘초가공식품’ 규제하면 벌어질 일 [분석+] - 더스쿠프",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14NjNnUjhNeEhRMFdwc2pWR2ZodDhSQ3haSlF4WC1PVTEtaFpuS2VTOU0xYzJyMmtpUzExMEI0cTFOT25sWXhBT3lRQWVoRGVjNThJVzdWUGVaSWxNS3N6Wm5hUy1pUUtTakwwSHRR?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-11T04:55:29.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "초콜릿·과자·시리얼까지… ‘초가공식품’ 규제하면 벌어질 일 [분석+] &nbsp;&nbsp; 더스쿠프",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxTFBNZVA2MERYYk41anhnQi1kWkw4MnRYWHVLOGItNFlYYU1HX2wxbmxWTDlLeHBUcHZ0U3ZFRVM1Zk4tQ1NTSVNBa0dNeTgwUFB6dW5pQkVfNi00RkNDNnUydFltSHgxNW52dkNOMA?oc=5",
+      "title": "미국 연방정부 ‘초가공식품’ 첫 정의 초안 공개…‘사용 원료’로 판별 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxTFBNZVA2MERYYk41anhnQi1kWkw4MnRYWHVLOGItNFlYYU1HX2wxbmxWTDlLeHBUcHZ0U3ZFRVM1Zk4tQ1NTSVNBa0dNeTgwUFB6dW5pQkVfNi00RkNDNnUydFltSHgxNW52dkNOMA?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-11T00:48:27.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "미국 연방정부 ‘초가공식품’ 첫 정의 초안 공개…‘사용 원료’로 판별 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15bHk1QU1OSWlSNUEyWnFxT0xfQnozcUJBSmZCVVNNS3cyWnBQYU5QRmw2S1diWWxZSmNmYTNBUUI5NTJPVnE0blExT25Kdw?oc=5",
+      "title": "대통령이 쏘아올린 ‘설탕세’… 내년엔 콜라값 오를까 - www.dt.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15bHk1QU1OSWlSNUEyWnFxT0xfQnozcUJBSmZCVVNNS3cyWnBQYU5QRmw2S1diWWxZSmNmYTNBUUI5NTJPVnE0blExT25Kdw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-12-07T05:36:28.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "대통령이 쏘아올린 ‘설탕세’… 내년엔 콜라값 오를까 &nbsp;&nbsp; www.dt.co.kr",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NQkxwZkxlWGRLNFRrelA1aEdrTl9iVnphQ2VUaTNuYjJCcWRZNWtJV0NiaTdfQ0xOaVMxcHBUdy1vX185alRwY1dYclVObXE4NjR2OFI2Yi1vUDhxU0xwQ1ZqamUwTWlSRGR1Rg?oc=5",
+      "title": "미국도 GMO 표시 확대 움직임…식용유·전분·당류 사용 식품 수출기업 ‘촉각’ - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NQkxwZkxlWGRLNFRrelA1aEdrTl9iVnphQ2VUaTNuYjJCcWRZNWtJV0NiaTdfQ0xOaVMxcHBUdy1vX185alRwY1dYclVObXE4NjR2OFI2Yi1vUDhxU0xwQ1ZqamUwTWlSRGR1Rg?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-04T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "미국도 GMO 표시 확대 움직임…식용유·전분·당류 사용 식품 수출기업 ‘촉각’ &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fXzhHb0lQZl8tRE8ycHp2WTE0cWtyeWwteFVKNnNkZUlyd0VvQ1VwQnlyQ2NPem55OVNodkRaSzN4N0lfaWFscDNzWnlnUjNXaGFLaWFkeGZoTjA?oc=5",
+      "title": "비만약에 줄어든 장바구니, 초가공식품 규제까지 “美 식품업계 이중고” - The Economy Korea",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fXzhHb0lQZl8tRE8ycHp2WTE0cWtyeWwteFVKNnNkZUlyd0VvQ1VwQnlyQ2NPem55OVNodkRaSzN4N0lfaWFscDNzWnlnUjNXaGFLaWFkeGZoTjA?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-04T07:44:42.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "비만약에 줄어든 장바구니, 초가공식품 규제까지 “美 식품업계 이중고” &nbsp;&nbsp; The Economy Korea",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYXQwMmVwb2NJQ1FzeVpsVzdudkprTTFrRnk4UFhoY0FtTmpmaGJDa24xaWNwS1VvYkdqaHc4NERjUzh3R2NPSmQtbHBkekhQaTFEVWt0NWJJOXlMVlcxM0g0WlFRNDFjV1E?oc=5",
+      "title": "미국, 초가공식품 첫 정의…향후 규제 시 업계 지각 변동 예상 - SBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYXQwMmVwb2NJQ1FzeVpsVzdudkprTTFrRnk4UFhoY0FtTmpmaGJDa24xaWNwS1VvYkdqaHc4NERjUzh3R2NPSmQtbHBkekhQaTFEVWt0NWJJOXlMVlcxM0g0WlFRNDFjV1E?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-03T08:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "미국, 초가공식품 첫 정의…향후 규제 시 업계 지각 변동 예상 &nbsp;&nbsp; SBS 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yODBWN3VtdHUwZXNQVWV2dGowQllGbEFHNlktZnNNRWpTZm82dTNQSVFqa0FkclFBeWdoTGRXWjlIQ2dtSnRGWllUcVJpb3c1TmNKQUp3bjctNnPSAWBBVV95cUxPR0owQ0tvaVZWcUgwanBLU1Zkbk9iQ2VRYW02bmdseE9PZ0M0UGxYb0U1NkU0eHlSS2ltbVo1cl9wQmo3M2hYdUZlbUpmSERnbF9vbWd5M2M5WnBzbVBxY2E?oc=5",
+      "title": "미국, 초가공식품 첫 정의…향후 규제시 업계 지각변동 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yODBWN3VtdHUwZXNQVWV2dGowQllGbEFHNlktZnNNRWpTZm82dTNQSVFqa0FkclFBeWdoTGRXWjlIQ2dtSnRGWllUcVJpb3c1TmNKQUp3bjctNnPSAWBBVV95cUxPR0owQ0tvaVZWcUgwanBLU1Zkbk9iQ2VRYW02bmdseE9PZ0M0UGxYb0U1NkU0eHlSS2ltbVo1cl9wQmo3M2hYdUZlbUpmSERnbF9vbWd5M2M5WnBzbVBxY2E?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-03T08:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "미국, 초가공식품 첫 정의…향후 규제시 업계 지각변동 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43NmIyMWg2ZjVVcncteGFTcHE3QjFKMEdHUFlmTncyMVR5THU4dmJmdTN5V1cyaFMtRFBBaG0yc3E5VUIwa2MtZVVQS0R2eWJyaTFfVjQxV05ZeklqSmJEbFRMTWdXazg?oc=5",
+      "title": "美, 초가공식품 첫 정의…규제 시 업계 지각변동 예상 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43NmIyMWg2ZjVVcncteGFTcHE3QjFKMEdHUFlmTncyMVR5THU4dmJmdTN5V1cyaFMtRFBBaG0yc3E5VUIwa2MtZVVQS0R2eWJyaTFfVjQxV05ZeklqSmJEbFRMTWdXazg?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-03T06:04:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "美, 초가공식품 첫 정의…규제 시 업계 지각변동 예상 &nbsp;&nbsp; 연합뉴스TV",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xZ3U3d1VwcDBaaGdrcExhZHpWNHFrSy1ucl9Jak8wNFl5OWViZjBRX0E2Q05ENkUyVjFSOG1nMDlaYkliY1U0M3lHeUh0Q2RQa0tDOEx5MHhwbFRfS04tazZQcFBmRnZ4Wlhr?oc=5",
+      "title": "설탕세 도입 반대 44.3%·찬성 29.7%…소비자 부담 증가 우려 - 프레시안",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xZ3U3d1VwcDBaaGdrcExhZHpWNHFrSy1ucl9Jak8wNFl5OWViZjBRX0E2Q05ENkUyVjFSOG1nMDlaYkliY1U0M3lHeUh0Q2RQa0tDOEx5MHhwbFRfS04tazZQcFBmRnZ4Wlhr?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-11-26T01:49:08.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 도입 반대 44.3%·찬성 29.7%…소비자 부담 증가 우려 &nbsp;&nbsp; 프레시안",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5neGYyNzJUWFRuWlVKLVdTYVREY1QwRm5pem41Y3UteXlucWFENmFqYTJRYWJjUkFtc083RGdEdDNFNzItTWgxUVR4cF8zWlUxOVpodTdpeFRSWnV1cGZRODVYXzRnQko3?oc=5",
+      "title": "설탕세 반대 44.3%…국민 77.1% “가격 부담 소비자 전가” - 한국NGO신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5neGYyNzJUWFRuWlVKLVdTYVREY1QwRm5pem41Y3UteXlucWFENmFqYTJRYWJjUkFtc083RGdEdDNFNzItTWgxUVR4cF8zWlUxOVpodTdpeFRSWnV1cGZRODVYXzRnQko3?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-11-25T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 반대 44.3%…국민 77.1% “가격 부담 소비자 전가” &nbsp;&nbsp; 한국NGO신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJZTZDWS1WNWNXQjlvVDFnU0dIOWdXWldTSDc5TmVqdW4wMlhvYVY0RnpLUC1EYTVFaU9tbFlWaXgzT2tZOXJqY0tFRE9QQmR6NnI5YkpUdUdrYmFMVUpUcWlyY3o?oc=5",
+      "title": "설탕세 도입 찬성 29.7%에 그쳐…\"부담, 결국 소비자에게 전가될 것\" - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJZTZDWS1WNWNXQjlvVDFnU0dIOWdXWldTSDc5TmVqdW4wMlhvYVY0RnpLUC1EYTVFaU9tbFlWaXgzT2tZOXJqY0tFRE9QQmR6NnI5YkpUdUdrYmFMVUpUcWlyY3o?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-11-25T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 도입 찬성 29.7%에 그쳐…\"부담, 결국 소비자에게 전가될 것\" &nbsp;&nbsp; 뉴스1",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNHFXLTdJVk8ySllqeWRSOHhGRTlITk16cUlhQWYtb002S1JhcFdOa2FkR2pzVHA0YmlFZGQ2QUVudUZBc3lxWGdMNHNwbVlMRlRSNm9sRmxDUi05N29FSzBieFJaYjZLWHU1M0ZHUQ?oc=5",
+      "title": "“담배처럼 규제하라” 미국 강타한 초가공식품 소송전-제이 리(Jay Lee)의 미국 통신(184) - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uNHFXLTdJVk8ySllqeWRSOHhGRTlITk16cUlhQWYtb002S1JhcFdOa2FkR2pzVHA0YmlFZGQ2QUVudUZBc3lxWGdMNHNwbVlMRlRSNm9sRmxDUi05N29FSzBieFJaYjZLWHU1M0ZHUQ?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-11-24T08:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "“담배처럼 규제하라” 미국 강타한 초가공식품 소송전-제이 리(Jay Lee)의 미국 통신(184) &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRVE8xQW9NZGd0T2ZmOFR1aE8yTkJQY0JyMGRQck1tWDZQeDhLX2Z6aVVGOExXUG9McldsQ2x1aUdWYmxIa2hrSk1IX0d6OWlMMjFSVnNCSi11TWo2dFFOVjhPOA?oc=5",
+      "title": "[속보] 독일 연립정부 “설탕세 도입 2028년으로 연기” - 조세금융신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRVE8xQW9NZGd0T2ZmOFR1aE8yTkJQY0JyMGRQck1tWDZQeDhLX2Z6aVVGOExXUG9McldsQ2x1aUdWYmxIa2hrSk1IX0d6OWlMMjFSVnNCSi11TWo2dFFOVjhPOA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-11-12T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[속보] 독일 연립정부 “설탕세 도입 2028년으로 연기” &nbsp;&nbsp; 조세금융신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcHhWX3ZBZjJ2VUM0M0d0VDRZVU5QVkNyZFZ0T0xnTFVnbmpMZXhub0E3ZGplN3F2ejlTNjFIQjUxeTV3NVJtX3ZNN2lpbmhuTXFhT21Xa3dwTTE0SmVoUmV2eVM?oc=5",
+      "title": "한 캔에 카페인 100mg\"…美 심정지 신고 11배, 청소년 보호 대책 시급 - https://www.ppss.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OcHhWX3ZBZjJ2VUM0M0d0VDRZVU5QVkNyZFZ0T0xnTFVnbmpMZXhub0E3ZGplN3F2ejlTNjFIQjUxeTV3NVJtX3ZNN2lpbmhuTXFhT21Xa3dwTTE0SmVoUmV2eVM?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-11-04T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "한 캔에 카페인 100mg\"…美 심정지 신고 11배, 청소년 보호 대책 시급 &nbsp;&nbsp; https://www.ppss.kr/",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWEpRLU13aUVYNjNJMDctZW1TeEJzQ3prM2k2Nkc5YktoYTdGYnAxSS0tWlVaRXBPV0lZYVdGY25uclpqQ2hFemtKS0VVNlR6eHVHY0s1OU9mcGtkQnVoZUdwRXVYUQ?oc=5",
+      "title": "[뉴컬웰니스] 카페인 뺐더니 콜레스테롤 쑥… 디카페인 숨은 덫' - 뉴스컬처",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWEpRLU13aUVYNjNJMDctZW1TeEJzQ3prM2k2Nkc5YktoYTdGYnAxSS0tWlVaRXBPV0lZYVdGY25uclpqQ2hFemtKS0VVNlR6eHVHY0s1OU9mcGtkQnVoZUdwRXVYUQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-27T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[뉴컬웰니스] 카페인 뺐더니 콜레스테롤 쑥… 디카페인 숨은 덫' &nbsp;&nbsp; 뉴스컬처",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkM5bUpSdERZTDNjWklCZmJyUktVSG9XckNQcFJ0YUpwdTRBaEFaQmxuZy1MUE1MclVoNjhocDl1UXZRXy03VkJMakNUcHIwX3lIUHJTSVFkeVN5djVobVZpeDFLc19Nd25QWlRQWDd2X3M3ZGFESWo4bkVQSGFTVHVIYmpBOGQzSElIVE9LU2k?oc=5",
+      "title": "10명 중 7명 “설탕부담금 찬성”…‘제로 음료’ 설탕세 부과는 20·30대 과반 반대 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkM5bUpSdERZTDNjWklCZmJyUktVSG9XckNQcFJ0YUpwdTRBaEFaQmxuZy1MUE1MclVoNjhocDl1UXZRXy03VkJMakNUcHIwX3lIUHJTSVFkeVN5djVobVZpeDFLc19Nd25QWlRQWDd2X3M3ZGFESWo4bkVQSGFTVHVIYmpBOGQzSElIVE9LU2k?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-27T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "10명 중 7명 “설탕부담금 찬성”…‘제로 음료’ 설탕세 부과는 20·30대 과반 반대 &nbsp;&nbsp; 조선일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBT0xzRWtRX2xRVHdSa2xXbEJBWjFfblFXNlZvN3I3Ri1BTjhHQ1lTNXNmZzQ1ZGVVRVZyTlVSNjNTSG9Yb01wTXZFblBGbW82MF9hRDdXY2JUT2FEWlVaVlRQd2lObXfSAWtBVV95cUxNTVNhckEwenpUb2UzbHdlajJrR3BBMFZvNGQwNklpUnVfYzZyd2htZHdfTDluSEpTbkN5VlloRmFnSW02LVQySHNZUGNEekE3WUtRLXhRQTJRa18tY2Z4WldKb0NlZVJ2aUtldw?oc=5",
+      "title": "콜라 '천원' 더 주고 먹어야 하나?…유통업계, '설탕세' 공포 - SR타임스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBT0xzRWtRX2xRVHdSa2xXbEJBWjFfblFXNlZvN3I3Ri1BTjhHQ1lTNXNmZzQ1ZGVVRVZyTlVSNjNTSG9Yb01wTXZFblBGbW82MF9hRDdXY2JUT2FEWlVaVlRQd2lObXfSAWtBVV95cUxNTVNhckEwenpUb2UzbHdlajJrR3BBMFZvNGQwNklpUnVfYzZyd2htZHdfTDluSEpTbkN5VlloRmFnSW02LVQySHNZUGNEekE3WUtRLXhRQTJRa18tY2Z4WldKb0NlZVJ2aUtldw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-26T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "콜라 '천원' 더 주고 먹어야 하나?…유통업계, '설탕세' 공포 &nbsp;&nbsp; SR타임스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoSVVEekZKOTh5LTNuVDVBS3BkTTg0TDB3cExzM3JhZEhzZWg1RTJmdFdMUXVJdkdWSDVaUUhGWkFTSV83TmxqYVJCOTZvOHh3Smd3WVQ4WXlMNFBISE5TTkRLTC01dE9pVnQ3a2dn?oc=5",
+      "title": "설탕세(Sugar tax), 국민 건강인가? 새로운 세금의 명분인가? - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoSVVEekZKOTh5LTNuVDVBS3BkTTg0TDB3cExzM3JhZEhzZWg1RTJmdFdMUXVJdkdWSDVaUUhGWkFTSV83TmxqYVJCOTZvOHh3Smd3WVQ4WXlMNFBISE5TTkRLTC01dE9pVnQ3a2dn?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-26T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세(Sugar tax), 국민 건강인가? 새로운 세금의 명분인가? &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ocEVjRXhXZEZUYWNsWXA4U2gwaDhqOW5Objk0QnZTTEpIVVNFUmxvTUludkdQQno2dXJNQkRTUnhmRVk4T2FXeEJReEhfWHhaWGFHa2x5R2UzaU5VSVBSekdDYW5PNmM?oc=5",
+      "title": "초가공식품 규제 확산…식품업계, 제품 설계 변화 압박 커진다 - 한국식품의약신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ocEVjRXhXZEZUYWNsWXA4U2gwaDhqOW5Objk0QnZTTEpIVVNFUmxvTUludkdQQno2dXJNQkRTUnhmRVk4T2FXeEJReEhfWHhaWGFHa2x5R2UzaU5VSVBSekdDYW5PNmM?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-10-26T07:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "초가공식품 규제 확산…식품업계, 제품 설계 변화 압박 커진다 &nbsp;&nbsp; 한국식품의약신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuWW5Tb3VIOW1JX3ZFdDVZRER6VDlpMUc1Z0I1RXp5TGZPLUpCanlFRlpzeEltZU9XRUR4Z2EzUUdPbk5aTUE0NktRcnl4MFZCLU9mWkg3RzQ2S0w5b0FMcEdRUXZSaUtINjBFWHlEYXZjOE5zdkY2V0ZMUdIBgAFBVV95cUxOOHZHZlk5RlkzcThKbTVHNGVWNG1KVGJ6VnRwdjB5Z2lpVlAtemUwV0prYU1RUnZtQkVobmJxMG1YQmJjb3FaaXFHeUp4bmtVVEp6dU5fNzNrOGFoanJQQW9selVJMzExS0Y0NW94dmthZDdsRWtJSlBjYlFjT0dYMA?oc=5",
+      "title": "소아과 의사들도 나섰지만 … '설탕세' 도입까진 가시밭길 - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuWW5Tb3VIOW1JX3ZFdDVZRER6VDlpMUc1Z0I1RXp5TGZPLUpCanlFRlpzeEltZU9XRUR4Z2EzUUdPbk5aTUE0NktRcnl4MFZCLU9mWkg3RzQ2S0w5b0FMcEdRUXZSaUtINjBFWHlEYXZjOE5zdkY2V0ZMUdIBgAFBVV95cUxOOHZHZlk5RlkzcThKbTVHNGVWNG1KVGJ6VnRwdjB5Z2lpVlAtemUwV0prYU1RUnZtQkVobmJxMG1YQmJjb3FaaXFHeUp4bmtVVEp6dU5fNzNrOGFoanJQQW9selVJMzExS0Y0NW94dmthZDdsRWtJSlBjYlFjT0dYMA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-23T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "소아과 의사들도 나섰지만 … '설탕세' 도입까진 가시밭길 &nbsp;&nbsp; 뉴데일리 경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwYmZRUWR1UHRnc0VNaUROUHVvNHpFbTU1TFlfMEIzX2sxSmgyRDNEQWNDeWc2VmdEeDdmSWh4SkJZSUNrUFdCZHUwMHRZdjZ3eU9KMkdONWN2dGktNXJpb2F0UFliZTRjZlZJN2RR?oc=5",
+      "title": "설탕 들어가면 전부 과세?…프랑스 ‘설탕세’ 확대에 업계 반발 - 아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwYmZRUWR1UHRnc0VNaUROUHVvNHpFbTU1TFlfMEIzX2sxSmgyRDNEQWNDeWc2VmdEeDdmSWh4SkJZSUNrUFdCZHUwMHRZdjZ3eU9KMkdONWN2dGktNXJpb2F0UFliZTRjZlZJN2RR?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-22T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕 들어가면 전부 과세?…프랑스 ‘설탕세’ 확대에 업계 반발 &nbsp;&nbsp; 아시아투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2QnhCbG1ocmUyY0RiaVZ4UFFPY2dfNkR0c0FBUmdTU1VUWG9STzN5ODY4SnRNbnhlN0pkQ1Jzajk2Zno2WklCZHpvVUR1STZRWGc?oc=5",
+      "title": "소아청소년과학회, '설탕세' 도입 논의 촉구…\"어린이 건강 위한 정책 필요\" - MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2QnhCbG1ocmUyY0RiaVZ4UFFPY2dfNkR0c0FBUmdTU1VUWG9STzN5ODY4SnRNbnhlN0pkQ1Jzajk2Zno2WklCZHpvVUR1STZRWGc?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-21T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "소아청소년과학회, '설탕세' 도입 논의 촉구…\"어린이 건강 위한 정책 필요\" &nbsp;&nbsp; MEDI:GATE NEWS",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84bG41QVB3ckpnQ1dqNDcwMEZOMlFQOVpGVU9Uclh6UWZMNEdYdjU0MFJvbG5JNnJLQU9KdkhPMi05a2c0TktfOFZRUk1BRGw5VFBGRzl1Tk1lc1JzcGlNbk5jU3lhaGR6LXBGamJB?oc=5",
+      "title": "[유통 국감 리포트⑨] 복지위 김윤, 학원가·편의점 고카페인 음료 규제 공백 질타…식약처장도 법 개정 공감 - 폴리뉴스 Polinews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84bG41QVB3ckpnQ1dqNDcwMEZOMlFQOVpGVU9Uclh6UWZMNEdYdjU0MFJvbG5JNnJLQU9KdkhPMi05a2c0TktfOFZRUk1BRGw5VFBGRzl1Tk1lc1JzcGlNbk5jU3lhaGR6LXBGamJB?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-19T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[유통 국감 리포트⑨] 복지위 김윤, 학원가·편의점 고카페인 음료 규제 공백 질타…식약처장도 법 개정 공감 &nbsp;&nbsp; 폴리뉴스 Polinews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cc0JmY3pITmF0UEdKcVNQUkZJWVE4dEtuLUszaDlqN2s4QkR5S2ZzX3hCdFlaVVpmWUtkVWNMU0VNcjd2dnJobXFnb2dqVk9FUFpaejFXdDZlWnfSAWBBVV95cUxONUwzUWJTT0xaMWw0Z19HYU9oNms0S0lrUUlmOFFHUzk1bnpmUElYVWVsSjdXTmlZSERxUkZCUDY4TDJQX1RDRWZibGp0LV9KSW5QWndGR0x1amk0d1BqbXM?oc=5",
+      "title": "담뱃세·설탕세…독일, 재정적자 메꾸려 잇따라 증세 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Cc0JmY3pITmF0UEdKcVNQUkZJWVE4dEtuLUszaDlqN2s4QkR5S2ZzX3hCdFlaVVpmWUtkVWNMU0VNcjd2dnJobXFnb2dqVk9FUFpaejFXdDZlWnfSAWBBVV95cUxONUwzUWJTT0xaMWw0Z19HYU9oNms0S0lrUUlmOFFHUzk1bnpmUElYVWVsSjdXTmlZSERxUkZCUDY4TDJQX1RDRWZibGp0LV9KSW5QWndGR0x1amk0d1BqbXM?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-17T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "담뱃세·설탕세…독일, 재정적자 메꾸려 잇따라 증세 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIMTE4dXlCRTFhT2dUUzdYN2xkc2oxTkFISW56NVZXTF9qeEo0UlBnSjNMbXZLb1BLZHE5VXN0cVdYY2dwMXlpbmh2NWxaZEQ0ZV9rYkhwd0dfeEFBOGdZM2hZLUgwNkRCbjFvdWlR?oc=5",
+      "title": "독일 내각이 설탕세를 두 단계로 줄여 의결했습니다, 소규모 음료업체는 대부분 면제 - 캐어유 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIMTE4dXlCRTFhT2dUUzdYN2xkc2oxTkFISW56NVZXTF9qeEo0UlBnSjNMbXZLb1BLZHE5VXN0cVdYY2dwMXlpbmh2NWxaZEQ0ZV9rYkhwd0dfeEFBOGdZM2hZLUgwNkRCbjFvdWlR?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-16T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "독일 내각이 설탕세를 두 단계로 줄여 의결했습니다, 소규모 음료업체는 대부분 면제 &nbsp;&nbsp; 캐어유 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1VnbUVPRlh2a3IwSXFxT18wNFZ6dl80dGxJVFQ0VEVSU3ZEdl9hTTUtTkpVSktCNjk1eWRmaEE1MWVtZzBEcFVUd3Rybjc1TGlWRjA3d29wRnNiSjNQeWtIajFLM2RfSE0wTTducFlrTTVQczBkNzJxVkFxMFNYeFYwdVpmc3E3WmFoa0pQMWJDY3RYYUNEOGp5WXhaMWxGbkRfT1EzUURHRzZNVW9femxfZjRCNjE1X2ZPcXAwLTU4eEw4X1k3S2ZsTnR0ZDZ1V3pXVFlaVHVoSy00XzJ2UTRPSkRfQTVlOFpFdjFzNnpnR0llQ0pSaHlGelhuN1Znbjg2bjJLdUxKOVUxZlhJUks4c1EzeTdiZHFVRm80bHhkak0?oc=5",
+      "title": "청소년 '고카페인 규제' 다시 도마에…판매제한 실효성 시험대 - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU1VnbUVPRlh2a3IwSXFxT18wNFZ6dl80dGxJVFQ0VEVSU3ZEdl9hTTUtTkpVSktCNjk1eWRmaEE1MWVtZzBEcFVUd3Rybjc1TGlWRjA3d29wRnNiSjNQeWtIajFLM2RfSE0wTTducFlrTTVQczBkNzJxVkFxMFNYeFYwdVpmc3E3WmFoa0pQMWJDY3RYYUNEOGp5WXhaMWxGbkRfT1EzUURHRzZNVW9femxfZjRCNjE1X2ZPcXAwLTU4eEw4X1k3S2ZsTnR0ZDZ1V3pXVFlaVHVoSy00XzJ2UTRPSkRfQTVlOFpFdjFzNnpnR0llQ0pSaHlGelhuN1Znbjg2bjJLdUxKOVUxZlhJUks4c1EzeTdiZHFVRm80bHhkak0?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-15T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "청소년 '고카페인 규제' 다시 도마에…판매제한 실효성 시험대 &nbsp;&nbsp; 데일리안",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2cmN2WUFxc3RYT21Pa3lQSllTSHBUbVFJdHJ4OGJvQ28xQTFJWlVUM043a2E0YjhJb0JuR3hJYmc3eDdtTVA5WXNWdGtnd04taXZONUdUaUJBVWg4QUQtZkNaTjZJUmxPUG83UHpjdw?oc=5",
+      "title": "고카페인 음료 규제 시동… PC방 효자 메뉴 얼박사·몬스터 어쩌나 - 아이러브PC방",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2cmN2WUFxc3RYT21Pa3lQSllTSHBUbVFJdHJ4OGJvQ28xQTFJWlVUM043a2E0YjhJb0JuR3hJYmc3eDdtTVA5WXNWdGtnd04taXZONUdUaUJBVWg4QUQtZkNaTjZJUmxPUG83UHpjdw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-15T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "고카페인 음료 규제 시동… PC방 효자 메뉴 얼박사·몬스터 어쩌나 &nbsp;&nbsp; 아이러브PC방",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mRnFrclVTTWJkZzhnbEU0Qnk3NVVwazZCZFNQOHhBZTRKbVMtZlNNenZLc1BTTGttWld0TVBBdU04d0EtdjJFWHl1ek5BSUlTWHNEQlE0LVhCcjRUQ1NXZTlDM3J3eVJhSFRFUU1kYw?oc=5",
+      "title": "이수진 의원, 통조림 캔 BPA·식품 포장재 PFAS 유해물질 실태조사 및 안전기준 강화 촉구 - 월드장애인사랑뉴스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mRnFrclVTTWJkZzhnbEU0Qnk3NVVwazZCZFNQOHhBZTRKbVMtZlNNenZLc1BTTGttWld0TVBBdU04d0EtdjJFWHl1ek5BSUlTWHNEQlE0LVhCcjRUQ1NXZTlDM3J3eVJhSFRFUU1kYw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-10-15T07:00:00.000Z",
+      "topics": [
+        "PFAS",
+        "BPA"
+      ],
+      "summary": "이수진 의원, 통조림 캔 BPA·식품 포장재 PFAS 유해물질 실태조사 및 안전기준 강화 촉구 &nbsp;&nbsp; 월드장애인사랑뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOajV3VW4xMjh4bk5QN05HU1hCbWs4XzVuQVdXS0NtenhVeTdSYXlzbTgwY1hwMEpWZUFxM1ZmWUxWbFl0MW41aWJSU2J6ckd1Q0FFYzR5dzJlaHo4OXM4czl0bHZlR0cxTGt6V0taXzVOT3k4SzBLX0hRak5ON25uZFlGNXNhTGVTZEh6MXZsUzE?oc=5",
+      "title": "국민 80%가 설탕세 찬성… ‘국가·기업도 국민 건강에 책임’ 인식 확산 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOajV3VW4xMjh4bk5QN05HU1hCbWs4XzVuQVdXS0NtenhVeTdSYXlzbTgwY1hwMEpWZUFxM1ZmWUxWbFl0MW41aWJSU2J6ckd1Q0FFYzR5dzJlaHo4OXM4czl0bHZlR0cxTGt6V0taXzVOT3k4SzBLX0hRak5ON25uZFlGNXNhTGVTZEh6MXZsUzE?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-15T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "국민 80%가 설탕세 찬성… ‘국가·기업도 국민 건강에 책임’ 인식 확산 &nbsp;&nbsp; 조선일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zS2pzdTJkajJRTnhIR0lqamVwVUVFbzRfM1VjQXBHS3lIekdKbWdMOWM4Y0Q5UmJqelVuWFdqNmUzY25DbnQ3NlktWnE3WnpaRjZQRXVXYk12Z0tkX2lGQkt1OA?oc=5",
+      "title": "[속보] 독일 집권 연립정부, 설탕세 도입기준 합의…\"14일 발표\" - 조세금융신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zS2pzdTJkajJRTnhIR0lqamVwVUVFbzRfM1VjQXBHS3lIekdKbWdMOWM4Y0Q5UmJqelVuWFdqNmUzY25DbnQ3NlktWnE3WnpaRjZQRXVXYk12Z0tkX2lGQkt1OA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-14T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[속보] 독일 집권 연립정부, 설탕세 도입기준 합의…\"14일 발표\" &nbsp;&nbsp; 조세금융신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IWkdNN3I0OFB3SDNua0p4OTBTZTNYS0x1ZFZVNXFJNm9NbS1xem1MLUxRRUQxZmVWcmp1NTZHWUxrcml6djR3Z0dqbzl3Z3JkWWhHSkoxWQ?oc=5",
+      "title": "국민 80% 설탕세 찬성…제로음료까지 과세 논란, 독일은 도입 합의 - 부산경남대표방송 KNN 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IWkdNN3I0OFB3SDNua0p4OTBTZTNYS0x1ZFZVNXFJNm9NbS1xem1MLUxRRUQxZmVWcmp1NTZHWUxrcml6djR3Z0dqbzl3Z3JkWWhHSkoxWQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-14T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "국민 80% 설탕세 찬성…제로음료까지 과세 논란, 독일은 도입 합의 &nbsp;&nbsp; 부산경남대표방송 KNN 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qdjd0VEd3bmFidVFWSVZCTkhUMWlvRDVTdktwYmx4cmlxOGdCVmlDcGpnTFFibTRITV9acC1WdFBOZ2I3RVRLbTBvX3N3aU1NWWJrbUhTaGVCQmJ3WHcyQjhR?oc=5",
+      "title": "\"청소년 대상 고카페인 음료 광고 규제 강화 필요\"…식약처장 \"시의적절\" [2026 국감] - 디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Qdjd0VEd3bmFidVFWSVZCTkhUMWlvRDVTdktwYmx4cmlxOGdCVmlDcGpnTFFibTRITV9acC1WdFBOZ2I3RVRLbTBvX3N3aU1NWWJrbUhTaGVCQmJ3WHcyQjhR?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-13T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "\"청소년 대상 고카페인 음료 광고 규제 강화 필요\"…식약처장 \"시의적절\" [2026 국감] &nbsp;&nbsp; 디지털데일리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYklodjRjODJjLUVlWFUyRlFJOFJXdDM3OG9ib2ZnT3NrcElGcnFfUE9yUE9ROExfR0ZKUEV4UG40SVVGbEpOb3FRR0NwUk4yQWFlOWpmUnQ4QVpCcldVTVVZU1g0VVBBY1Q1UDc5MHBBV2IyMUZjakxwbDM5MFNLTHNSNDF4UdIBmgFBVV95cUxQd3YzbGtsSmE1NnpvdHhyaE1WTUJ3VkFocFNyMGJVN2cyUW01dEZYeUhKZFBES1ZiU3hDYlNCRGo4c0NMbDNMNWxJaXJsOVJackpNUFozTjBoQ3BQbEVUXy1YZFpKM09UOUVwS2ZLeWtqX2dWUmFoYzgtYjBKV0U3MTlfRzlUQlBJTmYwM1hIOFR2UHlfdUt2Ul93?oc=5",
+      "title": "식약처장 “청소년 고카페인 음료 규제할 때 됐다” - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYklodjRjODJjLUVlWFUyRlFJOFJXdDM3OG9ib2ZnT3NrcElGcnFfUE9yUE9ROExfR0ZKUEV4UG40SVVGbEpOb3FRR0NwUk4yQWFlOWpmUnQ4QVpCcldVTVVZU1g0VVBBY1Q1UDc5MHBBV2IyMUZjakxwbDM5MFNLTHNSNDF4UdIBmgFBVV95cUxQd3YzbGtsSmE1NnpvdHhyaE1WTUJ3VkFocFNyMGJVN2cyUW01dEZYeUhKZFBES1ZiU3hDYlNCRGo4c0NMbDNMNWxJaXJsOVJackpNUFozTjBoQ3BQbEVUXy1YZFpKM09UOUVwS2ZLeWtqX2dWUmFoYzgtYjBKV0U3MTlfRzlUQlBJTmYwM1hIOFR2UHlfdUt2Ul93?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-13T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "식약처장 “청소년 고카페인 음료 규제할 때 됐다” &nbsp;&nbsp; Chosunbiz",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNFdqWUZZUmV5TUhINGtSY0JtbmNTdU1nWXVid05CTWZfcXdsWWpjZFNHMGlDM1d5SkZuZS1iMThLYlJUTDJBVXA0RVFYRXlrLVJNdlctcGlMa2dVd2VyZDZnYnppRjA5LXZxM2J1VQ?oc=5",
+      "title": "미국발 ‘초가공식품 규제’ 본격화…K-푸드 대응 서둘러야 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PNFdqWUZZUmV5TUhINGtSY0JtbmNTdU1nWXVid05CTWZfcXdsWWpjZFNHMGlDM1d5SkZuZS1iMThLYlJUTDJBVXA0RVFYRXlrLVJNdlctcGlMa2dVd2VyZDZnYnppRjA5LXZxM2J1VQ?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-10-12T07:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "미국발 ‘초가공식품 규제’ 본격화…K-푸드 대응 서둘러야 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHFycGEtdEstRmQ4TEo4N2ZZdzVkdDhuN2cxMUVBVVEwVjBFWG1UNmd4dnRDMlQ4cFhiZG1xaFZJVW1rUThGc2FvN3dRSWFZRjVxZ2k1VEVrMUFEcjVsM0JRbkJBOU5iYXFXU002V3JYUHViNUlJYnhiY1hkRTZja3ZlZUFUdEZUbmc1YkNCbw?oc=5",
+      "title": "부담금 100원 걷는데 건강 편익은 7원… 설탕세의 역설 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHFycGEtdEstRmQ4TEo4N2ZZdzVkdDhuN2cxMUVBVVEwVjBFWG1UNmd4dnRDMlQ4cFhiZG1xaFZJVW1rUThGc2FvN3dRSWFZRjVxZ2k1VEVrMUFEcjVsM0JRbkJBOU5iYXFXU002V3JYUHViNUlJYnhiY1hkRTZja3ZlZUFUdEZUbmc1YkNCbw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-30T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "부담금 100원 걷는데 건강 편익은 7원… 설탕세의 역설 &nbsp;&nbsp; 조선일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OY0p1UEZkWWtkN0dSWGtJekZJaVFUbzBfekZPNXFsd0N1UVpDTHFnUTdJSzJCanRlNlI0TFdlM1U5Sy0tQk0yME9jMVI2bndkdDlvblJJMllkZjl2ZHNaNl9DZkpTUlB2ZUHSAW9BVV95cUxQcUZsRXJaX1A5YTlFb2lWY2tiUkRhSW9NSER5Q3hFWW5WU0xNc3NCREhHN2tMTGczb19GeGcyZ3ZacGZwbV9pMkREQ2NheEVaWEh6WTFZM3hMMjAyWmdlTGhyaHdtcmV6cU05WVV2dm8?oc=5",
+      "title": "미국·EU도 규제 칼날…'초가공식품 규제 암초'에 韓 정부 대응은 '깜깜' - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OY0p1UEZkWWtkN0dSWGtJekZJaVFUbzBfekZPNXFsd0N1UVpDTHFnUTdJSzJCanRlNlI0TFdlM1U5Sy0tQk0yME9jMVI2bndkdDlvblJJMllkZjl2ZHNaNl9DZkpTUlB2ZUHSAW9BVV95cUxQcUZsRXJaX1A5YTlFb2lWY2tiUkRhSW9NSER5Q3hFWW5WU0xNc3NCREhHN2tMTGczb19GeGcyZ3ZacGZwbV9pMkREQ2NheEVaWEh6WTFZM3hMMjAyWmdlTGhyaHdtcmV6cU05WVV2dm8?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-09-30T07:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "미국·EU도 규제 칼날…'초가공식품 규제 암초'에 韓 정부 대응은 '깜깜' &nbsp;&nbsp; 머니투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GX2Zvb0U4SXU5S3hCRWRyVnJ0Yk1CTG9KR2xkYVRCektaUWtta0JVS2JRbUhrSnZLVUpEVzczemJnalR1TkhhbjhoWVMxellldDI3LWN3?oc=5",
+      "title": "[단독] 李가 띄운 ‘설탕세’ 효과?…“100원 쓰고 9원어치 건강 혜택” - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GX2Zvb0U4SXU5S3hCRWRyVnJ0Yk1CTG9KR2xkYVRCektaUWtta0JVS2JRbUhrSnZLVUpEVzczemJnalR1TkhhbjhoWVMxellldDI3LWN3?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-29T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[단독] 李가 띄운 ‘설탕세’ 효과?…“100원 쓰고 9원어치 건강 혜택” &nbsp;&nbsp; 중앙일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mZ2std3ZyMDRqaldXa0Q5Z3htYWVnd2hUa3BwY3M4TTZQbUVtWkJMRExsbXIycmM1OXpCWXRBZWplQXg0eUh6M1NmVy1KT1hkOVpQQ0YyMTdIX2RkRGFoa3Q3eDJlM0hrbHZUVkc2cw?oc=5",
+      "title": "캘리포니아 ‘초가공식품 규제’의 진화, K-푸드에 위기인가 기회인가-제이 리(Jay Lee)의 미국 통신(180) - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mZ2std3ZyMDRqaldXa0Q5Z3htYWVnd2hUa3BwY3M4TTZQbUVtWkJMRExsbXIycmM1OXpCWXRBZWplQXg0eUh6M1NmVy1KT1hkOVpQQ0YyMTdIX2RkRGFoa3Q3eDJlM0hrbHZUVkc2cw?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-09-29T07:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "캘리포니아 ‘초가공식품 규제’의 진화, K-푸드에 위기인가 기회인가-제이 리(Jay Lee)의 미국 통신(180) &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOGtKSFNWNjk5RW9pZ2p6MHpLWWhJLTlyV3RkZWo1TVUwYS0xeHQ2Snl6REoyR2V3NkhUdzV0Y3pTZnZzUjRtMEswOG9RSE43dEZFUmV5VWlhLVBncHgtUm9sR1NuZGJTdjltaDNzVW5nenBycDcxaWcwMjhiYnJpdmVqVFgzb0l0YVlvZTBB?oc=5",
+      "title": "EU 포장 규정 PFAS 제한, 기준과 재고 판단 - 코리아비즈니스리뷰",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOGtKSFNWNjk5RW9pZ2p6MHpLWWhJLTlyV3RkZWo1TVUwYS0xeHQ2Snl6REoyR2V3NkhUdzV0Y3pTZnZzUjRtMEswOG9RSE43dEZFUmV5VWlhLVBncHgtUm9sR1NuZGJTdjltaDNzVW5nenBycDcxaWcwMjhiYnJpdmVqVFgzb0l0YVlvZTBB?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-09-28T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "EU 포장 규정 PFAS 제한, 기준과 재고 판단 &nbsp;&nbsp; 코리아비즈니스리뷰",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBncTEzMFdmaDJLYlBzOS1CbkV2YmJ2RzRKbFl1MTN2QXFmVmVMVTU2V3R2OEVYTzBnUGZCQkxBaVhmNlRWaEdVZzdzQjI0SkZIWUxHWm9INkxvVkxEcTZSREx5STR0Q051cnNidk52aVM0TFAtcWZZaUJLVXE?oc=5",
+      "title": "[기자수첩] 부담금으로 택갈이 된 설탕세 - 한국금융신문",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBncTEzMFdmaDJLYlBzOS1CbkV2YmJ2RzRKbFl1MTN2QXFmVmVMVTU2V3R2OEVYTzBnUGZCQkxBaVhmNlRWaEdVZzdzQjI0SkZIWUxHWm9INkxvVkxEcTZSREx5STR0Q051cnNidk52aVM0TFAtcWZZaUJLVXE?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-21T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[기자수첩] 부담금으로 택갈이 된 설탕세 &nbsp;&nbsp; 한국금융신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lSXVlU0VhRldrZnNaOEYycnd0bEdiWWh5aEhvMWdkWG1TUjVmV1NZYW55RGZfTWotbmNMVWE2b1pRbXNKN2Y0ay1TYngxRFhqVXZPQWJR?oc=5",
+      "title": "설탕세 논쟁 어디까지…“만성질환 억제” vs “서민 증세” - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lSXVlU0VhRldrZnNaOEYycnd0bEdiWWh5aEhvMWdkWG1TUjVmV1NZYW55RGZfTWotbmNMVWE2b1pRbXNKN2Y0ay1TYngxRFhqVXZPQWJR?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-17T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 논쟁 어디까지…“만성질환 억제” vs “서민 증세” &nbsp;&nbsp; 중앙일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FX1ZfZUhhTVFhTlBqU0J1SksweWpqaVdHaEVwZXpSRGJ6ZUh1RE8wSUNXekdtNTZBelREamQzWWpRMmp5OHh2TUxtdHpZRmpTQVBvSjhrUmM1ZHl4bE45a1JB?oc=5",
+      "title": "시작도 전에 힘 빠진 설탕세…증세 논란에 좌초하나 - 이코노미스트",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FX1ZfZUhhTVFhTlBqU0J1SksweWpqaVdHaEVwZXpSRGJ6ZUh1RE8wSUNXekdtNTZBelREamQzWWpRMmp5OHh2TUxtdHpZRmpTQVBvSjhrUmM1ZHl4bE45a1JB?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-17T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "시작도 전에 힘 빠진 설탕세…증세 논란에 좌초하나 &nbsp;&nbsp; 이코노미스트",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XYUwtclFEQVdibmFIQ2ttNzVfTXVQcDJmZDduenBUU1JBbkJKaU5kYXhkaExhdGR3YzdRWnRIMWstOWpZUWJtbl9iOUZZUEt5N05fSENRcXMyclRROWhtYVk0WlVUR2JEZjY3MkRDS1jSAXRBVV95cUxObEJyM2JKbUZuQTdONFB2V0RVWVBnSVVYV2xCTnAwa2lvOEZHVVk4Wnc0UXRSWTFPUS1TeFlVcllral91Y2dEcDJNNTlhek9Fd3ppdVdHWGZobjhrOEl3RDlJbFJNZERpOVNuNC1XSmFJRHRndA?oc=5",
+      "title": "업계 반발에 ‘설탕세’ 발의 11월로 연기…부과 기준 낮췄지만 ‘제로 음료’ 과세는 유지 - IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XYUwtclFEQVdibmFIQ2ttNzVfTXVQcDJmZDduenBUU1JBbkJKaU5kYXhkaExhdGR3YzdRWnRIMWstOWpZUWJtbl9iOUZZUEt5N05fSENRcXMyclRROWhtYVk0WlVUR2JEZjY3MkRDS1jSAXRBVV95cUxObEJyM2JKbUZuQTdONFB2V0RVWVBnSVVYV2xCTnAwa2lvOEZHVVk4Wnc0UXRSWTFPUS1TeFlVcllral91Y2dEcDJNNTlhek9Fd3ppdVdHWGZobjhrOEl3RDlJbFJNZERpOVNuNC1XSmFJRHRndA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-15T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "업계 반발에 ‘설탕세’ 발의 11월로 연기…부과 기준 낮췄지만 ‘제로 음료’ 과세는 유지 &nbsp;&nbsp; IT조선",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemRqOU1IWEFUel8wOHdJbTV6VW5FUjJBajF5ZUpja0p3LXhtVHFpclEteS1ncjJnQmM3SWt0ZmpnZkF4S20zWDJseUpDOUdNMzVrRktDMVQtb2pvVmNFYjM0ejhwM2Fwc200WVVnMWdncFZGU0JwWnF6MDhSVGFLR29iQWRSVHhrWWc?oc=5",
+      "title": "콜라 한 캔에 설탕세 125원?..대체당으로 번진 ‘설탕세’ 논쟁 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemRqOU1IWEFUel8wOHdJbTV6VW5FUjJBajF5ZUpja0p3LXhtVHFpclEteS1ncjJnQmM3SWt0ZmpnZkF4S20zWDJseUpDOUdNMzVrRktDMVQtb2pvVmNFYjM0ejhwM2Fwc200WVVnMWdncFZGU0JwWnF6MDhSVGFLR29iQWRSVHhrWWc?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-14T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "콜라 한 캔에 설탕세 125원?..대체당으로 번진 ‘설탕세’ 논쟁 &nbsp;&nbsp; 조선일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KX3pha1l3RjY3NVM4Nzlzb3doRTlVSmRyZ29zVU5TdTZJWXF1dUI4c3BuRWh1LXVobFhZMktyTWFHY1Y3UURxeU1IeDhIbllVWkwwNHE2MHd6X2FmZzZMTjlXcDFSNXYxS3MyM0hnU2YxNUxpcWt4aUJUd9IBgAFBVV95cUxQRWhzSVpZQ05tNjRwYzZzd2pmd0NEaFJ5ZlJ4Y3J1a3I3LTBuZHNNQ01zN0ZNUDFrNlhmUUh5T0lpT2hoVGo0RFFlM05CRm84LXF0LTBlZXV6ZEFqbjgwbkxqakFjc2FXN0ItS3JBRFhJRmVJOUhIbFRrcURVVlcyVg?oc=5",
+      "title": "'설탕세' 운명의 날 … '스포츠·어린이·홍삼' 음료도 사정권 드나 - 뉴데일리 경제",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KX3pha1l3RjY3NVM4Nzlzb3doRTlVSmRyZ29zVU5TdTZJWXF1dUI4c3BuRWh1LXVobFhZMktyTWFHY1Y3UURxeU1IeDhIbllVWkwwNHE2MHd6X2FmZzZMTjlXcDFSNXYxS3MyM0hnU2YxNUxpcWt4aUJUd9IBgAFBVV95cUxQRWhzSVpZQ05tNjRwYzZzd2pmd0NEaFJ5ZlJ4Y3J1a3I3LTBuZHNNQ01zN0ZNUDFrNlhmUUh5T0lpT2hoVGo0RFFlM05CRm84LXF0LTBlZXV6ZEFqbjgwbkxqakFjc2FXN0ItS3JBRFhJRmVJOUhIbFRrcURVVlcyVg?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-11T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "'설탕세' 운명의 날 … '스포츠·어린이·홍삼' 음료도 사정권 드나 &nbsp;&nbsp; 뉴데일리 경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PZTB2Y2RVc2haRGxld0c3Z21hQ1dxUTI5dlRlM2JsbzRqMTMzeVRrdzV1WXctaWNDNFdXeExlN1lNanU1ZmJZc0xDVklwRzlZc25pSWptSlU5SzQ0eGdvQk9B?oc=5",
+      "title": "[단독] ‘숨은 증세’ 논란에 설탕세 도입 물 건너 가나…“국민 공감대 형성 우선” - 이코노미스트",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PZTB2Y2RVc2haRGxld0c3Z21hQ1dxUTI5dlRlM2JsbzRqMTMzeVRrdzV1WXctaWNDNFdXeExlN1lNanU1ZmJZc0xDVklwRzlZc25pSWptSlU5SzQ0eGdvQk9B?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-11T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[단독] ‘숨은 증세’ 논란에 설탕세 도입 물 건너 가나…“국민 공감대 형성 우선” &nbsp;&nbsp; 이코노미스트",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10b05IUkY2Zl93elhlOEIxWkpub094WjJOMzZTd3poWWhoeXIycHRGanFFNmE5cEVzdFFzSVN3SHlhX0FmcEhNTDdxRGN4c1U1bGZfX1JYdnR4aUwzYkloUUllbFVpYmdJbjJVWjZoeDM?oc=5",
+      "title": "[기자수첩] '설탕세', 속도보다 설계가 먼저다 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10b05IUkY2Zl93elhlOEIxWkpub094WjJOMzZTd3poWWhoeXIycHRGanFFNmE5cEVzdFFzSVN3SHlhX0FmcEhNTDdxRGN4c1U1bGZfX1JYdnR4aUwzYkloUUllbFVpYmdJbjJVWjZoeDM?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-11T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[기자수첩] '설탕세', 속도보다 설계가 먼저다 &nbsp;&nbsp; 신아일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03UE5QUE9SZy1tM0NfeWdYYkxQNXpGam5LU3kxWGppVktRa2I4RXNFR2VDT2dTUm5naWNUNTVwcWs3MTloTkFiQmlWeTNyaGI1SF8tT1lHRmRRVUJlYmtCdWh3RFlVQQ?oc=5",
+      "title": "네덜란드, 2030년 ‘설탕세’ 추진…K푸드 수출기업 대응 필요 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03UE5QUE9SZy1tM0NfeWdYYkxQNXpGam5LU3kxWGppVktRa2I4RXNFR2VDT2dTUm5naWNUNTVwcWs3MTloTkFiQmlWeTNyaGI1SF8tT1lHRmRRVUJlYmtCdWh3RFlVQQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-10T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "네덜란드, 2030년 ‘설탕세’ 추진…K푸드 수출기업 대응 필요 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UEJQbjdGVmptUHpHTm1PUXU2SkJaV290dnh6TExNclhEQVVfSnBXVXNJX1NZY2pwVlQxSjA4dWk2Z1hYNDBZNWlfNlhiUHRPMWhyRW44Uk9hZw?oc=5",
+      "title": "'바나나맛우유'도 가격 올리나?…설탕세에 유업계도 '초긴장' - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UEJQbjdGVmptUHpHTm1PUXU2SkJaV290dnh6TExNclhEQVVfSnBXVXNJX1NZY2pwVlQxSjA4dWk2Z1hYNDBZNWlfNlhiUHRPMWhyRW44Uk9hZw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-08T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "'바나나맛우유'도 가격 올리나?…설탕세에 유업계도 '초긴장' &nbsp;&nbsp; 한국경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMThraWQ3TUlyM3h4a1oyVkxxbDA5WnUxYUNzcWtOQlE3SEYxcnFmQ1NMdlhnVUM3YUpqRXVFcmZkdXdrUlNSU3dMUENNejB5RGtNVGk3TlU2Zw?oc=5",
+      "title": "'제로음료' 잘 팔리는데…'설탕세' 도입에 학계선 경고한 까닭 [이슈+] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMThraWQ3TUlyM3h4a1oyVkxxbDA5WnUxYUNzcWtOQlE3SEYxcnFmQ1NMdlhnVUM3YUpqRXVFcmZkdXdrUlNSU3dMUENNejB5RGtNVGk3TlU2Zw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-08T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "'제로음료' 잘 팔리는데…'설탕세' 도입에 학계선 경고한 까닭 [이슈+] &nbsp;&nbsp; 한국경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4RlV5YWJrbmEtbXZ4M09ocTdvYnctN2dyR1FoZGpGY3lPNEZpOWQ3eUlZY2ViOThjbmo5U3VjRmJ0OTJlaGV5eTRQek50Rl9lWDFtcEtqYnVEZFJjT3BVVENSWQ?oc=5",
+      "title": "[미디어 이슈] 설탕 안 넣었는데 설탕세… 제로 슈거 음료에 번진 부담금 부과 논란 - 미디어워치",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4RlV5YWJrbmEtbXZ4M09ocTdvYnctN2dyR1FoZGpGY3lPNEZpOWQ3eUlZY2ViOThjbmo5U3VjRmJ0OTJlaGV5eTRQek50Rl9lWDFtcEtqYnVEZFJjT3BVVENSWQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[미디어 이슈] 설탕 안 넣었는데 설탕세… 제로 슈거 음료에 번진 부담금 부과 논란 &nbsp;&nbsp; 미디어워치",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb09FUVpHeVhfNEE4QUVENDhoNW9La1Z5SFljY0tvVEZ2UlZZZ1ZSOWZTaWpvMHRDLXA5cEFEWEwyenBlTnRiRGdMUXg4M3E2ZGhidVJCNGx2dmVRanZxY29ZMXJyNXNPaERqbjFJOXBGNkRNYVRPeFRqRnd0bWxhNQ?oc=5",
+      "title": "제로 음료 마셔도 설탕세?…\"사실상 숨은 증세\" 논란 - 이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb09FUVpHeVhfNEE4QUVENDhoNW9La1Z5SFljY0tvVEZ2UlZZZ1ZSOWZTaWpvMHRDLXA5cEFEWEwyenBlTnRiRGdMUXg4M3E2ZGhidVJCNGx2dmVRanZxY29ZMXJyNXNPaERqbjFJOXBGNkRNYVRPeFRqRnd0bWxhNQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "제로 음료 마셔도 설탕세?…\"사실상 숨은 증세\" 논란 &nbsp;&nbsp; 이데일리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sQ3FfNjYyZXVtLTV0V21zNXNaM3VPdXpuRzllY1JMbV96Z0M1MFFYcnBMaDNpeHVCd1IxQzh2eF96cEdsSzQ3ZHAxemhscWhu?oc=5",
+      "title": "“설탕세는 숨은 증세…저소득층·청년층 부담” 학계 신중론 - 문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sQ3FfNjYyZXVtLTV0V21zNXNaM3VPdXpuRzllY1JMbV96Z0M1MFFYcnBMaDNpeHVCd1IxQzh2eF96cEdsSzQ3ZHAxemhscWhu?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“설탕세는 숨은 증세…저소득층·청년층 부담” 학계 신중론 &nbsp;&nbsp; 문화일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ydkk0dXZOZTRpRm9yb1JUbk9hUFRaV3FNa1JKV0xsN3VvcjItZEhnN0dSVUx5VmdSd0pvdGVKRVNlLWhGR2YwX3BRaTFmT1E3dFhUOW5RTHFKQdIBWEFVX3lxTE5PdHVEd09lNGxLZnJMNTFGVVZNekowZVdqWnlTRTJtV3VPa0hGUF9oMlJtTi1xZGNZTnFRZG1NdG54V0YyS1lHRWdzazRWYnVVdFBBVE5FbWQ?oc=5",
+      "title": "설탕세 논의에 학계 신중론…저소득·청년 부담 커질 우려 - 아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ydkk0dXZOZTRpRm9yb1JUbk9hUFRaV3FNa1JKV0xsN3VvcjItZEhnN0dSVUx5VmdSd0pvdGVKRVNlLWhGR2YwX3BRaTFmT1E3dFhUOW5RTHFKQdIBWEFVX3lxTE5PdHVEd09lNGxLZnJMNTFGVVZNekowZVdqWnlTRTJtV3VPa0hGUF9oMlJtTi1xZGNZTnFRZG1NdG54V0YyS1lHRWdzazRWYnVVdFBBVE5FbWQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 논의에 학계 신중론…저소득·청년 부담 커질 우려 &nbsp;&nbsp; 아주경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yakZ1bTBabXJhNnMzVmJnemc0TEJpNGx4R2RzMkxsTTY1cGlocTFJYXhTd1NWeWRtZkRDaVVLT3ZVb2xnY2VFX1pyOFZMa3dsYkVDVw?oc=5",
+      "title": "제로음료도 ‘설탕세’ 사정권…가격 인상 압력 커지나 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yakZ1bTBabXJhNnMzVmJnemc0TEJpNGx4R2RzMkxsTTY1cGlocTFJYXhTd1NWeWRtZkRDaVVLT3ZVb2xnY2VFX1pyOFZMa3dsYkVDVw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "제로음료도 ‘설탕세’ 사정권…가격 인상 압력 커지나 &nbsp;&nbsp; 이투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ybVJRQlpReHlrWXBjdXE2Z3Z4d1hucmIzSG5FVXlmNkNhZTN5UEV1dEtzeDNyQ3lWWHVSSGZpM0F5c25kNGloajhGVFNDQ1pDWm9WcXdYZVZJYkkwR1FUd0dST1dFRVFxNzJmdGVpY1RtQnE3a2ZKUUh6TQ?oc=5",
+      "title": "제로 음료 마셔도 설탕세?…\"사실상 숨은 증세\" 논란 - 이데일리TV",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ybVJRQlpReHlrWXBjdXE2Z3Z4d1hucmIzSG5FVXlmNkNhZTN5UEV1dEtzeDNyQ3lWWHVSSGZpM0F5c25kNGloajhGVFNDQ1pDWm9WcXdYZVZJYkkwR1FUd0dST1dFRVFxNzJmdGVpY1RtQnE3a2ZKUUh6TQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "제로 음료 마셔도 설탕세?…\"사실상 숨은 증세\" 논란 &nbsp;&nbsp; 이데일리TV",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TVdjVXZvbWNma1NaalU5YUc1RGlJRlB4M2RscU5lOVF0RDFnTjJzN1oycVhidWxVUW1Kdm5yYUtLVURPWlFrZm5Yc0c3YmNZeVltam5jcnNRUQ?oc=5",
+      "title": "[단독] 첨가당 이어 대체당까지…부담금 확대하는 설탕세법 나온다 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TVdjVXZvbWNma1NaalU5YUc1RGlJRlB4M2RscU5lOVF0RDFnTjJzN1oycVhidWxVUW1Kdm5yYUtLVURPWlFrZm5Yc0c3YmNZeVltam5jcnNRUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-06T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[단독] 첨가당 이어 대체당까지…부담금 확대하는 설탕세법 나온다 &nbsp;&nbsp; 한국경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYWtGV1dqbW1Oa3VLNFFlNS1nMnd3QWJsYi05SmxTZkdrLXR5T1RmVnNCVmZoVjNGdDJhdXBBSElpZms0aHlMNGJVWEZjbkdma1BGT2REa01QM2V1aldJck9XMGtqQQ?oc=5",
+      "title": "‘밤샘 공부·집중력 향상’ 고카페인 광고 금지 추진…법안 발의 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYWtGV1dqbW1Oa3VLNFFlNS1nMnd3QWJsYi05SmxTZkdrLXR5T1RmVnNCVmZoVjNGdDJhdXBBSElpZms0aHlMNGJVWEZjbkdma1BGT2REa01QM2V1aldJck9XMGtqQQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-08-28T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "‘밤샘 공부·집중력 향상’ 고카페인 광고 금지 추진…법안 발의 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NM25iZW9oQnZuX1h1NjBsVVRCazNWTmlUYmFqNWs0cU5SbFpxeloxejFyVktvQVQzU0U5X0dTbmkzaDdzVW1oczl0VDRGZy1aQ2sxTXU4bzY2ZTlYUll4UHRUYnp6X1pLMnVHa2ZB0gFyQVVfeXFMTkZCT1dEUzdMLTJVRC1QMlJHWXZPTG5nSzhFSmFrYUxQVDdoNlFOSi1UaVhtbExlcFVVZXpjcWNlWjJ1WW5NdXVRVkN4VkpQb3UxR2h0ZWQxY1cwRlJsejdlb0JJMnhhZDQ2eEVsbW5UbldB?oc=5",
+      "title": "설탕 줄이면 ‘제로음료’ 늘어난다?…독일 설탕세의 딜레마 [해외도시 체크인] - 시티타임스 CityTimes",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NM25iZW9oQnZuX1h1NjBsVVRCazNWTmlUYmFqNWs0cU5SbFpxeloxejFyVktvQVQzU0U5X0dTbmkzaDdzVW1oczl0VDRGZy1aQ2sxTXU4bzY2ZTlYUll4UHRUYnp6X1pLMnVHa2ZB0gFyQVVfeXFMTkZCT1dEUzdMLTJVRC1QMlJHWXZPTG5nSzhFSmFrYUxQVDdoNlFOSi1UaVhtbExlcFVVZXpjcWNlWjJ1WW5NdXVRVkN4VkpQb3UxR2h0ZWQxY1cwRlJsejdlb0JJMnhhZDQ2eEVsbW5UbldB?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-08-27T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕 줄이면 ‘제로음료’ 늘어난다?…독일 설탕세의 딜레마 [해외도시 체크인] &nbsp;&nbsp; 시티타임스 CityTimes",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcXd3RURzQlk2NklEZXY1OXRFaUFjdlg4YkxlLWl5UHdiSDZqMkxwdFNPM2hOUUd6bU0wQzlOM05kRVhRQUFUZDJQUWtyem5Fd08wbjBManRKWUXSAWBBVV95cUxPSTF1YzFTcVBncTNBR05MMzBOQ3JlX2d6MG1fQWF2THVGOU9QYnc2SEc3eUQ1TC1feVo1dzdtaVZOTjJyT2hyZVkzQmI1VEcyNWpHOC1yMnlONEV1eDVsdVA?oc=5",
+      "title": "제로콜라에 설탕세?…'애호가' 독일 재무장관 셀프 제동 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pcXd3RURzQlk2NklEZXY1OXRFaUFjdlg4YkxlLWl5UHdiSDZqMkxwdFNPM2hOUUd6bU0wQzlOM05kRVhRQUFUZDJQUWtyem5Fd08wbjBManRKWUXSAWBBVV95cUxPSTF1YzFTcVBncTNBR05MMzBOQ3JlX2d6MG1fQWF2THVGOU9QYnc2SEc3eUQ1TC1feVo1dzdtaVZOTjJyT2hyZVkzQmI1VEcyNWpHOC1yMnlONEV1eDVsdVA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-08-27T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "제로콜라에 설탕세?…'애호가' 독일 재무장관 셀프 제동 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tR0x5MGN0ekt1eG53NEVhRlJLTE8wSVJrMlBUZVljSkQxTTA5Z1BNbHltRDMyWmFvWjJjNmhTSF9QbUxtakc1YnBpdi1Xa3RYRW40NEM3QUt5LTJ3ZWdVampvaG9iX18zZlBRODln?oc=5",
+      "title": "교내 판매만 막으면 뭐해? ‘학교 밖’ 고카페인에 노출된 아이들 [추적+] - 더스쿠프",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tR0x5MGN0ekt1eG53NEVhRlJLTE8wSVJrMlBUZVljSkQxTTA5Z1BNbHltRDMyWmFvWjJjNmhTSF9QbUxtakc1YnBpdi1Xa3RYRW40NEM3QUt5LTJ3ZWdVampvaG9iX18zZlBRODln?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-08-20T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "교내 판매만 막으면 뭐해? ‘학교 밖’ 고카페인에 노출된 아이들 [추적+] &nbsp;&nbsp; 더스쿠프",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TNFNZenRVNDVhWjhIdEVTRjNrOUtqOThWWWxxQVJjNXpfWUdrQy1hTHYwcWdJZVlOMmhvYTZJZHFGcWRuOFNJdHJkM3o4T2czT19EN3lxNFUxOEpHa0lfbGFDWUtkZw?oc=5",
+      "title": "[심층] EU 식품포장 PFAS 제한…재활용 넘어 안전성까지 - 비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TNFNZenRVNDVhWjhIdEVTRjNrOUtqOThWWWxxQVJjNXpfWUdrQy1hTHYwcWdJZVlOMmhvYTZJZHFGcWRuOFNJdHJkM3o4T2czT19EN3lxNFUxOEpHa0lfbGFDWUtkZw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-08-15T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[심층] EU 식품포장 PFAS 제한…재활용 넘어 안전성까지 &nbsp;&nbsp; 비건뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zWTBuSHpPTFJlZTloSTdtYzNDV2VHTHNJN3lLRTJ2VXcwR3JNZzM2OTVkWEEweC1ZTjk2NFh2QUxtOUpCSkozdlRjbGVaLWNMUnJwMS1lTDZJVDVwbUlqYlE1SE5BMllS?oc=5",
+      "title": "설탕세 내면 진짜 덜 먹게 될까? - 덴 매거진",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zWTBuSHpPTFJlZTloSTdtYzNDV2VHTHNJN3lLRTJ2VXcwR3JNZzM2OTVkWEEweC1ZTjk2NFh2QUxtOUpCSkozdlRjbGVaLWNMUnJwMS1lTDZJVDVwbUlqYlE1SE5BMllS?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-08-15T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 내면 진짜 덜 먹게 될까? &nbsp;&nbsp; 덴 매거진",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42dGdvaldPMFJKdmtJR0FoQmIzaTF6czRQMkowdTV5Q1pVZUYxdUdmNmh5QllBN3o0SnNwVkNMM3N1b3ExeFItRkY0UnVZZFJCYkttOWNNZXRtamxDUF9vWm0wUUtnS2FfUC1xSnFLR3ZxMlnSAW5BVV95cUxOSkJwQzJhSm5JUUJNWVJqdVByU3Z0TnI0eG14ZF9iT0JaX19qWTA2aVg1YVc1bUM4Z181YmdCQ0R0bTRQZWxxVmdGT1ZtX3V4MjhnV18yelVfYXBSYm5Oem11Zk1laXZlUDh5YXZfUQ?oc=5",
+      "title": "EU, 식품 포장재 PFAS 규제 시행돼...피자 상자·배달용기도 관리 대상 - 이미디어",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42dGdvaldPMFJKdmtJR0FoQmIzaTF6czRQMkowdTV5Q1pVZUYxdUdmNmh5QllBN3o0SnNwVkNMM3N1b3ExeFItRkY0UnVZZFJCYkttOWNNZXRtamxDUF9vWm0wUUtnS2FfUC1xSnFLR3ZxMlnSAW5BVV95cUxOSkJwQzJhSm5JUUJNWVJqdVByU3Z0TnI0eG14ZF9iT0JaX19qWTA2aVg1YVc1bUM4Z181YmdCQ0R0bTRQZWxxVmdGT1ZtX3V4MjhnV18yelVfYXBSYm5Oem11Zk1laXZlUDh5YXZfUQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-08-14T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "EU, 식품 포장재 PFAS 규제 시행돼...피자 상자·배달용기도 관리 대상 &nbsp;&nbsp; 이미디어",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lWmE3R2taWTE0OXc0bnJ6c1RkRV9teURaQ2FndXJMNmJOOGh6eFU5VXYzZXEtN01TdFZiQzR6RmtyRzlkaWRrV01Ld2N0b3RsdW5tNklFREJXcGxRTnp0TUxtM1RnODB6QW1QYQ?oc=5",
+      "title": "[해외브리핑] EU, 식품 포장재 PFAS 규제 강화…포장 폐기물 감축 - ESG경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lWmE3R2taWTE0OXc0bnJ6c1RkRV9teURaQ2FndXJMNmJOOGh6eFU5VXYzZXEtN01TdFZiQzR6RmtyRzlkaWRrV01Ld2N0b3RsdW5tNklFREJXcGxRTnp0TUxtM1RnODB6QW1QYQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-08-13T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[해외브리핑] EU, 식품 포장재 PFAS 규제 강화…포장 폐기물 감축 &nbsp;&nbsp; ESG경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdzVYdVZoemR4Yk9ld3M0MFoyNlR5emhZRFZDX3lLS0FldjVnZGFtMzJUSHJHNTc4aUVZV05VdTZQUnZTRTdhSUtQQk1tZ2Raajg0Z2ZrOHc0X3JSZ2hJ?oc=5",
+      "title": "EU 지속가능 포장 규정 본격 시행…식품 포장재 PFAS 제한 - 헬로티",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xdzVYdVZoemR4Yk9ld3M0MFoyNlR5emhZRFZDX3lLS0FldjVnZGFtMzJUSHJHNTc4aUVZV05VdTZQUnZTRTdhSUtQQk1tZ2Raajg0Z2ZrOHc0X3JSZ2hJ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-08-13T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "EU 지속가능 포장 규정 본격 시행…식품 포장재 PFAS 제한 &nbsp;&nbsp; 헬로티",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40a0FwU2RubjFIelhMaTJPX05RMlFRMVJNOUFNSDZYbkl3OFUtdjdDcHRmUHdQWS1vV0YwQU1RbTVQYWxITVZpSk5XODBPUDd2eFJtcG4wSzV0NDEzX3c?oc=5",
+      "title": "[팩트체크] 영국·인도 고카페인 음료 강력 규제! 한국은? - 뉴스톱",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40a0FwU2RubjFIelhMaTJPX05RMlFRMVJNOUFNSDZYbkl3OFUtdjdDcHRmUHdQWS1vV0YwQU1RbTVQYWxITVZpSk5XODBPUDd2eFJtcG4wSzV0NDEzX3c?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-07-30T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[팩트체크] 영국·인도 고카페인 음료 강력 규제! 한국은? &nbsp;&nbsp; 뉴스톱",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQSGhmVnhWOUJESDV6ZmFoaWZNVjNxalJKRDhVV2lHQVAyOGF4SVd4bXV5RTZ2bTBIek1aV0JmUGl2UFo3aHVGR21lX0Z3bVczOC04Mnh4S3lWeHlPcUE?oc=5",
+      "title": "\"에너지 드링크 이름 쓰지 마\"...인도, 고카페인 음료 강력 규제 - YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQSGhmVnhWOUJESDV6ZmFoaWZNVjNxalJKRDhVV2lHQVAyOGF4SVd4bXV5RTZ2bTBIek1aV0JmUGl2UFo3aHVGR21lX0Z3bVczOC04Mnh4S3lWeHlPcUE?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-07-28T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "\"에너지 드링크 이름 쓰지 마\"...인도, 고카페인 음료 강력 규제 &nbsp;&nbsp; YTN",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRaXVZbjh3QnJ6WXJnaER3REpIN3o3RVFweWo4M1JsbmdUa2xrcnhRTkZwNDU2dGZ3am1DYlcyV3BmWUpkd3JBQUVjeWt6QWFEaWhkYjFYS3VTeHliUHU5ajdpUmNjdw?oc=5",
+      "title": "이만희 체제 복지위 가동…‘설탕세·건기식 중고거래’ 입법 속도낼까 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRaXVZbjh3QnJ6WXJnaER3REpIN3o3RVFweWo4M1JsbmdUa2xrcnhRTkZwNDU2dGZ3am1DYlcyV3BmWUpkd3JBQUVjeWt6QWFEaWhkYjFYS3VTeHliUHU5ajdpUmNjdw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-07-24T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "이만희 체제 복지위 가동…‘설탕세·건기식 중고거래’ 입법 속도낼까 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FOWFYcTJrV1RMVXNBaDRKazYxYk04YUVTLTdNekNZbDRFd0s2NVY2aC0zQkw5YkdnRm5MdHlPUUtmcTJqbDVjOVFwSFB3QWFvLUFFTXN3RFA3bWvSAWBBVV95cUxPWnBZTzVmMm5jbmNSMFkteTl5TS1vbnNybzBtM2l4MGVsZFd6UGduYmhFU2pzUmpza25jZHZ4Q3JlT2ZWZ3B2VmZ6YlVXZktGNHh6Vk90WlAwa2xBQzV1Wi0?oc=5",
+      "title": "\"에너지 드링크 그만…\" 영국, 16세 미만에 고카페인 음료 금지 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FOWFYcTJrV1RMVXNBaDRKazYxYk04YUVTLTdNekNZbDRFd0s2NVY2aC0zQkw5YkdnRm5MdHlPUUtmcTJqbDVjOVFwSFB3QWFvLUFFTXN3RFA3bWvSAWBBVV95cUxPWnBZTzVmMm5jbmNSMFkteTl5TS1vbnNybzBtM2l4MGVsZFd6UGduYmhFU2pzUmpza25jZHZ4Q3JlT2ZWZ3B2VmZ6YlVXZktGNHh6Vk90WlAwa2xBQzV1Wi0?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-07-17T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "\"에너지 드링크 그만…\" 영국, 16세 미만에 고카페인 음료 금지 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03RUNfOXJSUXlVSHpqazkxeTFmZTFPVnJzTWJIeVBXd3NnRmV5NVlXN3JpeFBwelR3VDZRX05rczRsM19Ub2JzcTJWVGNiUE5weGdCd2I4MlhlQ2ZIRE1zUw?oc=5",
+      "title": "재고 소진 유예도 없다…EU 식품포장 PFAS 규제 초읽기 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03RUNfOXJSUXlVSHpqazkxeTFmZTFPVnJzTWJIeVBXd3NnRmV5NVlXN3JpeFBwelR3VDZRX05rczRsM19Ub2JzcTJWVGNiUE5weGdCd2I4MlhlQ2ZIRE1zUw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-07-15T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "재고 소진 유예도 없다…EU 식품포장 PFAS 규제 초읽기 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LSG9CQ0hINWltNE4tR1lwd1pxbUpab040dzU4Y1YzQ3NzT2VKbEhDTWs2cFVvVV9QTzhTZWNVZG1qQUxHSnh4RllDX2pRQjAteEVEY0hiYmhmNmhXdkQxSUNOOWhIOWlEb0JRTTFkbw?oc=5",
+      "title": "식품산업협회, 설탕세 관련 ‘당류와 비만’ 정책 토론 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LSG9CQ0hINWltNE4tR1lwd1pxbUpab040dzU4Y1YzQ3NzT2VKbEhDTWs2cFVvVV9QTzhTZWNVZG1qQUxHSnh4RllDX2pRQjAteEVEY0hiYmhmNmhXdkQxSUNOOWhIOWlEb0JRTTFkbw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-07-10T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "식품산업협회, 설탕세 관련 ‘당류와 비만’ 정책 토론 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhUFAxaVVLV3R4cExXQTl0WE5rUVBYR2RzWDF2ZHcwMnp5RHp3OFhpQUVZV0IwSmc2LTgyMm1YMmw3aEFKR0x6MGZfZU8xdzBIYTZSNWFQeVVlUWVoY2Q4eDB0RFdDUQ?oc=5",
+      "title": "독일도 설탕세 추진…유럽 식품시장 ‘저당 규제’ 확산 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhUFAxaVVLV3R4cExXQTl0WE5rUVBYR2RzWDF2ZHcwMnp5RHp3OFhpQUVZV0IwSmc2LTgyMm1YMmw3aEFKR0x6MGZfZU8xdzBIYTZSNWFQeVVlUWVoY2Q4eDB0RFdDUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-07-06T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "독일도 설탕세 추진…유럽 식품시장 ‘저당 규제’ 확산 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPblR0YVYtdkRZRlZMNU1NWjE4Q3NaTklWcDd5YTRrWV9wTDZkTjZsajF6anFsOUVSMDZTRlU2b3hpUDRWdkJhTFpmZk5DdVp5ZTVkWmxnYjNkSUNuNEdTX0JhRlN2bC1tMEhTSmlpdVFzcnd1Q29lVDZEQ1hyUDdMQld3b2tjdw?oc=5",
+      "title": "PFAS 무첨가 식품 포장재 시장 규모 및 점유율 2026-2035 - Global Market Insights",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPblR0YVYtdkRZRlZMNU1NWjE4Q3NaTklWcDd5YTRrWV9wTDZkTjZsajF6anFsOUVSMDZTRlU2b3hpUDRWdkJhTFpmZk5DdVp5ZTVkWmxnYjNkSUNuNEdTX0JhRlN2bC1tMEhTSmlpdVFzcnd1Q29lVDZEQ1hyUDdMQld3b2tjdw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-07-04T19:06:32.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "PFAS 무첨가 식품 포장재 시장 규모 및 점유율 2026-2035 &nbsp;&nbsp; Global Market Insights",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TZFI3VGxIbWUxWTRxMjB2ckJuc1VJRmNTazRhX1d3U0o5LUg4SDVVd1hzNktXOHVocjlRWENKTk45Z3JoWDNpZ1UtZFk0MEVQcjZDLTYtOGpBdw?oc=5",
+      "title": "\"담배값은 못 올리면서\"…국회서 '설탕세'만 꺼내는 이유 [권용훈의 트렌드워치] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TZFI3VGxIbWUxWTRxMjB2ckJuc1VJRmNTazRhX1d3U0o5LUg4SDVVd1hzNktXOHVocjlRWENKTk45Z3JoWDNpZ1UtZFk0MEVQcjZDLTYtOGpBdw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-06-30T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "\"담배값은 못 올리면서\"…국회서 '설탕세'만 꺼내는 이유 [권용훈의 트렌드워치] &nbsp;&nbsp; 한국경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jSlJodW0xWHV1TXJFNERYVllmN0RyTlhaQ0g3bEpHN0thWFRsNkRUcWZ0SlpicDdZcXAzcnZEZDdCQndiT0FRY3o3V3I0VEVqUndUVzRqN3lrT3RFbm5KNXpBUWw1S1ZfVmo0RndB?oc=5",
+      "title": "‘설탕세’ 도입 토론… 과세 범위와 활용방안은? - 간호사신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jSlJodW0xWHV1TXJFNERYVllmN0RyTlhaQ0g3bEpHN0thWFRsNkRUcWZ0SlpicDdZcXAzcnZEZDdCQndiT0FRY3o3V3I0VEVqUndUVzRqN3lrT3RFbm5KNXpBUWw1S1ZfVmo0RndB?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-06-29T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 도입 토론… 과세 범위와 활용방안은? &nbsp;&nbsp; 간호사신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NM0QzNEFTSWRlSmtLY1d0eTN5cEViNUVxMEptQTEtWndtQW5mTXRBYmdnSDhKSU8tUFJGOWlNaF9zR3JBb1hhUEVzbmpRUQ?oc=5",
+      "title": "설탕세 도입 논의 재개에 산업계 “실효성 의문”…소비자 부담도 우려 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NM0QzNEFTSWRlSmtLY1d0eTN5cEViNUVxMEptQTEtWndtQW5mTXRBYmdnSDhKSU8tUFJGOWlNaF9zR3JBb1hhUEVzbmpRUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-06-28T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 도입 논의 재개에 산업계 “실효성 의문”…소비자 부담도 우려 &nbsp;&nbsp; 전자신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05UFQyVzFOTTJYd3Y5TWhWSXdBSUJfa2JWXzR0Z3JYWUZyQm5wM3NEdHUzNWctMThhN0FsNWxiSzA4RGoyQkVEaF9aWW1kNzloTVdqSmJFZVgyZ1NHTXFXa3ppaGRZa2l3Q0E?oc=5",
+      "title": "국민 80% 찬성한 ‘설탕세’ 공론화… 탄산음료 넘어 ‘제로·대체당’까지 돈 걷을까 - 청년투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05UFQyVzFOTTJYd3Y5TWhWSXdBSUJfa2JWXzR0Z3JYWUZyQm5wM3NEdHUzNWctMThhN0FsNWxiSzA4RGoyQkVEaF9aWW1kNzloTVdqSmJFZVgyZ1NHTXFXa3ppaGRZa2l3Q0E?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-06-26T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "국민 80% 찬성한 ‘설탕세’ 공론화… 탄산음료 넘어 ‘제로·대체당’까지 돈 걷을까 &nbsp;&nbsp; 청년투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PQU1Oc3NYdWFXYWFtYklOa1Fmamo0YVN3dW1oSm5aT01SamdBWmJja3VEa21hYzBWbmxSUDV3RG53WHRCNXJCTWxrMm9oejE3bURTY1pKZ25MSG1SZGg4Zk10Y1doR0dkSUFOTHR5WE5YTFE?oc=5",
+      "title": "[이슈]EU 포장재 규제 PPWR, 2026년 PFAS 제한 본격화 - 이미디어",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PQU1Oc3NYdWFXYWFtYklOa1Fmamo0YVN3dW1oSm5aT01SamdBWmJja3VEa21hYzBWbmxSUDV3RG53WHRCNXJCTWxrMm9oejE3bURTY1pKZ25MSG1SZGg4Zk10Y1doR0dkSUFOTHR5WE5YTFE?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-06-22T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[이슈]EU 포장재 규제 PPWR, 2026년 PFAS 제한 본격화 &nbsp;&nbsp; 이미디어",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1odlNLdEpBVmV0bGJFdFcySkFTVkZERFp5THB6bDJ2QmJpNmdiTlZGRG53eGNCTnY1ZVA3cXR2NWJaZVNBTnFac1lnVHZtdHNEcXhVYjl6X0I1Z9IBWEFVX3lxTFBiOGFjRjNXLVJ2eDdPNW5NNFpJeFhvcm5CdU40d0ZNbl9TTGQweTk1ZFNURnJKR09OOVpVcTRHS0dORWtHOFJFTTlkZzFVOWFCTG1WbWgtS3k?oc=5",
+      "title": "[기고] 설탕세 논의, 제주 감귤농가도 살펴야 한다 - 아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1odlNLdEpBVmV0bGJFdFcySkFTVkZERFp5THB6bDJ2QmJpNmdiTlZGRG53eGNCTnY1ZVA3cXR2NWJaZVNBTnFac1lnVHZtdHNEcXhVYjl6X0I1Z9IBWEFVX3lxTFBiOGFjRjNXLVJ2eDdPNW5NNFpJeFhvcm5CdU40d0ZNbl9TTGQweTk1ZFNURnJKR09OOVpVcTRHS0dORWtHOFJFTTlkZzFVOWFCTG1WbWgtS3k?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-06-22T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[기고] 설탕세 논의, 제주 감귤농가도 살펴야 한다 &nbsp;&nbsp; 아주경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YbS1FMm1FNEpBdjcxLVhBMDRpM2ZQblVTTDZQbmYwTURuWHNZRmx4Z3h6YUY2SUVHbDhOM3NfUW9qaDBlVnRRQzBFcWwwYkoxMG4tOHotY1AzWFlRWmlIX1QtUnVmSkZvLXc?oc=5",
+      "title": "합법 농약도 퇴출되나…EU, 식품 공급망 흔들 PFAS 규제 강화 - 임팩트온",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YbS1FMm1FNEpBdjcxLVhBMDRpM2ZQblVTTDZQbmYwTURuWHNZRmx4Z3h6YUY2SUVHbDhOM3NfUW9qaDBlVnRRQzBFcWwwYkoxMG4tOHotY1AzWFlRWmlIX1QtUnVmSkZvLXc?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-06-11T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "합법 농약도 퇴출되나…EU, 식품 공급망 흔들 PFAS 규제 강화 &nbsp;&nbsp; 임팩트온",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qaHlKc0xFbjd0bXp1ZmR0aEpRVDg2Z1N4MHhJVDc1d2phQV80dWZ3RHdvSWRZQU1GZk1vdGlFa3NnUHVvQkdVYUhQRHZ6aS1RVF9MclgtTnFTZw?oc=5",
+      "title": "'디카페인' 표시 규제 강화에…비용 급증 우려하는 커피업계 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qaHlKc0xFbjd0bXp1ZmR0aEpRVDg2Z1N4MHhJVDc1d2phQV80dWZ3RHdvSWRZQU1GZk1vdGlFa3NnUHVvQkdVYUhQRHZ6aS1RVF9MclgtTnFTZw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-05-25T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "'디카페인' 표시 규제 강화에…비용 급증 우려하는 커피업계 &nbsp;&nbsp; 한국경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1A2WHZMd1dRTzF0U0pfenpUNE5JNmYwQ2w3MDRqeFlTTEdsMVR2TlNPU0xEOUZUb0lXelBkalY5VTRVcU5CZlN5aTVLODZOLTRRQnR4YlB1LUFTXzRvQ3lHT2NtZ1BNUnBFVzBfZWpIZ2dkbl9sdVdGd3QxZklTcVRmeXJBUdIBmgFBVV95cUxQQk43MENEaVhOZFktc3V3d3FPZmFpY1FQUy10VW5JUlpxc1ZYTFZFUFo0TlN4dVloX2Y3ODRvWXhnb2IxajFEYnEyS0E3anVMVUczdmFJa1VWQWo5OThMeUUzWWplM05xekN5SnJBYWxGQ1V1SjI0SUdkWGhLTldZMWREQ1pjQlE5QjFpcmF3REpzblBjQVpCamdn?oc=5",
+      "title": "해외는 규제 강화하는데… 국내에선 커지는 고카페인 음료 시장 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1A2WHZMd1dRTzF0U0pfenpUNE5JNmYwQ2w3MDRqeFlTTEdsMVR2TlNPU0xEOUZUb0lXelBkalY5VTRVcU5CZlN5aTVLODZOLTRRQnR4YlB1LUFTXzRvQ3lHT2NtZ1BNUnBFVzBfZWpIZ2dkbl9sdVdGd3QxZklTcVRmeXJBUdIBmgFBVV95cUxQQk43MENEaVhOZFktc3V3d3FPZmFpY1FQUy10VW5JUlpxc1ZYTFZFUFo0TlN4dVloX2Y3ODRvWXhnb2IxajFEYnEyS0E3anVMVUczdmFJa1VWQWo5OThMeUUzWWplM05xekN5SnJBYWxGQ1V1SjI0SUdkWGhLTldZMWREQ1pjQlE5QjFpcmF3REpzblBjQVpCamdn?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-05-14T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "해외는 규제 강화하는데… 국내에선 커지는 고카페인 음료 시장 &nbsp;&nbsp; Chosunbiz",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5eE1VMGw4ZzQ5Zkg0OVdKOUYwY3ZqWWNrbGtqUlN4cHpkUm5nY1VNdWFwM3gtUHBjYmxZdVNiYTNhcW5RR0U3YmtlYS1sb2c3bHJyRw?oc=5",
+      "title": "[15조 원 비만청구서] ④ “설탕세 거둬 비만약 보조금으로”, 타당성 따져보니… - 비즈한국",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5eE1VMGw4ZzQ5Zkg0OVdKOUYwY3ZqWWNrbGtqUlN4cHpkUm5nY1VNdWFwM3gtUHBjYmxZdVNiYTNhcW5RR0U3YmtlYS1sb2c3bHJyRw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-05-06T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[15조 원 비만청구서] ④ “설탕세 거둬 비만약 보조금으로”, 타당성 따져보니… &nbsp;&nbsp; 비즈한국",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZWk0tZ2NFeTZsY29OSHlBSjBXa0JXS0ppVmZDMFhHREszTnBnVzRWdTV1UXAxZlZQT3JiVWpOUTctekRBS05hT0VvcUNsd1pFamdodENHUWlVR1Z4aF9qSlB6Q0lPWFNxd1JYSmZGZw?oc=5",
+      "title": "“유럽 수출 장벽 넘자”…식품업계, EU PPWR·PFAS 실무 교육 열기 ‘후끈’ - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZWk0tZ2NFeTZsY29OSHlBSjBXa0JXS0ppVmZDMFhHREszTnBnVzRWdTV1UXAxZlZQT3JiVWpOUTctekRBS05hT0VvcUNsd1pFamdodENHUWlVR1Z4aF9qSlB6Q0lPWFNxd1JYSmZGZw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-04-30T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "“유럽 수출 장벽 넘자”…식품업계, EU PPWR·PFAS 실무 교육 열기 ‘후끈’ &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40bkEtN2JJX2NwVTB5dHF5cm5LVDNoSVBNb0M1UWFVeXFVMV9CWlBLeWQ4LWpEemVybHNsMDR4Y3J1ZDVMdWgzRy1yZ2hTQQ?oc=5",
+      "title": "설탕 많이 먹는 독일, 결국 '설탕세' 칼 빼들었다 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40bkEtN2JJX2NwVTB5dHF5cm5LVDNoSVBNb0M1UWFVeXFVMV9CWlBLeWQ4LWpEemVybHNsMDR4Y3J1ZDVMdWgzRy1yZ2hTQQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-30T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕 많이 먹는 독일, 결국 '설탕세' 칼 빼들었다 &nbsp;&nbsp; 전자신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VNl9DOHFHa20xeVFsTVUwa04yUzhFcGVBVzlhdHpXdGVMVzhWZXJUVExwdlh2MVJwZmdsV0IxUC1RQThyN1BobFk3U0lBb2hwSFFHMkl0YWZ5b1R5Zl9TNF9lLXhVVXJDbjRXS3FMbWo2b1U?oc=5",
+      "title": "유럽서 설탕 가장 많이 먹는 이 나라, 결국 ‘설탕세’ 꺼냈다 - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VNl9DOHFHa20xeVFsTVUwa04yUzhFcGVBVzlhdHpXdGVMVzhWZXJUVExwdlh2MVJwZmdsV0IxUC1RQThyN1BobFk3U0lBb2hwSFFHMkl0YWZ5b1R5Zl9TNF9lLXhVVXJDbjRXS3FMbWo2b1U?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-29T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "유럽서 설탕 가장 많이 먹는 이 나라, 결국 ‘설탕세’ 꺼냈다 &nbsp;&nbsp; 마켓인",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ma3F2N2toU01PeDBzUk5FR1IyM1FoUXk3ZDVrU2I5bE5DdmN6MW1fZEJtRGVLMU8xb3BxaTV5MEpNNXQ4U244X0JWSXJ1UFQ4OTRPRm5UYnNWOHYxWEtKUDY4MjhXMjNZRXc?oc=5",
+      "title": "'설탕 섭취 유럽 1위' 독일도 설탕세 도입 추진 - SBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ma3F2N2toU01PeDBzUk5FR1IyM1FoUXk3ZDVrU2I5bE5DdmN6MW1fZEJtRGVLMU8xb3BxaTV5MEpNNXQ4U244X0JWSXJ1UFQ4OTRPRm5UYnNWOHYxWEtKUDY4MjhXMjNZRXc?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-29T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "'설탕 섭취 유럽 1위' 독일도 설탕세 도입 추진 &nbsp;&nbsp; SBS 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZFJ4Mkk3allfQ1YxOGlrczgyMlItLVU2bDF4NlRnUVVOSE9TQjV1N195MC0zdTFiMzhaQldvNjFmMk1tdkRKZUEzMWdLM2p4ek0tTG1fcmFJVVJVaXFiQlgwUzliRm8?oc=5",
+      "title": "“유럽서 설탕 섭취 1위“…독일도 ’설탕세’ 도입 추진 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZFJ4Mkk3allfQ1YxOGlrczgyMlItLVU2bDF4NlRnUVVOSE9TQjV1N195MC0zdTFiMzhaQldvNjFmMk1tdkRKZUEzMWdLM2p4ek0tTG1fcmFJVVJVaXFiQlgwUzliRm8?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-29T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“유럽서 설탕 섭취 1위“…독일도 ’설탕세’ 도입 추진 &nbsp;&nbsp; 연합뉴스TV",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZdnRjS3I1OUotM1otREF5cXVQaFFBUVRaX1BVaDgtYVJuSWRkZWZYSmxUaVRFMjR6UExEV1R6RzBiTngwOGJMeGxXSVBPX1FfbHNwVTAwb3ZXQmPSAWBBVV95cUxNVHl4Tm9QVTNiclJVcV9ZZFA1RFlTRnQtOEdCTmJkS0lVR0JkNDBTcWxXelZOSDY4OXRWZmdwR2ZoU1JQLXI3Nm4tSnFianRHQVhyQzV0QmFsRTAzYms5Ujg?oc=5",
+      "title": "'설탕 섭취 유럽 1위' 독일도 설탕세 도입 추진 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZdnRjS3I1OUotM1otREF5cXVQaFFBUVRaX1BVaDgtYVJuSWRkZWZYSmxUaVRFMjR6UExEV1R6RzBiTngwOGJMeGxXSVBPX1FfbHNwVTAwb3ZXQmPSAWBBVV95cUxNVHl4Tm9QVTNiclJVcV9ZZFA1RFlTRnQtOEdCTmJkS0lVR0JkNDBTcWxXelZOSDY4OXRWZmdwR2ZoU1JQLXI3Nm4tSnFianRHQVhyQzV0QmFsRTAzYms5Ujg?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-29T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "'설탕 섭취 유럽 1위' 독일도 설탕세 도입 추진 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DSFc2YzhRM0d1ck1nam9UTkNfLTJ2bF9yVEFob1gwMFJTNkFZMVlJdkdvZ2pxb0Q4cnU0bXRrNkV0dW90NjFDTnhXVzJFbTYyY1NrVTlxWkxSNk1WdzI5azVEUjA?oc=5",
+      "title": "캘리포니아 농산물에 스며든 ‘영원한 화학물질’, PFAS 농약 규제 움직임 본격화 - 기후에너지경제",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DSFc2YzhRM0d1ck1nam9UTkNfLTJ2bF9yVEFob1gwMFJTNkFZMVlJdkdvZ2pxb0Q4cnU0bXRrNkV0dW90NjFDTnhXVzJFbTYyY1NrVTlxWkxSNk1WdzI5azVEUjA?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-04-27T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "캘리포니아 농산물에 스며든 ‘영원한 화학물질’, PFAS 농약 규제 움직임 본격화 &nbsp;&nbsp; 기후에너지경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcDlWUnhmOXg3QUxCZzFfNDI0VnNGd05wNEFZc2tta1RiaFNzRl8wVTl1MDc0QzdhMU5QcnpPenY2TmlEbFhaZ2lQNmk2NWJUV3UyWFJqR1RvczItenJQVXd1RExBUXhPTjg1LUlCTQ?oc=5",
+      "title": "“카페인, 시험 땐 오히려 역효과”…청소년 고카페인 주의보 [건강한겨레] - 한겨레",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcDlWUnhmOXg3QUxCZzFfNDI0VnNGd05wNEFZc2tta1RiaFNzRl8wVTl1MDc0QzdhMU5QcnpPenY2TmlEbFhaZ2lQNmk2NWJUV3UyWFJqR1RvczItenJQVXd1RExBUXhPTjg1LUlCTQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-04-24T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "“카페인, 시험 땐 오히려 역효과”…청소년 고카페인 주의보 [건강한겨레] &nbsp;&nbsp; 한겨레",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aUDVlOEllQnl4SzVTVVJ3eXo5UjY4UUtqdDBKZ0kyT3VLMkxpSGFsUmhPRWZHd3RXd2RYMHc1TkdZOTNhR0s1b3d6akRJcUNOWVRrYmoxcG8yZ2FXdTRMUNIBeEFVX3lxTE9MNWZ4N2pDZFVHQWpaNTE3Z3FwVWdkODBwNWFUM0JzNHFycjdZaGVFMTBQc3Y4SVYxYUh3Vm9fLWNZbXdXZ3ZyYVdSOFM2QnpHajRVVFBpZzRhdk5QQmh6bnNNMTJwOC1nb2V0OVg4LTl4a2tiNTdTRA?oc=5",
+      "title": "고교생 10명 중 3명, 주3회 이상 고카페인 음료 섭취 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aUDVlOEllQnl4SzVTVVJ3eXo5UjY4UUtqdDBKZ0kyT3VLMkxpSGFsUmhPRWZHd3RXd2RYMHc1TkdZOTNhR0s1b3d6akRJcUNOWVRrYmoxcG8yZ2FXdTRMUNIBeEFVX3lxTE9MNWZ4N2pDZFVHQWpaNTE3Z3FwVWdkODBwNWFUM0JzNHFycjdZaGVFMTBQc3Y4SVYxYUh3Vm9fLWNZbXdXZ3ZyYVdSOFM2QnpHajRVVFBpZzRhdk5QQmh6bnNNMTJwOC1nb2V0OVg4LTl4a2tiNTdTRA?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-04-23T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "고교생 10명 중 3명, 주3회 이상 고카페인 음료 섭취 &nbsp;&nbsp; 뉴시스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSXBDVmpBSW95aVQtMTdYR1ZoeU1wY2V3YWw4bDVNSU51OVJpWnV2TTRfQ2dELTN6NkllQTZRRjd5MnBQRk9CSDlBSjBSS3YyNG5aRTY5SmMwckNzTWg2ZnZBSGFjdjc4V2tER1JzUQ?oc=5",
+      "title": "“설탕세 도입 시기상조” 규제보다 업계 자율 노력 지원을 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSXBDVmpBSW95aVQtMTdYR1ZoeU1wY2V3YWw4bDVNSU51OVJpWnV2TTRfQ2dELTN6NkllQTZRRjd5MnBQRk9CSDlBSjBSS3YyNG5aRTY5SmMwckNzTWg2ZnZBSGFjdjc4V2tER1JzUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-16T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“설탕세 도입 시기상조” 규제보다 업계 자율 노력 지원을 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3haUDBkX216clNMWEwyUXl5bWI3STc0blhQeER2aEZPSG9pWTdOSnhWc21qUzZnRVRDeWE5M2dCYWtiam9vUWxJb0ttTGk5TWJhNTVveVZEMTU0Tl9uZXRDUy1UMzdpRlF4bW5Tcw?oc=5",
+      "title": "[EU PPWR PFAS 긴급 대응④] Guidance와 FAQ가 나왔다-그래서 뭐가 달라졌고, 뭘 바꿔야 하나 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2d3haUDBkX216clNMWEwyUXl5bWI3STc0blhQeER2aEZPSG9pWTdOSnhWc21qUzZnRVRDeWE5M2dCYWtiam9vUWxJb0ttTGk5TWJhNTVveVZEMTU0Tl9uZXRDUy1UMzdpRlF4bW5Tcw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-04-14T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[EU PPWR PFAS 긴급 대응④] Guidance와 FAQ가 나왔다-그래서 뭐가 달라졌고, 뭘 바꿔야 하나 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONkloeEhmaTE5Z1djaGVndjg5RS1UWkk1NjhmNWR5QnBiNE1iS042MEpMQnJSTXlQRTVIclZYekZMS1hXWlZ0LWVDS3lLYTA5QnFPR016eFE2WG52enc?oc=5",
+      "title": "[열린라디오] 설탕세 실효성 논란, 오히려 저소득층 부담 커진다? - YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONkloeEhmaTE5Z1djaGVndjg5RS1UWkk1NjhmNWR5QnBiNE1iS042MEpMQnJSTXlQRTVIclZYekZMS1hXWlZ0LWVDS3lLYTA5QnFPR016eFE2WG52enc?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-14T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[열린라디오] 설탕세 실효성 논란, 오히려 저소득층 부담 커진다? &nbsp;&nbsp; YTN",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMbGFfNVdlcmstTFpyNFFOeXI0eHJpZlYzSUZrSWdtX09VSEx5TU1fN3E5ckRwRFA1TktwVVE5YzdRemlmZC1acEpSNk11Y1lseS1adkFEQU9GeXpHWUhkSXlUTklEZF9mQ2ozTEt3?oc=5",
+      "title": "식탁 위 ‘영원한 화학물질 ’PFAS(과불화화합물)’…독일 동물성 식품서 검출 - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMbGFfNVdlcmstTFpyNFFOeXI0eHJpZlYzSUZrSWdtX09VSEx5TU1fN3E5ckRwRFA1TktwVVE5YzdRemlmZC1acEpSNk11Y1lseS1adkFEQU9GeXpHWUhkSXlUTklEZF9mQ2ozTEt3?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-04-10T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "식탁 위 ‘영원한 화학물질 ’PFAS(과불화화합물)’…독일 동물성 식품서 검출 &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2dGQ3RFZzV1JZOHRTelptcnhIWklUNndwYzZpMURYbURXZUtyanJuSG9vTEQ3WVF1Tjh2TnhndHhnMmhmT2hPLUNqdUlpX3M1aXhsSGF1M05ZWE55andHaV9tMlczRDQ?oc=5",
+      "title": "연세대 박은철 교수, \"가당음료 부담금, 설탕세 아닌 청소년 건강정책\" - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2dGQ3RFZzV1JZOHRTelptcnhIWklUNndwYzZpMURYbURXZUtyanJuSG9vTEQ3WVF1Tjh2TnhndHhnMmhmT2hPLUNqdUlpX3M1aXhsSGF1M05ZWE55andHaV9tMlczRDQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-08T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "연세대 박은철 교수, \"가당음료 부담금, 설탕세 아닌 청소년 건강정책\" &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fdUF0YVBNdnNDaVZTRHF5V2xzN0JIM1BjYnVERVF6aDFHTE1uZXktaHVBMHEtQTUzemo2azVXeVlTdnZRMTQxbl9HVnpvQ1h0MFRLdE1WNUZ3WmJtNGZTNDV4c0kwZDg?oc=5",
+      "title": "소비자, 설탕세 도입에 “제조사 패널티엔 찬성, 내 음료값 인상은 반대” - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fdUF0YVBNdnNDaVZTRHF5V2xzN0JIM1BjYnVERVF6aDFHTE1uZXktaHVBMHEtQTUzemo2azVXeVlTdnZRMTQxbl9HVnpvQ1h0MFRLdE1WNUZ3WmJtNGZTNDV4c0kwZDg?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-08T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "소비자, 설탕세 도입에 “제조사 패널티엔 찬성, 내 음료값 인상은 반대” &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVZXdIMFpPSE0tVWluSU16S19TREt3T1B6dWNER2x6eXg4TzFBWW5peVU2dzI0U2dvN01VOWxoc0VWaDZWV3lUNFBteG96NmRWNE1qbUtFVGRVak1uelVJMk9oSjF6ald0WnVhWEliblMtUQ?oc=5",
+      "title": "“콜라에 리터당 300원”…가당음료 ‘설탕세’ 현실화 되나 - 인더스트리뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVZXdIMFpPSE0tVWluSU16S19TREt3T1B6dWNER2x6eXg4TzFBWW5peVU2dzI0U2dvN01VOWxoc0VWaDZWV3lUNFBteG96NmRWNE1qbUtFVGRVak1uelVJMk9oSjF6ald0WnVhWEliblMtUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“콜라에 리터당 300원”…가당음료 ‘설탕세’ 현실화 되나 &nbsp;&nbsp; 인더스트리뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMHg3S00zSEl2ejFYZXRSakZyR3BkWE5DbWFpY182WG0tSGVaZ2xWTmg2c2JsYmJDYVlkdWQxY1dZb0htRlRuNzh5TXM0TVZvZU56Vg?oc=5",
+      "title": "“콜라 500㎖ 150원 더 붙는다”…가당음료 ‘설탕세’ 도입 논의 본격화 - 이투데이",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMHg3S00zSEl2ejFYZXRSakZyR3BkWE5DbWFpY182WG0tSGVaZ2xWTmg2c2JsYmJDYVlkdWQxY1dZb0htRlRuNzh5TXM0TVZvZU56Vg?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“콜라 500㎖ 150원 더 붙는다”…가당음료 ‘설탕세’ 도입 논의 본격화 &nbsp;&nbsp; 이투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtUUp4UnRqUDA3X2x2MFB2RldXUlZ5aEItV0VLcnNoWEVVd0stUmQ2ZGFLQXZqZlU0aWR1Uno3NW9FQkJTQUVrZmlBWUs4S0J1TFFhMG1YaW95NkRNQW9NRWlFNHZ6cFRnaEd3clBR?oc=5",
+      "title": "[토론] 설탕세 도입 논쟁…국민 건강권 보호냐 서민 물가 부담이냐 - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtUUp4UnRqUDA3X2x2MFB2RldXUlZ5aEItV0VLcnNoWEVVd0stUmQ2ZGFLQXZqZlU0aWR1Uno3NW9FQkJTQUVrZmlBWUs4S0J1TFFhMG1YaW95NkRNQW9NRWlFNHZ6cFRnaEd3clBR?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-04-07T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[토론] 설탕세 도입 논쟁…국민 건강권 보호냐 서민 물가 부담이냐 &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94TVk5ODhzZDFWeU9UN0ZuNWVCN3cwcVJkSlA3Vmk5OHJFRThtZ2VNbE9CLVF6NWFRMktqLUNhd2p0YnFTUXZaWWdlaWlfSHoyUUEySXk2S0lSdkR6TmdRemZyUGR1d2tHa3dPWGgtRUhNcERFbExfbG5aZkxCejA?oc=5",
+      "title": "설탕세 도입, 치과계도 ‘환영’… “정책 설계에 참여해야” - 헬스조선",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94TVk5ODhzZDFWeU9UN0ZuNWVCN3cwcVJkSlA3Vmk5OHJFRThtZ2VNbE9CLVF6NWFRMktqLUNhd2p0YnFTUXZaWWdlaWlfSHoyUUEySXk2S0lSdkR6TmdRemZyUGR1d2tHa3dPWGgtRUhNcERFbExfbG5aZkxCejA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-30T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 도입, 치과계도 ‘환영’… “정책 설계에 참여해야” &nbsp;&nbsp; 헬스조선",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwZ0lHUTdVamxDWUxPTkEzR2J0T2szUkpBWk44eGJmYmRjNjc1V1hhNnRFS0pkZXhkczl6Q0Z2WGV4OWEwQjRmUkY1Zk0wZC1kVHpqQlk4LWdHV3ZScC1heWg1bFpEblg1cWY1X2ZfZw?oc=5",
+      "title": "[EU PPWR PFAS 긴급 대응②] ‘수치’가 아니라 ‘설계’다 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwZ0lHUTdVamxDWUxPTkEzR2J0T2szUkpBWk44eGJmYmRjNjc1V1hhNnRFS0pkZXhkczl6Q0Z2WGV4OWEwQjRmUkY1Zk0wZC1kVHpqQlk4LWdHV3ZScC1heWg1bFpEblg1cWY1X2ZfZw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-03-25T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[EU PPWR PFAS 긴급 대응②] ‘수치’가 아니라 ‘설계’다 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tYy1XbXBvdWYyd1NWcmQybFFVeTNUdlZiRDBGanh3SmFKUVgwczdYTnkxNjBJbHBtWVdkQ0dBZDB2a3BQNUlrSnlaMFJCUnlTbkpHVENwc0xjenhpVm83ZmgxX1poRVRy?oc=5",
+      "title": "“설탕세 도입 논의…치과계 구강정책 주도적 역할해야” - 치의신보",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tYy1XbXBvdWYyd1NWcmQybFFVeTNUdlZiRDBGanh3SmFKUVgwczdYTnkxNjBJbHBtWVdkQ0dBZDB2a3BQNUlrSnlaMFJCUnlTbkpHVENwc0xjenhpVm83ZmgxX1poRVRy?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-25T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“설탕세 도입 논의…치과계 구강정책 주도적 역할해야” &nbsp;&nbsp; 치의신보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sanpHdDdEQmpjSHJZSG95Q2paLUZQazEwdTZwektXVTZVdXlneWp5VGlHQi1YTm5ISXU3SjFpd1pVeTQ0WXpLRjVjZjRsZGFrTG5TNHlfeE1FSEYxWHlkWEhPbWxsLXB6Mmc?oc=5",
+      "title": "허성무 의원, 설탕세 대안 ‘영양 등급제’ 도입 법적 근거 마련 나서 - 경남도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sanpHdDdEQmpjSHJZSG95Q2paLUZQazEwdTZwektXVTZVdXlneWp5VGlHQi1YTm5ISXU3SjFpd1pVeTQ0WXpLRjVjZjRsZGFrTG5TNHlfeE1FSEYxWHlkWEhPbWxsLXB6Mmc?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-24T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "허성무 의원, 설탕세 대안 ‘영양 등급제’ 도입 법적 근거 마련 나서 &nbsp;&nbsp; 경남도민일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rX2lhSmNwcmUzUXJLZjZ0VW5hcWx3Smlaa1JDQ3VYYUdlZnpOZGw2NzFOME1tM2JwdS1uenk5NWZIUXhvM1lNYUVZU2p5Y1E0ZFBUTUM3ckFSZWhKWGxwdVVEdXNhcnE5LXBXdTFtaw?oc=5",
+      "title": "설탕세, 과연 건강을 위한 처방인가? 또 하나의 규제인가?-하상도의 식품 바로보기(433) - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rX2lhSmNwcmUzUXJLZjZ0VW5hcWx3Smlaa1JDQ3VYYUdlZnpOZGw2NzFOME1tM2JwdS1uenk5NWZIUXhvM1lNYUVZU2p5Y1E0ZFBUTUM3ckFSZWhKWGxwdVVEdXNhcnE5LXBXdTFtaw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-23T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세, 과연 건강을 위한 처방인가? 또 하나의 규제인가?-하상도의 식품 바로보기(433) &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XdXFiNjFIMGRUNEdZZ1pwZFdqem9CVnp1OWRkb0tvdjliZmhYOUQ2aFJ2WGhmQS1TbjV6ck5jd1l0RnNXLU82ZENua0RmRnZLLU1DTzU5OFhMUGNDNFBoejNzTlBUdnctNHRnMVRaTQ?oc=5",
+      "title": "[EU PPWR PFAS 긴급 대응①] D-160 “8월이면 늦다”는 과장이 아니다 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XdXFiNjFIMGRUNEdZZ1pwZFdqem9CVnp1OWRkb0tvdjliZmhYOUQ2aFJ2WGhmQS1TbjV6ck5jd1l0RnNXLU82ZENua0RmRnZLLU1DTzU5OFhMUGNDNFBoejNzTlBUdnctNHRnMVRaTQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-03-18T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[EU PPWR PFAS 긴급 대응①] D-160 “8월이면 늦다”는 과장이 아니다 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IYm9qcW9aYlZkUjVaSjdvNWNUbGlkWVdleWZVN0NZVHhSeXNoaFFvYmt3SW8xN1dlRHhJMWZzLVpEd29ESnBkeXNKMEJKQlkzV3NaOGdpUXU2cmZJai1OOV93R3FKOWJYUXJVcU130gFyQVVfeXFMT2tZcURIV0NQejBUd1p0YmFnSFRXaVBzdnpESXJUbjlEMVlNMG1fa3VuMkQzVU0zV3hYRHlPT1Bhb1BseC1mc1BGMXVXRU5jdGhIVjU3LVAwd2lVYjRSQzlUOGE4RmxTdUxNdkY4ZkU5WXl3?oc=5",
+      "title": "설탕세(Sugar Tax) 도입 논의 재점화 - 법률신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IYm9qcW9aYlZkUjVaSjdvNWNUbGlkWVdleWZVN0NZVHhSeXNoaFFvYmt3SW8xN1dlRHhJMWZzLVpEd29ESnBkeXNKMEJKQlkzV3NaOGdpUXU2cmZJai1OOV93R3FKOWJYUXJVcU130gFyQVVfeXFMT2tZcURIV0NQejBUd1p0YmFnSFRXaVBzdnpESXJUbjlEMVlNMG1fa3VuMkQzVU0zV3hYRHlPT1Bhb1BseC1mc1BGMXVXRU5jdGhIVjU3LVAwd2lVYjRSQzlUOGE4RmxTdUxNdkY4ZkU5WXl3?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-16T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세(Sugar Tax) 도입 논의 재점화 &nbsp;&nbsp; 법률신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9laWE2Ukl3RkxNM2RfSzFFbDJCLUhSdEF5LUVTZTF2YnVPMUt1c3Nqdnp0N2hDWHZObXJvTEtmUVlmOGdUT1AtTGlZb0VWS3RsSTY2UnFtLTA1SnUxQ0Iwel9mc01jQQ?oc=5",
+      "title": "‘설탕세’ 입법 절차 본격화…가당음료 부담금 법안 복지위 상정 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9laWE2Ukl3RkxNM2RfSzFFbDJCLUhSdEF5LUVTZTF2YnVPMUt1c3Nqdnp0N2hDWHZObXJvTEtmUVlmOGdUT1AtTGlZb0VWS3RsSTY2UnFtLTA1SnUxQ0Iwel9mc01jQQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-13T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 입법 절차 본격화…가당음료 부담금 법안 복지위 상정 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Fb2NtandaRTN0Z0MyWWpSSkZnNTZuTUZyQjl3ajg0MHZzazV4bmZoTU9Dd0k4aWVIMGVJVFA0NDlXVE13VXhlR2NrVGREWEk5NTk1VDJOS3hTbGtBVkJaVGhMM1ZmeGppMjNRa0g2SE1welVmcVBiVkIxb9IBgAFBVV95cUxQTGl1U1FmRjRlaF9ZOVk0cHF4LWVfUUFBV0JwZXBfYWlJeWRUT05fTXd0Z2JzekI4cmlFVUxtZ01JQS11SXpWY2hyaEhmQ1RSMF9nM3YxUXRlOFBDRVZsd0h6ZlpiR25FZ3Q1YmpWZjhucTRieXUzeXZHY1VJRERHNg?oc=5",
+      "title": "국민 의견 물어 설탕세 포기, '등급 표시'한 싱가포르 … 당 35% 낮췄다 - 뉴데일리",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Fb2NtandaRTN0Z0MyWWpSSkZnNTZuTUZyQjl3ajg0MHZzazV4bmZoTU9Dd0k4aWVIMGVJVFA0NDlXVE13VXhlR2NrVGREWEk5NTk1VDJOS3hTbGtBVkJaVGhMM1ZmeGppMjNRa0g2SE1welVmcVBiVkIxb9IBgAFBVV95cUxQTGl1U1FmRjRlaF9ZOVk0cHF4LWVfUUFBV0JwZXBfYWlJeWRUT05fTXd0Z2JzekI4cmlFVUxtZ01JQS11SXpWY2hyaEhmQ1RSMF9nM3YxUXRlOFBDRVZsd0h6ZlpiR25FZ3Q1YmpWZjhucTRieXUzeXZHY1VJRERHNg?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-24T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "국민 의견 물어 설탕세 포기, '등급 표시'한 싱가포르 … 당 35% 낮췄다 &nbsp;&nbsp; 뉴데일리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTU91SXR3YVQ3eVY1R0xKeVpSOHpyNmN1RUdHTDlaVG9ZV05NTGVFeWY0U1dPTkZKSFRBbDNmdVdya2c4STZOTGpvNlFES1p4MVZOYXRWTGl6ZVA4TFJRM3ptYXViWjRNT2xB?oc=5",
+      "title": "설탕세 도입하면 국민건강 진짜 좋아질까? - 주간조선",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTU91SXR3YVQ3eVY1R0xKeVpSOHpyNmN1RUdHTDlaVG9ZV05NTGVFeWY0U1dPTkZKSFRBbDNmdVdya2c4STZOTGpvNlFES1p4MVZOYXRWTGl6ZVA4TFJRM3ptYXViWjRNT2xB?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-18T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 도입하면 국민건강 진짜 좋아질까? &nbsp;&nbsp; 주간조선",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GanlMcVp4SzBXbWIySE5lVUJJcExkNVFGNTkwMEhfMmUwdnBXUWFyZi1GQjUwMEIxZmdsVkUteVBrdmtGM3dXMGt2QzlmVTVKZUhVbFlBa2VIOE9XOEVUS3otSFdCZlpkSk1XY0Jn?oc=5",
+      "title": "설탕세 도입, 당류 저감을 위한 유효 적절한 수단인가? - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GanlMcVp4SzBXbWIySE5lVUJJcExkNVFGNTkwMEhfMmUwdnBXUWFyZi1GQjUwMEIxZmdsVkUteVBrdmtGM3dXMGt2QzlmVTVKZUhVbFlBa2VIOE9XOEVUS3otSFdCZlpkSk1XY0Jn?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-11T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 도입, 당류 저감을 위한 유효 적절한 수단인가? &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBURjBuMUlKdjVIaS1wS1NCNFRMc0VNYlRrM0hfaU52UFJqX215US1CbDlkNmdYdWlSTXI3anFaVmo3OV9SUTA1VXVhdGEyVVFsTDYzWHljOXAyZUVCV0RwQ1BNeUp1aWd3S0xOb2ZBRQ?oc=5",
+      "title": "‘설탕세’ 뜨거운 이슈…실효성 찬반 첨예 대립 - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBURjBuMUlKdjVIaS1wS1NCNFRMc0VNYlRrM0hfaU52UFJqX215US1CbDlkNmdYdWlSTXI3anFaVmo3OV9SUTA1VXVhdGEyVVFsTDYzWHljOXAyZUVCV0RwQ1BNeUp1aWd3S0xOb2ZBRQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-10T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 뜨거운 이슈…실효성 찬반 첨예 대립 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jbk5jeURySlRNQVZmR3kzYm51bDRPVEN6RERaOFlpX3JYYUpGUGs0Z0xGdWpmZmpvZ1RyY2c0dndUaklYX3ppTXVHOWxtaEVtQmxNNzBRTFoxbFJIY1F4VHRoLXZyQQ?oc=5",
+      "title": "‘설탕세’ 다시 국회로…김선민·이수진 법안, 무엇이 다른가 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jbk5jeURySlRNQVZmR3kzYm51bDRPVEN6RERaOFlpX3JYYUpGUGs0Z0xGdWpmZmpvZ1RyY2c0dndUaklYX3ppTXVHOWxtaEVtQmxNNzBRTFoxbFJIY1F4VHRoLXZyQQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-09T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 다시 국회로…김선민·이수진 법안, 무엇이 다른가 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxTXFsVTNZVm5sZVZlaXdlNXpIUi1zaWxMblMtb05zMXRYLUNxUE5nSlg0SWdHd1owQzNUY0UyMS1RZVROZ0lVVVhYUWUtVi1yd1Z5UA?oc=5",
+      "title": "설탕세 논란, 대체당은 얼마나 안전할까 - DongA Science",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxTXFsVTNZVm5sZVZlaXdlNXpIUi1zaWxMblMtb05zMXRYLUNxUE5nSlg0SWdHd1owQzNUY0UyMS1RZVROZ0lVVVhYUWUtVi1yd1Z5UA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-09T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕세 논란, 대체당은 얼마나 안전할까 &nbsp;&nbsp; DongA Science",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45UkZsWDJYTENFWkFEQzYyTkhsb3IwV2J1WjdhTFJ1Z3BBenh1NEV4SVNIbnFObU9ETGJPdl9nUjJGZjdPNUhBSnkycUM0cy16aXAwY1RQTW5oXzlYbUk4Z2lxMk1lOE1GdHUw?oc=5",
+      "title": "화학연, PFAS 등 환경오염물질 한 번에 검출하는 미세칩 개발 - BBS불교방송",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45UkZsWDJYTENFWkFEQzYyTkhsb3IwV2J1WjdhTFJ1Z3BBenh1NEV4SVNIbnFObU9ETGJPdl9nUjJGZjdPNUhBSnkycUM0cy16aXAwY1RQTW5oXzlYbUk4Z2lxMk1lOE1GdHUw?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-02-08T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "화학연, PFAS 등 환경오염물질 한 번에 검출하는 미세칩 개발 &nbsp;&nbsp; BBS불교방송",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQN0pEdVQ1SWZEVjloTFZKQ3hzU0ItdTFIdFVDVG0zMWZ2OEFOT1oyR21XekhPMHFDZTNJZFdvcG4xb2ZkaTAzcVRVV2w4UlF3dHJHRnFYemxpUQ?oc=5",
+      "title": "건강세? 설탕세? 설탕 부담금?···‘예방 정책 vs 소비자 부담’ 논쟁 본격화 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQN0pEdVQ1SWZEVjloTFZKQ3hzU0ItdTFIdFVDVG0zMWZ2OEFOT1oyR21XekhPMHFDZTNJZFdvcG4xb2ZkaTAzcVRVV2w4UlF3dHJHRnFYemxpUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-07T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "건강세? 설탕세? 설탕 부담금?···‘예방 정책 vs 소비자 부담’ 논쟁 본격화 &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Iajl6b1lRaFdJeEtiVUpLbzZrQVpfSG95aUk3TUl5dzJ2ZWxETTJBcjZCNzBCMTN3N1VmUURvZkVPdFh0MUpheWlyLVhDVGg3NG1kcHMwUk5CLXJkdllQaGZWNGtJWF9idFc2VQ?oc=5",
+      "title": "\"이미 제로 시대인데\"… '설탕세' 정말 효과 있을까 - 비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Iajl6b1lRaFdJeEtiVUpLbzZrQVpfSG95aUk3TUl5dzJ2ZWxETTJBcjZCNzBCMTN3N1VmUURvZkVPdFh0MUpheWlyLVhDVGg3NG1kcHMwUk5CLXJkdllQaGZWNGtJWF9idFc2VQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-05T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "\"이미 제로 시대인데\"… '설탕세' 정말 효과 있을까 &nbsp;&nbsp; 비즈워치",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mbDJOMVFUZEN2RUFsUTBQMzFaVTJ3UmVub09YdmE2c3BRT21kTkx3NDlSZkwzVS1fUHQtNXBSTXY2cUM0OUFDM2NlTnQ2Y2JjcEczYURxU2FpMXBrNVpQYlJXVQ?oc=5",
+      "title": "‘26년 8월 12일부터 유럽 제품·포장재 중금속·PFAS 제한... 규제 대응 어떻게? - 코스인코리아닷컴",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mbDJOMVFUZEN2RUFsUTBQMzFaVTJ3UmVub09YdmE2c3BRT21kTkx3NDlSZkwzVS1fUHQtNXBSTXY2cUM0OUFDM2NlTnQ2Y2JjcEczYURxU2FpMXBrNVpQYlJXVQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-02-04T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "‘26년 8월 12일부터 유럽 제품·포장재 중금속·PFAS 제한... 규제 대응 어떻게? &nbsp;&nbsp; 코스인코리아닷컴",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Y0Q1c1RCekd0SFNYYXdILXR6TjE0bkw0dW15bUFVeVZpT3hRTktPd1RVbjNnem9WYndPQ0NWYmd1Zzhya0tNc3RNdmxPd0R0OEhLZGw0WQ?oc=5",
+      "title": "이재명 대통령, 공공의료 재투자 '설탕세' 정치권·의료계 뭇매…\"기대 효과 미비·서민증세 불과\" - MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50Y0Q1c1RCekd0SFNYYXdILXR6TjE0bkw0dW15bUFVeVZpT3hRTktPd1RVbjNnem9WYndPQ0NWYmd1Zzhya0tNc3RNdmxPd0R0OEhLZGw0WQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-04T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "이재명 대통령, 공공의료 재투자 '설탕세' 정치권·의료계 뭇매…\"기대 효과 미비·서민증세 불과\" &nbsp;&nbsp; MEDI:GATE NEWS",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XWWRjUDBvVWQ0MjVzeC04ZVBfaTh0R2E2QWFIbWJfWlRlekY3eWZTeGNRbEM5Tlp0QVEzMEJ2R0U1a29tOEpvWkRXVzA0WDhYbEdLT2EtY21NbEc5OHJMLXJFYndUcnlHZE5jeTQ0MHgxdw?oc=5",
+      "title": "민주당도 '설탕세' 법안 발의…가당음료에 최대 2만 8000원 부담금 - 의협신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XWWRjUDBvVWQ0MjVzeC04ZVBfaTh0R2E2QWFIbWJfWlRlekY3eWZTeGNRbEM5Tlp0QVEzMEJ2R0U1a29tOEpvWkRXVzA0WDhYbEdLT2EtY21NbEc5OHJMLXJFYndUcnlHZE5jeTQ0MHgxdw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-03T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "민주당도 '설탕세' 법안 발의…가당음료에 최대 2만 8000원 부담금 &nbsp;&nbsp; 의협신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTRCVldRTGJHX0VGZ2pEVWpiako3VEdHajVoZTk4bks1MFVTNUMzS3dzcml5V2c3Q2dNVm0zTjdvZ1BTUDZzcUhxRnJRem9SWlh4M0tRWTRJQVZjY3daeEgzX1hVNENTN1plcWNuU01MLTBPSFp3eG1HMTl2cFZGd25OQmxfbWE0S3p3QmV3?oc=5",
+      "title": "[도청도설] 설탕세 - 국제신문",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTRCVldRTGJHX0VGZ2pEVWpiako3VEdHajVoZTk4bks1MFVTNUMzS3dzcml5V2c3Q2dNVm0zTjdvZ1BTUDZzcUhxRnJRem9SWlh4M0tRWTRJQVZjY3daeEgzX1hVNENTN1plcWNuU01MLTBPSFp3eG1HMTl2cFZGd25OQmxfbWE0S3p3QmV3?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-02T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[도청도설] 설탕세 &nbsp;&nbsp; 국제신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2Y0JvQkk5YmdhOTdpTlhoV1MtUVdaSXd5b05tbFNDOTY2OEFCZlFSVjVMZ2Zub1hvWFoyUnJTSHdMLUhaTjBncTRucUJhOUVzQ2c?oc=5",
+      "title": "해외 설탕세 도입 성공사례, 우리도 가능하다 - 더칼럼니스트",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2Y0JvQkk5YmdhOTdpTlhoV1MtUVdaSXd5b05tbFNDOTY2OEFCZlFSVjVMZ2Zub1hvWFoyUnJTSHdMLUhaTjBncTRucUJhOUVzQ2c?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-01T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "해외 설탕세 도입 성공사례, 우리도 가능하다 &nbsp;&nbsp; 더칼럼니스트",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yUlBMQ1o4SkF2YlN3aHk0QXpVUDREc1pKQjYyRWdfQTZld2FqN01kZV8tclBLTkVwdU5RT2ItTDF6REhBWUltR3JJTy1iQ0hPU1BuVnA2M0RpUQ?oc=5",
+      "title": "‘설탕세’는 비만 감소·건강증진에 효과가 있을까? - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yUlBMQ1o4SkF2YlN3aHk0QXpVUDREc1pKQjYyRWdfQTZld2FqN01kZV8tclBLTkVwdU5RT2ItTDF6REhBWUltR3JJTy1iQ0hPU1BuVnA2M0RpUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-31T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’는 비만 감소·건강증진에 효과가 있을까? &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WSHFkUnJFSU43RTE1cnIzUER1NjlZdVo2dndjSW45Nl84bDAxNEJGdUxfV0NyTTUzdWJBSzZZVWt0QXVuRFhLU3hKZHhmWE1yRWpDcFpIT2ZVazFoQVphWWVZanNXREJh?oc=5",
+      "title": "李대통령 언급 설탕세…‘필수의료 구세주’ 부상 - 데일리메디",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WSHFkUnJFSU43RTE1cnIzUER1NjlZdVo2dndjSW45Nl84bDAxNEJGdUxfV0NyTTUzdWJBSzZZVWt0QXVuRFhLU3hKZHhmWE1yRWpDcFpIT2ZVazFoQVphWWVZanNXREJh?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-31T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "李대통령 언급 설탕세…‘필수의료 구세주’ 부상 &nbsp;&nbsp; 데일리메디",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94bjdrSWkwVUpfeUY2MHRFNHlMNHQ2clhRdHZIZGZBQUxaUFlQRkhsbmtidzlwU2l3NUwzUGpyaFNEd1REY3VKX2tIR0RXc0o5Mk0yZGFyNE5ZbzF6RWNkX2NYSVNDUQ?oc=5",
+      "title": "[기획③] 설탕세에 GMO완전표시제까지… 가공식품 가격, 어디까지 오르나 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94bjdrSWkwVUpfeUY2MHRFNHlMNHQ2clhRdHZIZGZBQUxaUFlQRkhsbmtidzlwU2l3NUwzUGpyaFNEd1REY3VKX2tIR0RXc0o5Mk0yZGFyNE5ZbzF6RWNkX2NYSVNDUQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-30T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[기획③] 설탕세에 GMO완전표시제까지… 가공식품 가격, 어디까지 오르나 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBia21ZcW1QQUtyVklKNlkxdkt1QzNiUWppRE1KTmhPS1ctLTNTZ0xJTERYcW9DcTVYSGlfR2dKMTJ1OUdOYjBfUm9QY0tQVFNTcmZSM202cU11eG1faVNQemlwS3lGTlF1QjZMcEtYUWVZVjdsZkJOYtIBeEFVX3lxTE5yZ1lzQV9yRjlidnVySFktaFA2VHVvY2ZDMTdwZlFMcjNJNEM2aXpMYTQyc0FoYUR5SDJPNXhYU0Nhc3Z1XzVmT2tEZXp2VGw2YWtmbUNMYTRJcTVfRFdsRmZibWpvaVhpQjRYVDBQaHozUG5EalpELQ?oc=5",
+      "title": "이재명 대통령 \"설탕세 아닌 설탕 부담금 의견 물은 것\"‥잇따라 정정 요청 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBia21ZcW1QQUtyVklKNlkxdkt1QzNiUWppRE1KTmhPS1ctLTNTZ0xJTERYcW9DcTVYSGlfR2dKMTJ1OUdOYjBfUm9QY0tQVFNTcmZSM202cU11eG1faVNQemlwS3lGTlF1QjZMcEtYUWVZVjdsZkJOYtIBeEFVX3lxTE5yZ1lzQV9yRjlidnVySFktaFA2VHVvY2ZDMTdwZlFMcjNJNEM2aXpMYTQyc0FoYUR5SDJPNXhYU0Nhc3Z1XzVmT2tEZXp2VGw2YWtmbUNMYTRJcTVfRFdsRmZibWpvaVhpQjRYVDBQaHozUG5EalpELQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-29T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "이재명 대통령 \"설탕세 아닌 설탕 부담금 의견 물은 것\"‥잇따라 정정 요청 &nbsp;&nbsp; MBC 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEhqMkh5TElUc05Fekk5VlVJZDF5RlZiUmpRU2dadkdQRXlFNHUtSS1RRDNPdzdudFQ4aGxNSjRlYTlMR3BUN3pscGN0RldEcTg4N1dYNWZDZTgycTA2VWdINFlTOG9tZEYxWVl0SWFFX21rd0piR2N3OE9QbW9ORDNWdHhhRVJFdFVqQlhn?oc=5",
+      "title": "李 대통령이 다시 띄운 '설탕세'...국민 80%가 찬성한다는데 식품 업계는 원가 인상 요인될라 전전긍긍 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEhqMkh5TElUc05Fekk5VlVJZDF5RlZiUmpRU2dadkdQRXlFNHUtSS1RRDNPdzdudFQ4aGxNSjRlYTlMR3BUN3pscGN0RldEcTg4N1dYNWZDZTgycTA2VWdINFlTOG9tZEYxWVl0SWFFX21rd0piR2N3OE9QbW9ORDNWdHhhRVJFdFVqQlhn?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "李 대통령이 다시 띄운 '설탕세'...국민 80%가 찬성한다는데 식품 업계는 원가 인상 요인될라 전전긍긍 &nbsp;&nbsp; 조선일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wb211dlU0TkFuaFhJWmh1V1BRaUZ6VUVkQnZxMkxObHVGeWd6Nnl0bHprV2d2Uld4dlpUcHRhb0s5UC02Wkg2WEw1dnpDNTc4eHhiMjZQS014M1dmQUhtbEsydVdqelVWSzF3OUQ0dllMb0U?oc=5",
+      "title": "李대통령 \"설탕세 괜찮을까요?\"…유럽은 이미 답했다 - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wb211dlU0TkFuaFhJWmh1V1BRaUZ6VUVkQnZxMkxObHVGeWd6Nnl0bHprV2d2Uld4dlpUcHRhb0s5UC02Wkg2WEw1dnpDNTc4eHhiMjZQS014M1dmQUhtbEsydVdqelVWSzF3OUQ0dllMb0U?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "李대통령 \"설탕세 괜찮을까요?\"…유럽은 이미 답했다 &nbsp;&nbsp; 마켓인",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yT0Zod0ZhVVp2WWltNTY0dHZqbWRFelpNam5maklXeTJaYmNwdFhnaE1qcC0tYnRwdTlJQUNSNFBmWXR5NXgtS1F4UEtzRmFpb2hDTDlSWkZzdw?oc=5",
+      "title": "건강 증진용 ‘설탕세’, 탄산음료·과자까지 전방위 가격 상승 우려···결국 서민 부담 커질수도 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yT0Zod0ZhVVp2WWltNTY0dHZqbWRFelpNam5maklXeTJaYmNwdFhnaE1qcC0tYnRwdTlJQUNSNFBmWXR5NXgtS1F4UEtzRmFpb2hDTDlSWkZzdw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "건강 증진용 ‘설탕세’, 탄산음료·과자까지 전방위 가격 상승 우려···결국 서민 부담 커질수도 &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93aktTcjBaVWxuNVA5OHJ1T01RLVFpZzUxUW92WnZZNkJuYWxDeUF6bzZaR3dlaVlkWUFXZGdKakRFUG1pVkpIMUJpZnNmSW5zZ3NhWnF0bnREZw?oc=5",
+      "title": "‘설탕세’ 논란 재점화, 식품업계 “소비자 부담 불가피”···“다음은 소금세?” 반응도 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93aktTcjBaVWxuNVA5OHJ1T01RLVFpZzUxUW92WnZZNkJuYWxDeUF6bzZaR3dlaVlkWUFXZGdKakRFUG1pVkpIMUJpZnNmSW5zZ3NhWnF0bnREZw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 논란 재점화, 식품업계 “소비자 부담 불가피”···“다음은 소금세?” 반응도 &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Dd05kenNSa0dNeVcxUXFNekx6RFhVcFp2clFDQ1NvNWtLcEYxOWJRQ0RIS3EyTHM2TURMU2I3dGdQeWNzYlNIUmtpVG0yUm1pNzljMmp1NDB3UdIBX0FVX3lxTE01amoxdHFtLXJzWWtZZGhOcTNkam43WTIyZUtINkg2dDc5M3AybHJNU1UyVks5c09VRTBhajJhR0ZYWHlKTmNYQkluRU9VWUJPQUJBUXFFNDVyd1BXZjl3?oc=5",
+      "title": "[여적] 설탕세와 간접세 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Dd05kenNSa0dNeVcxUXFNekx6RFhVcFp2clFDQ1NvNWtLcEYxOWJRQ0RIS3EyTHM2TURMU2I3dGdQeWNzYlNIUmtpVG0yUm1pNzljMmp1NDB3UdIBX0FVX3lxTE01amoxdHFtLXJzWWtZZGhOcTNkam43WTIyZUtINkg2dDc5M3AybHJNU1UyVks5c09VRTBhajJhR0ZYWHlKTmNYQkluRU9VWUJPQUJBUXFFNDVyd1BXZjl3?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[여적] 설탕세와 간접세 &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVc2k2LVBiS3BxUTh3aWE4RTBlYUJmbFBZX3A1VE1PSmZDSTZvUklVNUg5Rzd5aDNKazg3VnQxUXVnaDdfMFJkeXUtNlRXeG41WTRHczA2TG1uczZIOFVLWGJXRGJEY0MyZW5Wa3BxTdIBc0FVX3lxTE9pejR1YWlLZG41dzgyMlQxUHFiUlJhd2xtLTVaR2ZBSFNNZXZFeTJuOUhwNVlMX1BsMHZ2dWN5ZDN1M0VydkVrLVpibV93Z05vak0wRHdmdXpFLUljbkFiSmEyRnRSam15SXpQZFZSeFRNT2M?oc=5",
+      "title": "FDA, 의회 요구에 따른 MoCRA 보고서에 화장품 속 PFAS 사용 평가 공개 - 우먼타임스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVc2k2LVBiS3BxUTh3aWE4RTBlYUJmbFBZX3A1VE1PSmZDSTZvUklVNUg5Rzd5aDNKazg3VnQxUXVnaDdfMFJkeXUtNlRXeG41WTRHczA2TG1uczZIOFVLWGJXRGJEY0MyZW5Wa3BxTdIBc0FVX3lxTE9pejR1YWlLZG41dzgyMlQxUHFiUlJhd2xtLTVaR2ZBSFNNZXZFeTJuOUhwNVlMX1BsMHZ2dWN5ZDN1M0VydkVrLVpibV93Z05vak0wRHdmdXpFLUljbkFiSmEyRnRSam15SXpQZFZSeFRNT2M?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-01-13T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "FDA, 의회 요구에 따른 MoCRA 보고서에 화장품 속 PFAS 사용 평가 공개 &nbsp;&nbsp; 우먼타임스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tY01LMjVaTmI1Q1NRTHJ0N0xJZUtESlZ2NFVYM1VEakpyOURDWUxJYzJUWThBYldrNVA5TDVGdUtRRC1aQWJWMEV3NWpfazJ5dGtrMzdDZlI2OGfSAWBBVV95cUxQcDQycHVJRTltY1pRRXR2SDN5QVJfVnp6TW9keTJ0YTJlZ2V3M29uZER0RC00THhxU3FuWW1PSlJUVWpmT01jQklmVWQ3c2NMT2xaS2lSZFZCNllIZU1mWUg?oc=5",
+      "title": "[건강포커스] \"영원한 화학물질 PFAS, 청소년 간질환 위험 3배 높일 수 있어\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tY01LMjVaTmI1Q1NRTHJ0N0xJZUtESlZ2NFVYM1VEakpyOURDWUxJYzJUWThBYldrNVA5TDVGdUtRRC1aQWJWMEV3NWpfazJ5dGtrMzdDZlI2OGfSAWBBVV95cUxQcDQycHVJRTltY1pRRXR2SDN5QVJfVnp6TW9keTJ0YTJlZ2V3M29uZER0RC00THhxU3FuWW1PSlJUVWpmT01jQklmVWQ3c2NMT2xaS2lSZFZCNllIZU1mWUg?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-01-07T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[건강포커스] \"영원한 화학물질 PFAS, 청소년 간질환 위험 3배 높일 수 있어\" &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0eWE4bHVqZWE1S09ITnBSM1B3T19PbEdoWVRkM3BSNTFkVXc2NFRCQW5aUVREbWdFMkpIUnlpZFRua0psU21N?oc=5",
+      "title": "영원한 화학물질 PFAS를 강력히 규제하는 EU - 브런치",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0eWE4bHVqZWE1S09ITnBSM1B3T19PbEdoWVRkM3BSNTFkVXc2NFRCQW5aUVREbWdFMkpIUnlpZFRua0psU21N?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-12-29T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "영원한 화학물질 PFAS를 강력히 규제하는 EU &nbsp;&nbsp; 브런치",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43cmJpVzFFdHNpSTMyT2xyNE1FVlNYTGNzUVVvMHEyYW9LWmd5OUxRTmI1OVROZmRZdG45akRwcmljb1RSMHRzTW1nSlRWWkVoLU9NeWlDcjNMd1FsZHk2N2RR?oc=5",
+      "title": "커피 디카페인 함량 '최대 5배'…내년 규제 강화, 가격 인상 가능성? - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43cmJpVzFFdHNpSTMyT2xyNE1FVlNYTGNzUVVvMHEyYW9LWmd5OUxRTmI1OVROZmRZdG45akRwcmljb1RSMHRzTW1nSlRWWkVoLU9NeWlDcjNMd1FsZHk2N2RR?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2025-11-24T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "커피 디카페인 함량 '최대 5배'…내년 규제 강화, 가격 인상 가능성? &nbsp;&nbsp; 아시아경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45T1VYNXY1S25CUkZ4alcxTFNXdzU2ZGstUnEtb0N2WnI3ZWJCcTJvc1lpb1VjVi1NcVIyY0JDSHFOMGxaTkVSLXVwU3haMjJHQVFpZ2dQVVB5eWNJcUtPRFlOeEdOS3hUcUNWUQ?oc=5",
+      "title": "“PFAS도 거른다”... 독일 브리타, 차세대 정수 필터 성능 입증 - 뉴스탭",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45T1VYNXY1S25CUkZ4alcxTFNXdzU2ZGstUnEtb0N2WnI3ZWJCcTJvc1lpb1VjVi1NcVIyY0JDSHFOMGxaTkVSLXVwU3haMjJHQVFpZ2dQVVB5eWNJcUtPRFlOeEdOS3hUcUNWUQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-10-18T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "“PFAS도 거른다”... 독일 브리타, 차세대 정수 필터 성능 입증 &nbsp;&nbsp; 뉴스탭",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1V2poUUdrVTlOMmZ4c0JzYlRlZ2ZqUktubWRGYU1xUEFISG5vWXpHV1J2cEpFUXk0YmwtMU5IcmlzVEZZRC1ZUjFkNkJ3NElVODlneklZeEIxMmNqVF9ORy1Idm5obVppNVlmYzF0SQ?oc=5",
+      "title": "설탕세, 간장 분류, GMO표시, 고카페인음료 논란을 보면서-김태민 변호사의 푸드테크와 산업 톡톡(41) - 식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1V2poUUdrVTlOMmZ4c0JzYlRlZ2ZqUktubWRGYU1xUEFISG5vWXpHV1J2cEpFUXk0YmwtMU5IcmlzVEZZRC1ZUjFkNkJ3NElVODlneklZeEIxMmNqVF9ORy1Idm5obVppNVlmYzF0SQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2025-09-22T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages",
+        "Caffeine"
+      ],
+      "summary": "설탕세, 간장 분류, GMO표시, 고카페인음료 논란을 보면서-김태민 변호사의 푸드테크와 산업 톡톡(41) &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZV2V5Z1p4U1Z1Z1pRam4ySEpha1ZjWkpEbVlzVnNJNzBXSGo3UU9hSUNxUF9PMUV3NGw2TmV6dXIxblM0RUJUMUhrcHRXUQ?oc=5",
+      "title": "\"카페인 아닌 독\"...英 '고카페인 음료' 청소년 판매 금지령 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZV2V5Z1p4U1Z1Z1pRam4ySEpha1ZjWkpEbVlzVnNJNzBXSGo3UU9hSUNxUF9PMUV3NGw2TmV6dXIxblM0RUJUMUhrcHRXUQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2025-09-04T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "\"카페인 아닌 독\"...英 '고카페인 음료' 청소년 판매 금지령 &nbsp;&nbsp; 전자신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xZno1MmlEVG0xV1l2YThfVDd0R1EzVGlOYUMtQTFYQVJIYjBWMkNMc29VUFo0WUZJSEtrVDMyUGdqNi1TU0pNblFoSW8xbXhHdHprdTk2YXh0Vld5bGdN?oc=5",
+      "title": "NSF, 한국에 PFAS 프리 인증 도입 - 뉴스와이어",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xZno1MmlEVG0xV1l2YThfVDd0R1EzVGlOYUMtQTFYQVJIYjBWMkNMc29VUFo0WUZJSEtrVDMyUGdqNi1TU0pNblFoSW8xbXhHdHprdTk2YXh0Vld5bGdN?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-09-04T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "NSF, 한국에 PFAS 프리 인증 도입 &nbsp;&nbsp; 뉴스와이어",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TT3M5TURsal9RUEVsRWZpRkZHTEUyNXVtcEsxSVhTWThLR3VwZzZ1LTVVV25uSlA1V0kzVTJkNER1SzI5QzBOeWdVcXd3c2lQbXFvU3EzT3BUVXdRZm5wZEhTWFI5VlEyX3IyRDFB?oc=5",
+      "title": "식품에서의 PFAS(과불화화합물) 규제에 관한 해외 동향 - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TT3M5TURsal9RUEVsRWZpRkZHTEUyNXVtcEsxSVhTWThLR3VwZzZ1LTVVV25uSlA1V0kzVTJkNER1SzI5QzBOeWdVcXd3c2lQbXFvU3EzT3BUVXdRZm5wZEhTWFI5VlEyX3IyRDFB?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-06-11T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "식품에서의 PFAS(과불화화합물) 규제에 관한 해외 동향 &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWkRXSVdWRmU2YVZvZ0w2RkJySFhFX2E3elFIR3dqQ3h5S3pvWm1UQzh5eFBSQWtzNkxjclZtYVFUSV9ERW5UWl95LXVuQTQ0YjJpREIyZVBjTHFtTUwxengyZ2s0aU0?oc=5",
+      "title": "[청년발언대] 10대·20대 고카페인 음료 섭취 증가…돌연사 위험성 경고 - 청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWkRXSVdWRmU2YVZvZ0w2RkJySFhFX2E3elFIR3dqQ3h5S3pvWm1UQzh5eFBSQWtzNkxjclZtYVFUSV9ERW5UWl95LXVuQTQ0YjJpREIyZVBjTHFtTUwxengyZ2s0aU0?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2025-04-20T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[청년발언대] 10대·20대 고카페인 음료 섭취 증가…돌연사 위험성 경고 &nbsp;&nbsp; 청년일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qTHNQNmY4bzFDWU1GZHU0WkVKU0RZWllGR09iU0ZVLVhtRm5CT09ydm43ZEJhVzBHaTdNNWk2bFA1ZFpQV1Frb0NMWFlvVG1MOW5OQnF4T1MwVWtXd3hOR2VqUFozRjg?oc=5",
+      "title": "[식품硏 리포트] 식품 속 ‘영원한 화학물질’ 감시 체계 첫발…PFAS 분석법 국가표준 등재 - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qTHNQNmY4bzFDWU1GZHU0WkVKU0RZWllGR09iU0ZVLVhtRm5CT09ydm43ZEJhVzBHaTdNNWk2bFA1ZFpQV1Frb0NMWFlvVG1MOW5OQnF4T1MwVWtXd3hOR2VqUFozRjg?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-04-16T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[식품硏 리포트] 식품 속 ‘영원한 화학물질’ 감시 체계 첫발…PFAS 분석법 국가표준 등재 &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyLXd3MmpEM043ZlJ4Mk9uQTVzX2hhRVFza0oydWVYbGxEaDZ1RVAzSXc5VC1oTTFFQTNZSmRuZVhIN0xXWTR6RHhWaWFtOHFPUURqV1lJVEF3NDNmeEp6UFpnenRJa0Z1c1E?oc=5",
+      "title": "식품연, 국내 최초로 과불화화합물 분석법 국가표준시험법 등재 - 전북제일신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyLXd3MmpEM043ZlJ4Mk9uQTVzX2hhRVFza0oydWVYbGxEaDZ1RVAzSXc5VC1oTTFFQTNZSmRuZVhIN0xXWTR6RHhWaWFtOHFPUURqV1lJVEF3NDNmeEp6UFpnenRJa0Z1c1E?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-04-11T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "식품연, 국내 최초로 과불화화합물 분석법 국가표준시험법 등재 &nbsp;&nbsp; 전북제일신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jdVdvRktJa1JxLTZVOXYybDN0OTc1M1ZTRlFoSXVrb1dkYUZIU3lCMkZRdUl1OVBnQlB6STgwSDJmc2VMM2dreFZaZFg5bTlWaUhvczZuS3M5Z0lULXc1NzRQMUdQWmFITDFlNXBB?oc=5",
+      "title": "식품 속 과불화화합물 검출 기술 개발 - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jdVdvRktJa1JxLTZVOXYybDN0OTc1M1ZTRlFoSXVrb1dkYUZIU3lCMkZRdUl1OVBnQlB6STgwSDJmc2VMM2dreFZaZFg5bTlWaUhvczZuS3M5Z0lULXc1NzRQMUdQWmFITDFlNXBB?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-04-11T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "식품 속 과불화화합물 검출 기술 개발 &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SWGVCOGY1MHJ0TUZ0RFNhWDFLM05qNGQ2MUlydEJsRXRYTl8xY29tY0psX3F3RTk0S2YyRklfck9ycWlkdVE?oc=5",
+      "title": "美 캘리포니아, “PFAS 금지” - TIN뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SWGVCOGY1MHJ0TUZ0RFNhWDFLM05qNGQ2MUlydEJsRXRYTl8xY29tY0psX3F3RTk0S2YyRklfck9ycWlkdVE?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2025-02-27T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "美 캘리포니아, “PFAS 금지” &nbsp;&nbsp; TIN뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01czlTZ3B3YjF5TjZSdXl1Xzh4WVpfc0JPdGRSc1Z1RVcxcFhuWWFNakx3MHV2M1g2UWI2T0F1akxUV2ZnSW9XbUxocGlJVWFtdjhKek9vcmt2cnJiV1NlQ3FfTEI5WWc?oc=5",
+      "title": "‘영원한 화학물질’ PFAS, 식품 패키지 통해 환경‧인간건강 위협↑ - 아이티데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01czlTZ3B3YjF5TjZSdXl1Xzh4WVpfc0JPdGRSc1Z1RVcxcFhuWWFNakx3MHV2M1g2UWI2T0F1akxUV2ZnSW9XbUxocGlJVWFtdjhKek9vcmt2cnJiV1NlQ3FfTEI5WWc?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-08-13T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "‘영원한 화학물질’ PFAS, 식품 패키지 통해 환경‧인간건강 위협↑ &nbsp;&nbsp; 아이티데일리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTUdiQ3VNZXQzajJVX0d3TlJFVzhUeUxZSElXY3ZyV2czeElza0dYVHJjZXhzbFpBc1RXZXpaWTFGYl9QLXJHUlVVRlFHVUpTVURxTHAyOTdpWmN3VlFFNA?oc=5",
+      "title": "화장품의 ‘과불화화합물(PFAS) 퇴출’ 가시화... 12종 분석법 가이드 개발 - CNC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTUdiQ3VNZXQzajJVX0d3TlJFVzhUeUxZSElXY3ZyV2czeElza0dYVHJjZXhzbFpBc1RXZXpaWTFGYl9QLXJHUlVVRlFHVUpTVURxTHAyOTdpWmN3VlFFNA?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-05-27T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "화장품의 ‘과불화화합물(PFAS) 퇴출’ 가시화... 12종 분석법 가이드 개발 &nbsp;&nbsp; CNC NEWS",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MNVA2TVhQVVg2aGoxYWJSYTkwNTVLMXdPcG42N2JRc3dVNzRUZEJqRHhjNmpwVkpnSHM2Z1d5dF9mUjdvbXZ3bU1yWkJ5M0owMnZVRF9vMUNnbDjSAWBBVV95cUxQTG04am1GU25KSkZMTWRXZVpGLWxpdHpodnlKa2hidzdaZGNFS25fWlNKN3VmTnNWVDBzM2hKb1ZuUnlJbUxUc05YcVcweEd0MU5ZdmJTdHBNUUEySF9hbU8?oc=5",
+      "title": "[사이테크+] '영원한 유해 화학물질' PFAS 분해 방법 찾았다 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MNVA2TVhQVVg2aGoxYWJSYTkwNTVLMXdPcG42N2JRc3dVNzRUZEJqRHhjNmpwVkpnSHM2Z1d5dF9mUjdvbXZ3bU1yWkJ5M0owMnZVRF9vMUNnbDjSAWBBVV95cUxQTG04am1GU25KSkZMTWRXZVpGLWxpdHpodnlKa2hidzdaZGNFS25fWlNKN3VmTnNWVDBzM2hKb1ZuUnlJbUxUc05YcVcweEd0MU5ZdmJTdHBNUUEySF9hbU8?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-05-10T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[사이테크+] '영원한 유해 화학물질' PFAS 분해 방법 찾았다 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kTzYtVlR0WUppMXRGcjRqamlPS3g5SnZHTm1PNnBib1poZXRSZnFMZzJvdF9penhvT1hNMEV2SkpxcDJzVjNnQzBvOFVBSUltcGdRNGxvWnhTbTTSAWBBVV95cUxNUkNIbFNMeklzRXFtTGpLUlhDWFlRYnVQMWxIVXJXUXRFQTFuQWpwdWlGR2cwVGlURUpFaVJQSG1iZUNkZE0zRS1rREdkQUxvc1dZbXlaTC04eUZXRnU3SWY?oc=5",
+      "title": "[사이테크+] \"물속 '영원한 유해 화학물질' PFAS, 고성능 센서로 즉석 검출\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kTzYtVlR0WUppMXRGcjRqamlPS3g5SnZHTm1PNnBib1poZXRSZnFMZzJvdF9penhvT1hNMEV2SkpxcDJzVjNnQzBvOFVBSUltcGdRNGxvWnhTbTTSAWBBVV95cUxNUkNIbFNMeklzRXFtTGpLUlhDWFlRYnVQMWxIVXJXUXRFQTFuQWpwdWlGR2cwVGlURUpFaVJQSG1iZUNkZE0zRS1rREdkQUxvc1dZbXlaTC04eUZXRnU3SWY?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-03-12T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "[사이테크+] \"물속 '영원한 유해 화학물질' PFAS, 고성능 센서로 즉석 검출\" &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtZ3BpTFU2b0o5RnNUVUdXbXJGMkNuaGpfb3VnWkhQTS1mS0FwUHdpOWJaOTktSy1mekdlQ0pjNzU1NHBGMUhPQjFRNXkzNWlOT2x0bkNPMG9pdXlVRzRQMTU0d2FFdUFPaGlLalJ4eWloOWFmRDBKUncwem5LYms?oc=5",
+      "title": "암 발병 위험 높이는 ‘PFAS’… 어디에 들었을까? - 헬스조선",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtZ3BpTFU2b0o5RnNUVUdXbXJGMkNuaGpfb3VnWkhQTS1mS0FwUHdpOWJaOTktSy1mekdlQ0pjNzU1NHBGMUhPQjFRNXkzNWlOT2x0bkNPMG9pdXlVRzRQMTU0d2FFdUFPaGlLalJ4eWloOWFmRDBKUncwem5LYms?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-03-07T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "암 발병 위험 높이는 ‘PFAS’… 어디에 들었을까? &nbsp;&nbsp; 헬스조선",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Y3g5ek5HdXJuamsxSmZDZVhpSEJ1bi1EcU9yMk5pR3hZTE1zbzBDQVUwNVMtY3JrQzNNQ2hockZleVJIbnIteUtITmhJUE9RSTZpOFEtRkljTEXSAWBBVV95cUxONDhMTHlKRGlCQjJaZjEzLVlGSnJCZzFneFRaN2d6eU93NWZhRTFRSDQtUWhjMFJHSHRJbE1vY0REblZwbDQzSElzYTNaMDFiNEZkSF9VQzBxY3YtUVJDcks?oc=5",
+      "title": "FDA \"'영원한 화학물질' PFAS 함유 식품 포장재 퇴출\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Y3g5ek5HdXJuamsxSmZDZVhpSEJ1bi1EcU9yMk5pR3hZTE1zbzBDQVUwNVMtY3JrQzNNQ2hockZleVJIbnIteUtITmhJUE9RSTZpOFEtRkljTEXSAWBBVV95cUxONDhMTHlKRGlCQjJaZjEzLVlGSnJCZzFneFRaN2d6eU93NWZhRTFRSDQtUWhjMFJHSHRJbE1vY0REblZwbDQzSElzYTNaMDFiNEZkSF9VQzBxY3YtUVJDcks?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-02-29T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "FDA \"'영원한 화학물질' PFAS 함유 식품 포장재 퇴출\" &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UTVh3LXdvSXpPQVN2UDAyQXBRRk1JejNONmlUN3ZrRW40RHUzTUJjYnVlNnZmWXFmX3hnUDI3N2hZWC01b3NVc1g5dkY3V0pJUGRQYnlyUlNVdE5PSXNOa1RB?oc=5",
+      "title": "외식과 배달음식이 '혈중 PFAS 농도' 높인다...이유는? - 뉴스;트리",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UTVh3LXdvSXpPQVN2UDAyQXBRRk1JejNONmlUN3ZrRW40RHUzTUJjYnVlNnZmWXFmX3hnUDI3N2hZWC01b3NVc1g5dkY3V0pJUGRQYnlyUlNVdE5PSXNOa1RB?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2024-02-20T08:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "외식과 배달음식이 '혈중 PFAS 농도' 높인다...이유는? &nbsp;&nbsp; 뉴스;트리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvUGNHTjBYSmltakMxYzJCV1ZOS3laeWJDTTdDa3lKMF9HemllY0tMbWYwZE9KY0pZUnNicFhtSjBtNzdnY0IzTkl4Qk45RU5fNDJCUC1GQWxlcUt5OGxNUmI3QWJwZDQ?oc=5",
+      "title": "美 캘리포니아주, PFAS 함유 식품포장재 등 단계적 규제 시행 - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvUGNHTjBYSmltakMxYzJCV1ZOS3laeWJDTTdDa3lKMF9HemllY0tMbWYwZE9KY0pZUnNicFhtSjBtNzdnY0IzTkl4Qk45RU5fNDJCUC1GQWxlcUt5OGxNUmI3QWJwZDQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2023-03-21T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "美 캘리포니아주, PFAS 함유 식품포장재 등 단계적 규제 시행 &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZk9hZjVBUU5ZMWVSRU5IMzdQQjZjSUJndVpXNFUxNUphbHB5SFl5NFhlQ19Tcnplbndwb1hMN1ZtQnBqSlh5cndSdDRiTlRDU0NDQmxXS3NWRk1kZHc?oc=5",
+      "title": "햄버거 포장지 발암물질 PFAS 범벅…”퇴출 약속 안지켜” - KNEWSLA",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xZk9hZjVBUU5ZMWVSRU5IMzdQQjZjSUJndVpXNFUxNUphbHB5SFl5NFhlQ19Tcnplbndwb1hMN1ZtQnBqSlh5cndSdDRiTlRDU0NDQmxXS3NWRk1kZHc?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2022-03-26T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "햄버거 포장지 발암물질 PFAS 범벅…”퇴출 약속 안지켜” &nbsp;&nbsp; KNEWSLA",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxRmhHbGpDc014RGQ0VVpBZVVKYjlHclBRakpiazZjZ2htdVlaNmdzTm1aOEg2WWt5X2V2WHJ6aDh4cENhRTVOV1NwTDJjR2JzcnZrOHo3VGJiWVNpcjhaLQ?oc=5",
+      "title": "미국·캐나다, 과불화화합물(PFAS) 화장품 사용 경고 - CNC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxRmhHbGpDc014RGQ0VVpBZVVKYjlHclBRakpiazZjZ2htdVlaNmdzTm1aOEg2WWt5X2V2WHJ6aDh4cENhRTVOV1NwTDJjR2JzcnZrOHo3VGJiWVNpcjhaLQ?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2021-06-16T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "미국·캐나다, 과불화화합물(PFAS) 화장품 사용 경고 &nbsp;&nbsp; CNC NEWS",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CNTM5eGRuU0o1LUwxZ1BGOVdtZ2FZUUVPVU1Ec0tpYmYzdlhYMVZKUVRsZEl0RU1Pa3RTa0FFSHNlXy01MEFRTlozeUVtVmNWOVE3UGxpMEc5QU5QOWMyNFVDRUVUZTlVeXZ6Ylpfajl0WWY5X2c?oc=5",
+      "title": "식수·햄버거 포장재에 함유된 발암물질 'PFAS'...국내는? \"아직 이상없어도 강하게 검사할 것\" - 그린포스트코리아",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CNTM5eGRuU0o1LUwxZ1BGOVdtZ2FZUUVPVU1Ec0tpYmYzdlhYMVZKUVRsZEl0RU1Pa3RTa0FFSHNlXy01MEFRTlozeUVtVmNWOVE3UGxpMEc5QU5QOWMyNFVDRUVUZTlVeXZ6Ylpfajl0WWY5X2c?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2020-08-28T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "식수·햄버거 포장재에 함유된 발암물질 'PFAS'...국내는? \"아직 이상없어도 강하게 검사할 것\" &nbsp;&nbsp; 그린포스트코리아",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ERGJFV3o3S0dOMkRHa2V0WF9rUldFTWZIUEhIdTByTWVkODVmVC1WNWlLVXRFcWg5MzYwVElJM3pfRUc2RktOZU96MjI1RmZGMnlfOG9ZeVEzZ2tDVElDOFRkZ2lPdw?oc=5",
+      "title": "[기고] 고카페인 음료 판매제한 지역 확대에 대한 고찰 - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ERGJFV3o3S0dOMkRHa2V0WF9rUldFTWZIUEhIdTByTWVkODVmVC1WNWlLVXRFcWg5MzYwVElJM3pfRUc2RktOZU96MjI1RmZGMnlfOG9ZeVEzZ2tDVElDOFRkZ2lPdw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2020-05-28T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[기고] 고카페인 음료 판매제한 지역 확대에 대한 고찰 &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTSHFSR1Y1R0d3WFBpM2FRU1V0dFFhbEd6WUZEeXE5NUt5b05JcjdlWjhfSHZCQmVrYkxITlhiUE8zUTRmQ0lUS2w4bVdyaDJzN2pnVVJHbklSUTdaencxSnRmRWxjdw?oc=5",
+      "title": "“고카페인음료 판매제한 지역 확대는 효율성 없는 산업 규제” - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTSHFSR1Y1R0d3WFBpM2FRU1V0dFFhbEd6WUZEeXE5NUt5b05JcjdlWjhfSHZCQmVrYkxITlhiUE8zUTRmQ0lUS2w4bVdyaDJzN2pnVVJHbklSUTdaencxSnRmRWxjdw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2020-05-28T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "“고카페인음료 판매제한 지역 확대는 효율성 없는 산업 규제” &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoUXFzZUZtWFZ6cjJCaW5XQ3FTX0tsTExBak01ZFg5eFZmUklaT0h4WlRNc2E3eXZUSHhZamVKY0V3RndzOEljMmVXRTl2UU11TlVUSXZxUHRFMGNTWUFUU0ZJSF9IampLeEY2OA?oc=5",
+      "title": "온라인 열린포럼서 ‘어린이 고카페인 음료’ 규제 논의 - 한국외식신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoUXFzZUZtWFZ6cjJCaW5XQ3FTX0tsTExBak01ZFg5eFZmUklaT0h4WlRNc2E3eXZUSHhZamVKY0V3RndzOEljMmVXRTl2UU11TlVUSXZxUHRFMGNTWUFUU0ZJSF9IampLeEY2OA?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2020-05-26T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "온라인 열린포럼서 ‘어린이 고카페인 음료’ 규제 논의 &nbsp;&nbsp; 한국외식신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmTkJJQzNvaGozMThObTBxbmlNX2hhc2pzZXpRbXVZb29TWW5JNVlua0l1aTdBUExBaWxaWTc4N29IVlljS2ticGVmMlZZVzZtWms3dA?oc=5",
+      "title": "팝콘 전자레인지 조리때…패스트푸드 포장지에…PFAS ‘몸의 침묵’ - 헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmTkJJQzNvaGozMThObTBxbmlNX2hhc2pzZXpRbXVZb29TWW5JNVlua0l1aTdBUExBaWxaWTc4N29IVlljS2ticGVmMlZZVzZtWms3dA?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2019-10-21T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "팝콘 전자레인지 조리때…패스트푸드 포장지에…PFAS ‘몸의 침묵’ &nbsp;&nbsp; 헤럴드경제",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQZjJ4c3ZzaWY3QjBCcXUzWkVSVVoxRzdZWFlVSXg1RVpEQ0lhblpkRHFYT2stSzAydnI5ZG80M3VzZzlaRDdUcjJLQ2huZDRna1RfNEFQZWhYd2hLSG05V3BTRHRuNC1LdXg1aWx0VG9HdEnSAXdBVV95cUxOeW1DTkx1bjhIdmJrczdPV1JTZWQ0TlVNVVg3UGJjYjJNVXBmYUV0a19aTkt4dXBNaUJhSFVxR2h5dnY0VTVfZk1IVzZfZDB1YWdNQWVLeEJkUjFlR0RoT0Zrc19tWmF3VVpfWlNQSFBpWno0T3Vqaw?oc=5",
+      "title": "“카페인 과다 섭취막자” 커피전문점 제조 '고카페인 커피'에 카페인 함량 표시 - 뉴스프리존",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQZjJ4c3ZzaWY3QjBCcXUzWkVSVVoxRzdZWFlVSXg1RVpEQ0lhblpkRHFYT2stSzAydnI5ZG80M3VzZzlaRDdUcjJLQ2huZDRna1RfNEFQZWhYd2hLSG05V3BTRHRuNC1LdXg1aWx0VG9HdEnSAXdBVV95cUxOeW1DTkx1bjhIdmJrczdPV1JTZWQ0TlVNVVg3UGJjYjJNVXBmYUV0a19aTkt4dXBNaUJhSFVxR2h5dnY0VTVfZk1IVzZfZDB1YWdNQWVLeEJkUjFlR0RoT0Zrc19tWmF3VVpfWlNQSFBpWno0T3Vqaw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2019-07-02T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "“카페인 과다 섭취막자” 커피전문점 제조 '고카페인 커피'에 카페인 함량 표시 &nbsp;&nbsp; 뉴스프리존",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE41aE0xRnZ3UDB1dlY4Z1ZfSGpwVDdremE5OUFqNzFrWXhJR04tQlpVbDVKanJydVIzNEJsajMyOVNwV3N6b0tBQjZsdVJ2TUdIenk4UlFvQ2Q1RmtiSXVuSFdrSXpnNFJjVjN5amNxUElqd9IBdkFVX3lxTFA4dWdpR0VmVENZRUl5d0ZmRE1wd2xVRE9GTDhQSWtnMVVMQjZfbWlSYnNEeGdZQXpMMzZKUjhLZFdiNG5UTWtOcmR6alNxZTJhYTBScTU2dUs0R3JwRTdNa0VNUXpGeUlycnUtN0JYTjdpc29CcVE?oc=5",
+      "title": "커피전문점 '고카페인 커피'에 카페인 함량 표시 의무화 - 시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41aE0xRnZ3UDB1dlY4Z1ZfSGpwVDdremE5OUFqNzFrWXhJR04tQlpVbDVKanJydVIzNEJsajMyOVNwV3N6b0tBQjZsdVJ2TUdIenk4UlFvQ2Q1RmtiSXVuSFdrSXpnNFJjVjN5amNxUElqd9IBdkFVX3lxTFA4dWdpR0VmVENZRUl5d0ZmRE1wd2xVRE9GTDhQSWtnMVVMQjZfbWlSYnNEeGdZQXpMMzZKUjhLZFdiNG5UTWtOcmR6alNxZTJhYTBScTU2dUs0R3JwRTdNa0VNUXpGeUlycnUtN0JYTjdpc29CcVE?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2019-07-02T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "커피전문점 '고카페인 커피'에 카페인 함량 표시 의무화 &nbsp;&nbsp; 시사저널e",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qVmp1MGwyVmc4NjdobUJ5bWZXTEZBNGl3YUFQckZRVU85dUdEbGlXellmR2FUUjZnV1lEZ0otUC1iMUlWUUxCbk1PaUdYeHlaUUQxRFJLVXpQbHPSAWBBVV95cUxOeVp3WWp6Q2NGTzM1UEVLVy1qM09tYnIyWUNVbkxRcS1DTFo4N0ppRVlrTkVBLVU4ejlIUzJXSi1vYzctb1MyQVBqWEdodUpOWVZGdGh2T0N6YUtGc2JLSGU?oc=5",
+      "title": "커피전문점 '고카페인 커피'에도 카페인함량 표시 의무화 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qVmp1MGwyVmc4NjdobUJ5bWZXTEZBNGl3YUFQckZRVU85dUdEbGlXellmR2FUUjZnV1lEZ0otUC1iMUlWUUxCbk1PaUdYeHlaUUQxRFJLVXpQbHPSAWBBVV95cUxOeVp3WWp6Q2NGTzM1UEVLVy1qM09tYnIyWUNVbkxRcS1DTFo4N0ppRVlrTkVBLVU4ejlIUzJXSi1vYzctb1MyQVBqWEdodUpOWVZGdGh2T0N6YUtGc2JLSGU?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2019-07-02T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "커피전문점 '고카페인 커피'에도 카페인함량 표시 의무화 &nbsp;&nbsp; 연합뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zTG5paDdUeVBhM00wUGZqV2t2VTF3YzNOZTE3U2RpSTgwdGRhQzJuQUNxWEMzLVNFaEZQTktxcTJ1ZWdGa3ZzaWVkbGEwUFlhelVIM2txV2RaNllFTE9aNzFBbzRjWXIybGc?oc=5",
+      "title": "약사회, \"고 카페인 음료 규제, 반면교사 기능하길\" - 한국의약통신",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zTG5paDdUeVBhM00wUGZqV2t2VTF3YzNOZTE3U2RpSTgwdGRhQzJuQUNxWEMzLVNFaEZQTktxcTJ1ZWdGa3ZzaWVkbGEwUFlhelVIM2txV2RaNllFTE9aNzFBbzRjWXIybGc?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2018-09-04T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "약사회, \"고 카페인 음료 규제, 반면교사 기능하길\" &nbsp;&nbsp; 한국의약통신",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUczVWUU5FUENzUjVfVjZmN2lLWklHYWJTeWVqZjhtOXA1SWlRRi02UEptR2pGZjI5cnRDc2k2UE5pUFA3aWU2VDFGZUlHVzBraTJKQ3lrdWU4eGZ2S29fSEk4emhGNUU1M25tQWpSQzQ?oc=5",
+      "title": "\"고(高) 카페인 음료 규제 강화해 주세요\" - 이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUczVWUU5FUENzUjVfVjZmN2lLWklHYWJTeWVqZjhtOXA1SWlRRi02UEptR2pGZjI5cnRDc2k2UE5pUFA3aWU2VDFGZUlHVzBraTJKQ3lrdWU4eGZ2S29fSEk4emhGNUU1M25tQWpSQzQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2018-09-03T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "\"고(高) 카페인 음료 규제 강화해 주세요\" &nbsp;&nbsp; 이뉴스투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHX253N1RyczduS3FFSF9tMHExRmEyRlZkNklyS1djN3djTlJvRVlCcEZNZHVraFBBcFI3X1RRTG5obkJSVHFmUnpkOUxvZW8?oc=5",
+      "title": "국민 10명 중 3명 \"고카페인 음료, 약국서만 팔아야\" - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHX253N1RyczduS3FFSF9tMHExRmEyRlZkNklyS1djN3djTlJvRVlCcEZNZHVraFBBcFI3X1RRTG5obkJSVHFmUnpkOUxvZW8?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2018-09-03T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "국민 10명 중 3명 \"고카페인 음료, 약국서만 팔아야\" &nbsp;&nbsp; 데일리팜",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6OV9QVGlYb2paeng5TlpLeGRoeDd1NnlmNWhyV0ZuRHNnWU1GYjZiYVA1WHlIZTg0T1dXYVBDMF9ZSk9QY2VwYjNjR0lyeUhFNGpkcW5iWkZwTHI0dU5QYUtaRUkzRkdieldHVzFoNNIBc0FVX3lxTE5TNWFkeDJMSnlMVFE0aEY3S1ZuN3ZjeUtXME92eEVwNFJ1MU94cFVHa0k0Z09jbTFaX09UWk8ya201cGhZeEVmRTQyRXY2YjkyQ2VNR2FmNTRrNnZBU2hmYUluUS1hV1MxV0hGRWQzbkZFMXM?oc=5",
+      "title": "국민 3명중 2명 \"고카페인 에너지드링크 규제 강화해야\" - 뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6OV9QVGlYb2paeng5TlpLeGRoeDd1NnlmNWhyV0ZuRHNnWU1GYjZiYVA1WHlIZTg0T1dXYVBDMF9ZSk9QY2VwYjNjR0lyeUhFNGpkcW5iWkZwTHI0dU5QYUtaRUkzRkdieldHVzFoNNIBc0FVX3lxTE5TNWFkeDJMSnlMVFE0aEY3S1ZuN3ZjeUtXME92eEVwNFJ1MU94cFVHa0k0Z09jbTFaX09UWk8ya201cGhZeEVmRTQyRXY2YjkyQ2VNR2FmNTRrNnZBU2hmYUluUS1hV1MxV0hGRWQzbkZFMXM?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2018-09-03T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "국민 3명중 2명 \"고카페인 에너지드링크 규제 강화해야\" &nbsp;&nbsp; 뉴스웍스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRnY3RUh6Z1hMdGhLREpWa0ExWHpvTGwyczRZY3VRNWVnRUd5Wk1JUTRkTW5KOXg4cmtMUmhiVjZhY19QVWd1ZEpwWHJHcEhvc0h6eGlR?oc=5",
+      "title": "카페인 섭취 줄이도록…학교 매점·자판기 커피 판매 금지될 듯 - 중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRnY3RUh6Z1hMdGhLREpWa0ExWHpvTGwyczRZY3VRNWVnRUd5Wk1JUTRkTW5KOXg4cmtMUmhiVjZhY19QVWd1ZEpwWHJHcEhvc0h6eGlR?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2018-01-23T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "카페인 섭취 줄이도록…학교 매점·자판기 커피 판매 금지될 듯 &nbsp;&nbsp; 중앙일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZGdJc1RZbkpvX1l0QkZvY0o3bXVRcFBiVGVRMmFyMzFKYVZpNy16NEQ2aVlaRmxaNmxvZGJqeDV1bFpBLWZMU0ZEVGlreU92Y3p4SGJ2LVRjdlN1TWZza2ZRdkN5UUsyNVR5aw?oc=5",
+      "title": "자양강장제 카페인 제한 풀린다 - 매경헬스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZGdJc1RZbkpvX1l0QkZvY0o3bXVRcFBiVGVRMmFyMzFKYVZpNy16NEQ2aVlaRmxaNmxvZGJqeDV1bFpBLWZMU0ZEVGlreU92Y3p4SGJ2LVRjdlN1TWZza2ZRdkN5UUsyNVR5aw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2017-12-12T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "자양강장제 카페인 제한 풀린다 &nbsp;&nbsp; 매경헬스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02V0pkNDFBM0dQRnFLcEFoaV9ObjVfeWpZSGlNVlVMX19zUjYzSlpnSjh3Wk9QWU8zeHN2X2RJVWlZVVdvLUJUaTVqVV9fNTI4UE8wMjVUTnR1MXFNUTc2WmIyaFRqOTZhWThOWTl1OA?oc=5",
+      "title": "[집중취재] ‘카페인 알약’까지 등장···카페인 중독 사회 - 일요서울i",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02V0pkNDFBM0dQRnFLcEFoaV9ObjVfeWpZSGlNVlVMX19zUjYzSlpnSjh3Wk9QWU8zeHN2X2RJVWlZVVdvLUJUaTVqVV9fNTI4UE8wMjVUTnR1MXFNUTc2WmIyaFRqOTZhWThOWTl1OA?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2017-06-30T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[집중취재] ‘카페인 알약’까지 등장···카페인 중독 사회 &nbsp;&nbsp; 일요서울i",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yNFdUODBURFBfQVN4XzhZUjJWejQ0MUJtLVlmM2NNSWUtdWVYMGV5WVV5YjVxdXVxcmJJLWk2ZVRsLW4zeU9SQVA4cjhnUW9JYmdIYllmRHhJRGQxZmMxS05OM1NNWmFEQ19KQkJnbHA4YVMw0gF4QVVfeXFMTWdtMVlncjB1akVMZ2FmR2RrcHlaaThqUG1pZW1NMVNEdUc4eFVmM3ZSV3hzMWJGdDMyVGJuX3c1Q3gtN3NGRUxnQTBCQXlBZzNhSG5naTRSRDJFSGhESFl1ZElnR0FYbVlGTjFsWnNXYXZ5R0dBRTBn?oc=5",
+      "title": "'高카페인의 습격', 레드불 정도는 '우스운' 스누피 커피우유...마셔도 될까? - 그린포스트코리아",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yNFdUODBURFBfQVN4XzhZUjJWejQ0MUJtLVlmM2NNSWUtdWVYMGV5WVV5YjVxdXVxcmJJLWk2ZVRsLW4zeU9SQVA4cjhnUW9JYmdIYllmRHhJRGQxZmMxS05OM1NNWmFEQ19KQkJnbHA4YVMw0gF4QVVfeXFMTWdtMVlncjB1akVMZ2FmR2RrcHlaaThqUG1pZW1NMVNEdUc4eFVmM3ZSV3hzMWJGdDMyVGJuX3c1Q3gtN3NGRUxnQTBCQXlBZzNhSG5naTRSRDJFSGhESFl1ZElnR0FYbVlGTjFsWnNXYXZ5R0dBRTBn?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2016-05-31T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "'高카페인의 습격', 레드불 정도는 '우스운' 스누피 커피우유...마셔도 될까? &nbsp;&nbsp; 그린포스트코리아",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVSUU0SXp2NXZkWEFpOHljOU9VM0tRWlI1YkFfTFd6OWJNS3pYVVVoTVppaHV3R0F0NlNQWExrLVJEVUxfTnhRemJLWE91Q0t4WG1RTmhaZTV6WTVRNnhFYTQ2WVQ5RUlWOG53?oc=5",
+      "title": "‘카페인 폭탄’ 스누피 우유 논란 - 주간조선",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVSUU0SXp2NXZkWEFpOHljOU9VM0tRWlI1YkFfTFd6OWJNS3pYVVVoTVppaHV3R0F0NlNQWExrLVJEVUxfTnhRemJLWE91Q0t4WG1RTmhaZTV6WTVRNnhFYTQ2WVQ5RUlWOG53?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2016-05-13T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "‘카페인 폭탄’ 스누피 우유 논란 &nbsp;&nbsp; 주간조선",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RTFZfUXV4eDA3aDh4c1o2Z2pJRDdxRV8wcFhNblRoTWR4bmsyT09uNGItYnFITTh0UHhWWTYxOFVvUjBkY29zcnNsNkU3TF9xQUhzYmw4aDVkZw?oc=5",
+      "title": "니코틴, 칼로리, 다음에는 카페인? - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RTFZfUXV4eDA3aDh4c1o2Z2pJRDdxRV8wcFhNblRoTWR4bmsyT09uNGItYnFITTh0UHhWWTYxOFVvUjBkY29zcnNsNkU3TF9xQUhzYmw4aDVkZw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2013-04-30T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "니코틴, 칼로리, 다음에는 카페인? &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iOHR6bl9KT1JobXlPSURlSmV1UC1IZlA2cHE5YV9yMFgxNlBVS1AzSmZBWFR5eE92WGFPcWRFRy1mazREVWQwTGxfV3UtbUJydW1mV0tTUmRET2M3b3ctTFZyUFdTV1dOd3UwXw?oc=5",
+      "title": "고카페인 음료, '에너지' 표기-TV광고 금지법 추진 - 약사공론",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iOHR6bl9KT1JobXlPSURlSmV1UC1IZlA2cHE5YV9yMFgxNlBVS1AzSmZBWFR5eE92WGFPcWRFRy1mazREVWQwTGxfV3UtbUJydW1mV0tTUmRET2M3b3ctTFZyUFdTV1dOd3UwXw?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2013-04-10T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "고카페인 음료, '에너지' 표기-TV광고 금지법 추진 &nbsp;&nbsp; 약사공론",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PRFJibGVsN1A0Y0pwQkduSWVSaklrZjN1UTBKY3hqdmZ4cWVpOG4wd2lqLXpJV2p4RzNqQUx5Q2hoRzhBLVJ3Vm1BbGo0YWd3RURabmpQVTVSZ9IBX0FVX3lxTE9Rejd1bHE1dUduUzdCbDJlQTNlWWh1XzZEeUpabWtYdnA3OGpxbE9oOXBCR1JmWHJjaGw0VWphN1pvRXJtMmwwRW9rLVA4QzY3dVpKX1pndTZDQXhRc280?oc=5",
+      "title": "[사설]청소년 건강 해치는 고카페인 음료 규제해야 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PRFJibGVsN1A0Y0pwQkduSWVSaklrZjN1UTBKY3hqdmZ4cWVpOG4wd2lqLXpJV2p4RzNqQUx5Q2hoRzhBLVJ3Vm1BbGo0YWd3RURabmpQVTVSZ9IBX0FVX3lxTE9Rejd1bHE1dUduUzdCbDJlQTNlWWh1XzZEeUpabWtYdnA3OGpxbE9oOXBCR1JmWHJjaGw0VWphN1pvRXJtMmwwRW9rLVA4QzY3dVpKX1pndTZDQXhRc280?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2013-02-06T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[사설]청소년 건강 해치는 고카페인 음료 규제해야 &nbsp;&nbsp; 경향신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X0hGSWRkYXFkMEdOeTF5dlJzeHBkQnJlN2tCbEVDNU5DU3h2Y01CTURqWEZxeUVBOWZDcUlZMFFkN0UwVVFxUlRzQmo2YVJYQjF2ZU5lak0yWGxpTEJ1RmJyS2J3emxLYTNVVQ?oc=5",
+      "title": "고카페인음료 허위 과대광고 단속 강화한다 - 식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95X0hGSWRkYXFkMEdOeTF5dlJzeHBkQnJlN2tCbEVDNU5DU3h2Y01CTURqWEZxeUVBOWZDcUlZMFFkN0UwVVFxUlRzQmo2YVJYQjF2ZU5lak0yWGxpTEJ1RmJyS2J3emxLYTNVVQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2012-12-19T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "고카페인음료 허위 과대광고 단속 강화한다 &nbsp;&nbsp; 식품저널 foodnews",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55dTV0TjAyNk1BcEZWbHVGNHlaQU1QVTJXSzZFUzFlSVl1ME5pamJQckdQdWthV3hNUS1CUlYyS3lNcVQ5b1JHTDJhQ2t2Vy1uWFBpdGZZUjh2c180bEpkeUprT0RWVlJtcmc?oc=5",
+      "title": "고삐풀린 고카페인음료, 1+1 행사까지 무분별 판매 - 메디파나뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55dTV0TjAyNk1BcEZWbHVGNHlaQU1QVTJXSzZFUzFlSVl1ME5pamJQckdQdWthV3hNUS1CUlYyS3lNcVQ5b1JHTDJhQ2t2Vy1uWFBpdGZZUjh2c180bEpkeUprT0RWVlJtcmc?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2012-11-15T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "고삐풀린 고카페인음료, 1+1 행사까지 무분별 판매 &nbsp;&nbsp; 메디파나뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ua3NCWHZMN2R5d2RaUXN5bHBTdnNPVnNvWVFOUWJyNmdxcW9VUnVGTmlWYXgybThXNDc0NVh4Z3lvczFDek01cEp3cC1sdHk2amxreWJ4U3dFMmpjSWZERHJR?oc=5",
+      "title": "\"고 카페인 '에너지음료' 규제 마련해야 - 보건신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ua3NCWHZMN2R5d2RaUXN5bHBTdnNPVnNvWVFOUWJyNmdxcW9VUnVGTmlWYXgybThXNDc0NVh4Z3lvczFDek01cEp3cC1sdHk2amxreWJ4U3dFMmpjSWZERHJR?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2012-09-27T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "\"고 카페인 '에너지음료' 규제 마련해야 &nbsp;&nbsp; 보건신문",
+      "reviewStatus": "미검토"
+    }
+  ]
+}
