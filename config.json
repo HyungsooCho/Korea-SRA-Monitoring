@@ -1,0 +1,40 @@
+{
+  "topics": [
+    "Sugar Tax / Sugar-sweetened beverages",
+    "Sweeteners (low- and no-calorie)",
+    "Flavourings",
+    "Caramel",
+    "Caffeine",
+    "Phosphoric Acid",
+    "HFCS",
+    "Colors",
+    "Emulsifiers",
+    "Preservatives",
+    "PFAS",
+    "Microplastics",
+    "BPA",
+    "rPET",
+    "Pesticide Residues",
+    "Phthalates",
+    "Ultra-processed foods (UPFs)",
+    "Front of Pack Labeling (FOPL)"
+  ],
+  "feeds": [
+    {
+      "name": "Google News KR: 식품 규제",
+      "url": "https://news.google.com/rss/search?q=%EC%8B%9D%ED%92%88+%EA%B7%9C%EC%A0%9C&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "name": "Google News KR: 설탕세",
+      "url": "https://news.google.com/rss/search?q=%EC%84%A4%ED%83%95%EC%84%B8&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "name": "Google News KR: PFAS",
+      "url": "https://news.google.com/rss/search?q=PFAS+%EC%8B%9D%ED%92%88&hl=ko&gl=KR&ceid=KR:ko"
+    },
+    {
+      "name": "Google News KR: 카페인",
+      "url": "https://news.google.com/rss/search?q=%EC%B9%B4%ED%8E%98%EC%9D%B8+%EA%B7%9C%EC%A0%9C&hl=ko&gl=KR&ceid=KR:ko"
+    }
+  ]
+}
