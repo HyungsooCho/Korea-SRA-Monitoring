@@ -35,6 +35,10 @@
     {
       "name": "Google News KR: 카페인",
       "url": "https://news.google.com/rss/search?q=%EC%B9%B4%ED%8E%98%EC%9D%B8+%EA%B7%9C%EC%A0%9C&hl=ko&gl=KR&ceid=KR:ko"
-    }
+    },
+    {
+  "name": "MFDS - 입법/행정예고",
+  "url": "https://www.mfds.go.kr/www/rss/brd.do?brdId=data0009"
+}
   ]
 }
