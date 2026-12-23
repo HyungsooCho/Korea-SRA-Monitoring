@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T01:23:57.578Z",
-  "feedFailures": 1,
+  "updatedAt": "2026-12-23T07:25:13.329Z",
+  "feedFailures": 0,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
@@ -2018,6 +2018,18 @@
         "PFAS"
       ],
       "summary": "외식과 배달음식이 '혈중 PFAS 농도' 높인다...이유는? &nbsp;&nbsp; 뉴스;트리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0VncHVyVW5jQ0FSOUxycDk2WW9pU00zLWFESkVLNDZ0emZsejFjMXMwbFd6Y2pGLUZFaXpqdHZwUmRJT21hdzhrdUc5M0NCRW0xeHNmSjNsMWFwWmR1YXlCNG54YW5nQzJzaXhqYXcwR2FWdTc4VGp3MWhobHExVUktUll2TWtUSEtjRm1Yel9ZN0R0SU5fRFB4cmk4UdIBsgFBVV95cUxOeFJUYk5vNjZFU0U5YXVJVl9tc2lERTdOUklROWltM3B3YUZUYXBrOXVuNXIxYjJJb0VhRy1tdmY5WDRoMlp1QnN6cUpvX1pRMmtlNWNnWTEtUmpRbllBTXdhNXpnUWxCVVhJc3liQWdqMG1CbmpWWlVzXzh4SUlZc1BzX0ZoTHh2LTdWTXFEYlZxZng5WTFTelpnZ2N0aFloaWx6NDJuSWVfTEkwQ0dhZnN3?oc=5",
+      "title": "3M, ‘영원한 화학물질’ PFAS 소송 합의금 13조원 지급키로 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV0VncHVyVW5jQ0FSOUxycDk2WW9pU00zLWFESkVLNDZ0emZsejFjMXMwbFd6Y2pGLUZFaXpqdHZwUmRJT21hdzhrdUc5M0NCRW0xeHNmSjNsMWFwWmR1YXlCNG54YW5nQzJzaXhqYXcwR2FWdTc4VGp3MWhobHExVUktUll2TWtUSEtjRm1Yel9ZN0R0SU5fRFB4cmk4UdIBsgFBVV95cUxOeFJUYk5vNjZFU0U5YXVJVl9tc2lERTdOUklROWltM3B3YUZUYXBrOXVuNXIxYjJJb0VhRy1tdmY5WDRoMlp1QnN6cUpvX1pRMmtlNWNnWTEtUmpRbllBTXdhNXpnUWxCVVhJc3liQWdqMG1CbmpWWlVzXzh4SUlZc1BzX0ZoTHh2LTdWTXFEYlZxZng5WTFTelpnZ2N0aFloaWx6NDJuSWVfTEkwQ0dhZnN3?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2023-06-23T07:00:00.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "3M, ‘영원한 화학물질’ PFAS 소송 합의금 13조원 지급키로 &nbsp;&nbsp; Chosunbiz",
       "reviewStatus": "미검토"
     },
     {
