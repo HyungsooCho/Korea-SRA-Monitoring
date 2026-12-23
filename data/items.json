@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:09:10.980Z",
+  "updatedAt": "2026-12-23T01:23:57.578Z",
   "feedFailures": 1,
   "items": [
     {
@@ -1072,6 +1072,18 @@
       "reviewStatus": "미검토"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dmllTXhSRFZZN0pHMjJmUHBGMzFfZm94MWV5ZjNaZ245REd0WGhSM3ZncGV0eTBPZWZYVk1rcDhoX0kyOUlEaC1XdXF6bk04VTFwRzVzc0hKNGNJSC1rbXFiQWRERzJETjBMeg?oc=5",
+      "title": "[핫이슈] EU, 식품 포장재 'BPA 퇴출' 카운트다운…국내 수출기업 공급망 전면 재점검해야 - 푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dmllTXhSRFZZN0pHMjJmUHBGMzFfZm94MWV5ZjNaZ245REd0WGhSM3ZncGV0eTBPZWZYVk1rcDhoX0kyOUlEaC1XdXF6bk04VTFwRzVzc0hKNGNJSC1rbXFiQWRERzJETjBMeg?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-06-26T07:00:00.000Z",
+      "topics": [
+        "BPA"
+      ],
+      "summary": "[핫이슈] EU, 식품 포장재 'BPA 퇴출' 카운트다운…국내 수출기업 공급망 전면 재점검해야 &nbsp;&nbsp; 푸드아이콘",
+      "reviewStatus": "미검토"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05UFQyVzFOTTJYd3Y5TWhWSXdBSUJfa2JWXzR0Z3JYWUZyQm5wM3NEdHUzNWctMThhN0FsNWxiSzA4RGoyQkVEaF9aWW1kNzloTVdqSmJFZVgyZ1NHTXFXa3ppaGRZa2l3Q0E?oc=5",
       "title": "국민 80% 찬성한 ‘설탕세’ 공론화… 탄산음료 넘어 ‘제로·대체당’까지 돈 걷을까 - 청년투데이",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05UFQyVzFOTTJYd3Y5TWhWSXdBSUJfa2JWXzR0Z3JYWUZyQm5wM3NEdHUzNWctMThhN0FsNWxiSzA4RGoyQkVEaF9aWW1kNzloTVdqSmJFZVgyZ1NHTXFXa3ppaGRZa2l3Q0E?oc=5",
@@ -1477,6 +1489,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "국민 의견 물어 설탕세 포기, '등급 표시'한 싱가포르 … 당 35% 낮췄다 &nbsp;&nbsp; 뉴데일리",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MkdVVFJsb29vTUk1eUlVZ0IyaVRhR1pQZVB0aGtIbldNMUZRMzFoRjYxS1J3b2RKYk5nRVR1c0RSdFI3aF9ENS1QZ0Jjd1lNMHV2OGdUSDlqZG56NjdzRld1NXExR1JsZThWZQ?oc=5",
+      "title": "논란의 설탕세, 한국은 왜 ‘설탕세 지각생’이 됐을까 - 한경매거진",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04MkdVVFJsb29vTUk1eUlVZ0IyaVRhR1pQZVB0aGtIbldNMUZRMzFoRjYxS1J3b2RKYk5nRVR1c0RSdFI3aF9ENS1QZ0Jjd1lNMHV2OGdUSDlqZG56NjdzRld1NXExR1JsZThWZQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-21T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "논란의 설탕세, 한국은 왜 ‘설탕세 지각생’이 됐을까 &nbsp;&nbsp; 한경매거진",
       "reviewStatus": "미검토"
     },
     {
