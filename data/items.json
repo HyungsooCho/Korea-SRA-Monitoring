@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T07:26:08.341Z",
-  "feedFailures": 0,
+  "updatedAt": "2026-12-24T13:16:24.913Z",
+  "feedFailures": 1,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
@@ -12,6 +12,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "네덜란드, 설탕 함유량 비례 차등 세율 도입…유럽 설탕세 정밀화 흐름 선도 &nbsp;&nbsp; 유스연합",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zcGhmUU56OE5GQldfeUdwVjJtNjBURi1EVXdpZnRwVEc0TlpySkxIX3l6c1d1bHhYWmphQS11NnhEM3JUR0Ezc291R3hOaWlPVkRj?oc=5",
+      "title": "설탕 함유량 비례 차등 과세…네덜란드, 가공식품 전반 설탕세 개편 추진 - 유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zcGhmUU56OE5GQldfeUdwVjJtNjBURi1EVXdpZnRwVEc0TlpySkxIX3l6c1d1bHhYWmphQS11NnhEM3JUR0Ezc291R3hOaWlPVkRj?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-12-18T20:23:52.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕 함유량 비례 차등 과세…네덜란드, 가공식품 전반 설탕세 개편 추진 &nbsp;&nbsp; 유스연합",
       "reviewStatus": "미검토"
     },
     {
@@ -2402,6 +2414,18 @@
         "Caffeine"
       ],
       "summary": "\"고 카페인 '에너지음료' 규제 마련해야 &nbsp;&nbsp; 보건신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80U1BXbHZiZk11amdIcDYtZEFYczFqZ0xzNmtXazk3OE1kWDJyWGVobzV0WnhlM0RUSXFIeS13Ull1TGlRMVBOVmlOcHBzVXMtaFBJRHVRT3ZEQQ?oc=5",
+      "title": "高카페인 음료 범람.. 부작용엔 무방비 - 파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80U1BXbHZiZk11amdIcDYtZEFYczFqZ0xzNmtXazk3OE1kWDJyWGVobzV0WnhlM0RUSXFIeS13Ull1TGlRMVBOVmlOcHBzVXMtaFBJRHVRT3ZEQQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2011-11-24T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "高카페인 음료 범람.. 부작용엔 무방비 &nbsp;&nbsp; 파이낸셜뉴스",
       "reviewStatus": "미검토"
     }
   ]
