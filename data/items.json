@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:06:39.333Z",
+  "updatedAt": "2026-12-25T18:59:11.519Z",
   "feedFailures": 0,
   "items": [
     {
@@ -649,6 +649,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "[기자수첩] '설탕세', 속도보다 설계가 먼저다 &nbsp;&nbsp; 신아일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2elVfWDhPRVowMERtVmo3eW1kdmE5Yk9xSndiQmJsMDIwVXQ3UlQ2NTJGUGtDc0FFTUtCWTctWDBMU3g5R2l1RXpjZXZENTNpTUZNQUNCTWU5MVdsUzNWRkdLZw?oc=5",
+      "title": "네덜란드, 2030년 ‘설탕세’ 추진…K푸드 수출기업 대응 필요 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2elVfWDhPRVowMERtVmo3eW1kdmE5Yk9xSndiQmJsMDIwVXQ3UlQ2NTJGUGtDc0FFTUtCWTctWDBMU3g5R2l1RXpjZXZENTNpTUZNQUNCTWU5MVdsUzNWRkdLZw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-09-10T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "네덜란드, 2030년 ‘설탕세’ 추진…K푸드 수출기업 대응 필요 &nbsp;&nbsp; 푸드투데이",
       "reviewStatus": "미검토"
     },
     {
@@ -1537,6 +1549,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "‘설탕세’ 입법 절차 본격화…가당음료 부담금 법안 복지위 상정 &nbsp;&nbsp; 푸드투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9QQzlKaWtEN2tSdVo2LVhuUVFJeWJjaFM0aDIyMWlQMlNyMVZjUm5SX3BGR3U4S3VrMGNwSTlFQ1AzVzhJ?oc=5",
+      "title": "'설탕세 도입·치료제 급여·만성질환 인정'이 비만 치료 핵심 - 후생신보",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9QQzlKaWtEN2tSdVo2LVhuUVFJeWJjaFM0aDIyMWlQMlNyMVZjUm5SX3BGR3U4S3VrMGNwSTlFQ1AzVzhJ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-04T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "'설탕세 도입·치료제 급여·만성질환 인정'이 비만 치료 핵심 &nbsp;&nbsp; 후생신보",
       "reviewStatus": "미검토"
     },
     {
