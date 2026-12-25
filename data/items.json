@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:01:44.643Z",
+  "updatedAt": "2026-12-25T01:22:30.702Z",
   "feedFailures": 1,
   "items": [
     {
@@ -1648,6 +1648,18 @@
       "reviewStatus": "미검토"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSXVqcWpxQThzX2s5bUJabTdqaC0wQ0NCb3ZZbFF6aFVYTHFpNjFJZTUtNUwzSzhSckl6WFRzSEZyWmZhOHpnV19fN2x2TnkwYWQxamNoVGNfSWpqTGlnckRPakJ1SmtDYlE1bQ?oc=5",
+      "title": "李대통령이 쏘아 올린 '설탕세' 논의…얼마나 해롭길래? - 매경헬스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSXVqcWpxQThzX2s5bUJabTdqaC0wQ0NCb3ZZbFF6aFVYTHFpNjFJZTUtNUwzSzhSckl6WFRzSEZyWmZhOHpnV19fN2x2TnkwYWQxamNoVGNfSWpqTGlnckRPakJ1SmtDYlE1bQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-04T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "李대통령이 쏘아 올린 '설탕세' 논의…얼마나 해롭길래? &nbsp;&nbsp; 매경헬스",
+      "reviewStatus": "미검토"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mbDJOMVFUZEN2RUFsUTBQMzFaVTJ3UmVub09YdmE2c3BRT21kTkx3NDlSZkwzVS1fUHQtNXBSTXY2cUM0OUFDM2NlTnQ2Y2JjcEczYURxU2FpMXBrNVpQYlJXVQ?oc=5",
       "title": "‘26년 8월 12일부터 유럽 제품·포장재 중금속·PFAS 제한... 규제 대응 어떻게? - 코스인코리아닷컴",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mbDJOMVFUZEN2RUFsUTBQMzFaVTJ3UmVub09YdmE2c3BRT21kTkx3NDlSZkwzVS1fUHQtNXBSTXY2cUM0OUFDM2NlTnQ2Y2JjcEczYURxU2FpMXBrNVpQYlJXVQ?oc=5",
@@ -2234,6 +2246,18 @@
         "Caffeine"
       ],
       "summary": "약사회, \"고 카페인 음료 규제, 반면교사 기능하길\" &nbsp;&nbsp; 한국의약통신",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oR0lObVZlS0RsMmNRTFMwYUxKTEh2ejlVcGNjUE9sQll5Z29NNjRsNHVKcFZRejhuYUxDaVR3MGFWYkRxVnhHWWQwU25zTGppMHNBeExvNm85dW00ZW9B?oc=5",
+      "title": "국민 10명 중 3명 \"고카페인 음료, 약국서만 팔아야\" - 데일리팜",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oR0lObVZlS0RsMmNRTFMwYUxKTEh2ejlVcGNjUE9sQll5Z29NNjRsNHVKcFZRejhuYUxDaVR3MGFWYkRxVnhHWWQwU25zTGppMHNBeExvNm85dW00ZW9B?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2018-09-03T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "국민 10명 중 3명 \"고카페인 음료, 약국서만 팔아야\" &nbsp;&nbsp; 데일리팜",
       "reviewStatus": "미검토"
     },
     {
