@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T01:22:30.702Z",
-  "feedFailures": 1,
+  "updatedAt": "2026-12-25T07:25:54.535Z",
+  "feedFailures": 0,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
@@ -1645,6 +1645,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "\"이미 제로 시대인데\"… '설탕세' 정말 효과 있을까 &nbsp;&nbsp; 비즈워치",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BVWFSZkhDZEIzd0cxd2djeDJ6ZnY4YVBDNFhnX2kyUFhEWk5wdmJRTDRFdWJQMlNVbUlrejU0MF9uZkxjZWNFejktT1RCdEdfRVhOMkd3OFJnTmY2b1ExajJPTGJwWDdwc1Mza01oaTE1WHhtR0xiY3VST2Y5WjA?oc=5",
+      "title": "‘설탕세’ 본격 도입되나… 국민건강증진법 개정안 국회 발의 - 헬스조선",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BVWFSZkhDZEIzd0cxd2djeDJ6ZnY4YVBDNFhnX2kyUFhEWk5wdmJRTDRFdWJQMlNVbUlrejU0MF9uZkxjZWNFejktT1RCdEdfRVhOMkd3OFJnTmY2b1ExajJPTGJwWDdwc1Mza01oaTE1WHhtR0xiY3VST2Y5WjA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-04T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 본격 도입되나… 국민건강증진법 개정안 국회 발의 &nbsp;&nbsp; 헬스조선",
       "reviewStatus": "미검토"
     },
     {
