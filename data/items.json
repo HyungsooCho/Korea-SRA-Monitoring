@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:25:54.535Z",
+  "updatedAt": "2026-12-25T13:06:39.333Z",
   "feedFailures": 0,
   "items": [
     {
@@ -216,6 +216,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "[속보] 독일 연립정부 “설탕세 도입 2028년으로 연기” &nbsp;&nbsp; 조세금융신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lRklROEtFY2wzcUpLRWJ2OE1mdTJGdU9vV2RpakFPVThweWh2MklFRm1PR2swck5wcndoU3hRRFlCaU0yblNYb3RvZDJ5cVhwNzFDaUU2YkhaWDQyNlpsSU0xMHJjcXpFREhPTWhR?oc=5",
+      "title": "초가공식품 규제 청구서 19조 원, 미국 식품업계는 맞설까 바꿀까 - 캐어유 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lRklROEtFY2wzcUpLRWJ2OE1mdTJGdU9vV2RpakFPVThweWh2MklFRm1PR2swck5wcndoU3hRRFlCaU0yblNYb3RvZDJ5cVhwNzFDaUU2YkhaWDQyNlpsSU0xMHJjcXpFREhPTWhR?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-11-06T08:00:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "초가공식품 규제 청구서 19조 원, 미국 식품업계는 맞설까 바꿀까 &nbsp;&nbsp; 캐어유 뉴스",
       "reviewStatus": "미검토"
     },
     {
@@ -1585,6 +1597,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "‘설탕세’ 뜨거운 이슈…실효성 찬반 첨예 대립 &nbsp;&nbsp; 식품음료신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHRjSG9oY1RTTE9jNWxRMFhLQkhfWW1mMFNYZWt6RjlsNW9oUkhna2h4aW9jdGJiMDA3b1ptaksxMWlHS1IwSVVyRmwxM2ZPdnFpdFlrcWsyTkR3Qk5nZ2xlaVBLaWs1dkhDcEhvZkswbkpJZDN6b1ZIaTRLTXFxUWRkSXZHcWE3ZmNVVHBwQXlMcjBU?oc=5",
+      "title": "두쫀쿠·떡볶이·콜라··· ‘설탕세’ 매기면 음식값 비싸진대요 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHRjSG9oY1RTTE9jNWxRMFhLQkhfWW1mMFNYZWt6RjlsNW9oUkhna2h4aW9jdGJiMDA3b1ptaksxMWlHS1IwSVVyRmwxM2ZPdnFpdFlrcWsyTkR3Qk5nZ2xlaVBLaWs1dkhDcEhvZkswbkpJZDN6b1ZIaTRLTXFxUWRkSXZHcWE3ZmNVVHBwQXlMcjBU?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-09T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "두쫀쿠·떡볶이·콜라··· ‘설탕세’ 매기면 음식값 비싸진대요 &nbsp;&nbsp; 조선일보",
       "reviewStatus": "미검토"
     },
     {
