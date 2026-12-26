@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:15:16.451Z",
-  "feedFailures": 0,
+  "updatedAt": "2026-12-26T13:02:15.932Z",
+  "feedFailures": 1,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
@@ -1957,6 +1957,18 @@
         "PFAS"
       ],
       "summary": "영원한 화학물질 PFAS를 강력히 규제하는 EU &nbsp;&nbsp; 브런치",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iS0lHWk5hUWxseXFpaXhVeUo0djloMTc4cEJBZHV5MkNXcE1yMGRJMVNZaGdFYWdualVJeGhfSXFKbnFueHBJN0kxUFF4YVFfZzJkQ0d2bjJnaUxRX1JpdkItTGcwc2hPQlVSd01nUXF5c2xMLWNkNVVsUFU?oc=5",
+      "title": "커피 디카페인 함량 '최대 5배'…내년 규제 강화, 가격 인상 가능성? - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iS0lHWk5hUWxseXFpaXhVeUo0djloMTc4cEJBZHV5MkNXcE1yMGRJMVNZaGdFYWdualVJeGhfSXFKbnFueHBJN0kxUFF4YVFfZzJkQ0d2bjJnaUxRX1JpdkItTGcwc2hPQlVSd01nUXF5c2xMLWNkNVVsUFU?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2025-11-24T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "커피 디카페인 함량 '최대 5배'…내년 규제 강화, 가격 인상 가능성? &nbsp;&nbsp; 아시아경제",
       "reviewStatus": "미검토"
     },
     {
