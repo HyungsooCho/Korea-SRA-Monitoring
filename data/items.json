@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T13:02:15.932Z",
-  "feedFailures": 1,
+  "updatedAt": "2026-12-26T18:57:14.622Z",
+  "feedFailures": 0,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
@@ -1060,6 +1060,18 @@
       "reviewStatus": "미검토"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETFNlZTY1Y2dlVV9VZTZ4eDg0VzJGeUg4Z2xHNlFCbk1jd3YtajFRN0FWTFJJT08zaF9pcUtzRWh5eGpXU1RFM1I5T2k5NFJaaDN3SzliUQ?oc=5",
+      "title": "에너지음료 마시고 사망…미국, 카페인 함량 표시 지침 검토 - 리얼푸드",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETFNlZTY1Y2dlVV9VZTZ4eDg0VzJGeUg4Z2xHNlFCbk1jd3YtajFRN0FWTFJJT08zaF9pcUtzRWh5eGpXU1RFM1I5T2k5NFJaaDN3SzliUQ?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-07-19T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "에너지음료 마시고 사망…미국, 카페인 함량 표시 지침 검토 &nbsp;&nbsp; 리얼푸드",
+      "reviewStatus": "미검토"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYjdZTFBxdEgzMUZCN0NYVmZfT0pXSVZsUWd3d04wMExCLXNhaE43OHk1bXdFdzh4WWJVclEwcXk5dk5XR1BsazB2bVFZMXEySTlZVTFhVlRyWHBHaC1JV0F2VGtWSUlyWGtkNTFFbVdqc2NSVU56NEg3N2tOMGFGVTdR?oc=5",
       "title": "영국, SNS 이어 고카페인 음료 16살 미만 판매 금지 - 한겨레",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYjdZTFBxdEgzMUZCN0NYVmZfT0pXSVZsUWd3d04wMExCLXNhaE43OHk1bXdFdzh4WWJVclEwcXk5dk5XR1BsazB2bVFZMXEySTlZVTFhVlRyWHBHaC1JV0F2VGtWSUlyWGtkNTFFbVdqc2NSVU56NEg3N2tOMGFGVTdR?oc=5",
@@ -1165,6 +1177,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "설탕세 도입 논의 재개에 산업계 “실효성 의문”…소비자 부담도 우려 &nbsp;&nbsp; 전자신문",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KU29nM1QxNmZSWFBGbHJ4UTU3VGpTY2I3MjAzSVp1S0hjWFRMZWZOaWxIUFROamIzRk1xWG04YWh2QTJYdVRuN3dIaXhPZw?oc=5",
+      "title": "콜라 한 캔에도'설탕세' 붙나…최대 연 9322억 예상 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KU29nM1QxNmZSWFBGbHJ4UTU3VGpTY2I3MjAzSVp1S0hjWFRMZWZOaWxIUFROamIzRk1xWG04YWh2QTJYdVRuN3dIaXhPZw?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-06-26T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "콜라 한 캔에도'설탕세' 붙나…최대 연 9322억 예상 &nbsp;&nbsp; 전자신문",
       "reviewStatus": "미검토"
     },
     {
@@ -2486,6 +2510,18 @@
         "Caffeine"
       ],
       "summary": "‘카페인 폭탄’ 스누피 우유 논란 &nbsp;&nbsp; 주간조선",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RTFZfUXV4eDA3aDh4c1o2Z2pJRDdxRV8wcFhNblRoTWR4bmsyT09uNGItYnFITTh0UHhWWTYxOFVvUjBkY29zcnNsNkU3TF9xQUhzYmw4aDVkZ9IBX0FVX3lxTE1SNjI3OTJtQzBiNVlMU2x5LVRWMDdmUFYzY2VHSklCdDQtQzJzZ0Y5ckxSNkU5bUJTNGJkWnpyTTVpV09mS2FmNUlCY051c0Q1UlRMODNfbVZHdE95emlB?oc=5",
+      "title": "니코틴, 칼로리, 다음에는 카페인? - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RTFZfUXV4eDA3aDh4c1o2Z2pJRDdxRV8wcFhNblRoTWR4bmsyT09uNGItYnFITTh0UHhWWTYxOFVvUjBkY29zcnNsNkU3TF9xQUhzYmw4aDVkZ9IBX0FVX3lxTE1SNjI3OTJtQzBiNVlMU2x5LVRWMDdmUFYzY2VHSklCdDQtQzJzZ0Y5ckxSNkU5bUJTNGJkWnpyTTVpV09mS2FmNUlCY051c0Q1UlRMODNfbVZHdE95emlB?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2013-04-30T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "니코틴, 칼로리, 다음에는 카페인? &nbsp;&nbsp; 경향신문",
       "reviewStatus": "미검토"
     },
     {
