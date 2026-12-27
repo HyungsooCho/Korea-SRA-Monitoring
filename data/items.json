@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:14:03.063Z",
-  "feedFailures": 0,
+  "updatedAt": "2026-12-27T13:05:06.389Z",
+  "feedFailures": 1,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
@@ -2450,6 +2450,18 @@
         "Caffeine"
       ],
       "summary": "카페인 섭취 줄이도록…학교 매점·자판기 커피 판매 금지될 듯 &nbsp;&nbsp; 중앙일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWUDZwVVR6NWNyVU5vQko4STRVLWlqNHl2enZJY3hjbzJodmxoRmdpTFZmNkhJR3lCTEc5dUd6Y3o5bnJudk9ZSFdBUlVIcTY5V1VqczRYUnlyMVMwMmxyZFgwZUlYNk56ZUE?oc=5",
+      "title": "자양강장제 카페인 제한 규제 53년만에 폐지키로 - 복지뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWUDZwVVR6NWNyVU5vQko4STRVLWlqNHl2enZJY3hjbzJodmxoRmdpTFZmNkhJR3lCTEc5dUd6Y3o5bnJudk9ZSFdBUlVIcTY5V1VqczRYUnlyMVMwMmxyZFgwZUlYNk56ZUE?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2017-12-12T08:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "자양강장제 카페인 제한 규제 53년만에 폐지키로 &nbsp;&nbsp; 복지뉴스",
       "reviewStatus": "미검토"
     },
     {
