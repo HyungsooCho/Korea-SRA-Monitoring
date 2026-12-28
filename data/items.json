@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T01:28:07.028Z",
-  "feedFailures": 1,
+  "updatedAt": "2026-12-28T07:44:54.655Z",
+  "feedFailures": 0,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZjl0dFhCSTBhZnI5b0sxNFMwQ0tmUldmeW9QWGE4M2JvcGNCbnlEUGM0ZERTcG1YTnRYNmN2VnlQbmh3TzluaDRVcEFxMXlPYkdtUkxaV3JBZmJvTVlFTA?oc=5",
@@ -1813,6 +1813,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "이재명 대통령, 공공의료 재투자 '설탕세' 정치권·의료계 뭇매…\"기대 효과 미비·서민증세 불과\" &nbsp;&nbsp; MEDI:GATE NEWS",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkTFFwS2Y3QVpsY0h1T0cwRmppcWNULU1QdVNBSF9VSEdFUmNObTVWNUZhY3k3R2NtQzRLZTJ4SGlXZ0VQNnNjeFlkUEkza0xPaHptVHRFTHlicnRkNkZwUGtVdDlOOWZnVVdhWlctQVo4WWNydTNV0gFmQVVfeXFMT3pJaEhRWEY2OGJhd3Y1YlBJWmhFMXRJT1g3OVpuRXpON2VReVYza3piNXNrUHVLTTlBM2FkUERROGlZQ3AzR0d6Ql9tbm5GaWk0V0c0Vy1uNGZpQ2tLUVpialJRNURB?oc=5",
+      "title": "“설탕 줄여라” 설탕세 입법 개시…함량 높으면 부담금 최대 28배 - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkTFFwS2Y3QVpsY0h1T0cwRmppcWNULU1QdVNBSF9VSEdFUmNObTVWNUZhY3k3R2NtQzRLZTJ4SGlXZ0VQNnNjeFlkUEkza0xPaHptVHRFTHlicnRkNkZwUGtVdDlOOWZnVVdhWlctQVo4WWNydTNV0gFmQVVfeXFMT3pJaEhRWEY2OGJhd3Y1YlBJWmhFMXRJT1g3OVpuRXpON2VReVYza3piNXNrUHVLTTlBM2FkUERROGlZQ3AzR0d6Ql9tbm5GaWk0V0c0Vy1uNGZpQ2tLUVpialJRNURB?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-03T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“설탕 줄여라” 설탕세 입법 개시…함량 높으면 부담금 최대 28배 &nbsp;&nbsp; 동아일보",
       "reviewStatus": "미검토"
     },
     {
