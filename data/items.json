@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-27T18:57:23.626Z",
-  "feedFailures": 0,
+  "updatedAt": "2026-12-28T01:28:07.028Z",
+  "feedFailures": 1,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZjl0dFhCSTBhZnI5b0sxNFMwQ0tmUldmeW9QWGE4M2JvcGNCbnlEUGM0ZERTcG1YTnRYNmN2VnlQbmh3TzluaDRVcEFxMXlPYkdtUkxaV3JBZmJvTVlFTA?oc=5",
+      "title": "미·유럽서 '초가공식품' 규제 논의…\"K푸드 수출 제약 대비해야\" - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZjl0dFhCSTBhZnI5b0sxNFMwQ0tmUldmeW9QWGE4M2JvcGNCbnlEUGM0ZERTcG1YTnRYNmN2VnlQbmh3TzluaDRVcEFxMXlPYkdtUkxaV3JBZmJvTVlFTA?oc=5",
+      "source": "Google News KR: 식품 규제",
+      "date": "2026-12-27T22:10:00.000Z",
+      "topics": [
+        "Ultra-processed foods (UPFs)"
+      ],
+      "summary": "미·유럽서 '초가공식품' 규제 논의…\"K푸드 수출 제약 대비해야\" &nbsp;&nbsp; 아시아경제",
+      "reviewStatus": "미검토"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55VVFjUUxURmZ2WWRpRnp3SVRXODFXWHVWekVpYWJOanNsdVNOTXVaRzc1LTVDLXFta1o5SW50Y3JVVXJ6a3ZrNkwzY2hOdGU1bGgw?oc=5",
       "title": "네덜란드, 설탕 함유량 비례 차등 세율 도입…유럽 설탕세 정밀화 흐름 선도 - 유스연합",
