@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:37:23.690Z",
+  "updatedAt": "2026-12-29T13:16:15.080Z",
   "feedFailures": 0,
   "items": [
     {
@@ -360,6 +360,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "설탕 들어가면 전부 과세?…프랑스 ‘설탕세’ 확대에 업계 반발 &nbsp;&nbsp; 아시아투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xV3BPVEJjcXBKMnRkMHlRSHY1OWN6Z25fYUd4c1dYZ0JCU3Y5ZER3UlV0NnlIaW9RMnY1NjBaT0RUb2JnZVh5Q04zTHloQXBSV1c2SHhKOA?oc=5",
+      "title": "소아청소년과학회, '설탕세' 도입 논의 촉구…\"어린이 건강 위한 정책 필요\" - MEDI:GATE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xV3BPVEJjcXBKMnRkMHlRSHY1OWN6Z25fYUd4c1dYZ0JCU3Y5ZER3UlV0NnlIaW9RMnY1NjBaT0RUb2JnZVh5Q04zTHloQXBSV1c2SHhKOA?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-10-21T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "소아청소년과학회, '설탕세' 도입 논의 촉구…\"어린이 건강 위한 정책 필요\" &nbsp;&nbsp; MEDI:GATE NEWS",
       "reviewStatus": "미검토"
     },
     {
@@ -1765,6 +1777,18 @@
         "PFAS"
       ],
       "summary": "화학연, PFAS 등 환경오염물질 한 번에 검출하는 미세칩 개발 &nbsp;&nbsp; BBS불교방송",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQN0pEdVQ1SWZEVjloTFZKQ3hzU0ItdTFIdFVDVG0zMWZ2OEFOT1oyR21XekhPMHFDZTNJZFdvcG4xb2ZkaTAzcVRVV2w4UlF3dHJHRnFYemxpUdIBX0FVX3lxTE84am9ZY3NkVS1MZUpnMXJPRUZmOEZLQTh5dWhxM2VJZFN5UmNmM213cC0tSlhpTDJMa2dWOWM2SXc1YnpLMGd3U3ZFbE9fclFOUWFncjF3SHVyUDloMDE0?oc=5",
+      "title": "건강세? 설탕세? 설탕 부담금?···‘예방 정책 vs 소비자 부담’ 논쟁 본격화 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQN0pEdVQ1SWZEVjloTFZKQ3hzU0ItdTFIdFVDVG0zMWZ2OEFOT1oyR21XekhPMHFDZTNJZFdvcG4xb2ZkaTAzcVRVV2w4UlF3dHJHRnFYemxpUdIBX0FVX3lxTE84am9ZY3NkVS1MZUpnMXJPRUZmOEZLQTh5dWhxM2VJZFN5UmNmM213cC0tSlhpTDJMa2dWOWM2SXc1YnpLMGd3U3ZFbE9fclFOUWFncjF3SHVyUDloMDE0?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-02-07T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "건강세? 설탕세? 설탕 부담금?···‘예방 정책 vs 소비자 부담’ 논쟁 본격화 &nbsp;&nbsp; 경향신문",
       "reviewStatus": "미검토"
     },
     {
