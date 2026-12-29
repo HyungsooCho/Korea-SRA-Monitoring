@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:03:21.879Z",
+  "updatedAt": "2026-12-29T07:37:23.690Z",
   "feedFailures": 0,
   "items": [
     {
@@ -228,6 +228,18 @@
         "PFAS"
       ],
       "summary": "'영원한 화학물질' PFAS 규제 지나치게 느려…암·생식기능 장애 등 건강위험 우려 &nbsp;&nbsp; 메디컬투데이",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQLUpSWDgxVXFRNXB1dzRlWTR6cTctUHJGRkQ1dE5OMGd6UEdOcnpySklPN2hzVDE1UlV4UDVPdGJZNG5vTW00ZnZiRmw1VmJYQVZRcHE3MUJzS1czajlWTQ?oc=5",
+      "title": "[속보] 독일 연립정부 “설탕세 도입 2028년으로 연기” - 조세금융신문",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQLUpSWDgxVXFRNXB1dzRlWTR6cTctUHJGRkQ1dE5OMGd6UEdOcnpySklPN2hzVDE1UlV4UDVPdGJZNG5vTW00ZnZiRmw1VmJYQVZRcHE3MUJzS1czajlWTQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-11-12T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "[속보] 독일 연립정부 “설탕세 도입 2028년으로 연기” &nbsp;&nbsp; 조세금융신문",
       "reviewStatus": "미검토"
     },
     {
