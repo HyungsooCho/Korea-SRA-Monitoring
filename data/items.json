@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T01:19:05.976Z",
-  "feedFailures": 0,
+  "updatedAt": "2026-12-30T07:26:04.240Z",
+  "feedFailures": 2,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FM0pSMmtlQzl0QUt1SlpaTFR3bkpoQzVwdm4zT1FuWGhoRFlDZ0ZyZExXQjBPbzd3RWlOQWRxeGMzclBjRUltNks0Yjh1WjgxcXUyYkpkejJ1UVdYYXc?oc=5",
+      "title": "한국인 혈액 속 과불화화합물(PFAS), 어패류·채소류 섭취와 연관 - 기후에너지데이터뱅크",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FM0pSMmtlQzl0QUt1SlpaTFR3bkpoQzVwdm4zT1FuWGhoRFlDZ0ZyZExXQjBPbzd3RWlOQWRxeGMzclBjRUltNks0Yjh1WjgxcXUyYkpkejJ1UVdYYXc?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2026-12-30T02:10:03.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "한국인 혈액 속 과불화화합물(PFAS), 어패류·채소류 섭취와 연관 &nbsp;&nbsp; 기후에너지데이터뱅크",
+      "reviewStatus": "미검토"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZjl0dFhCSTBhZnI5b0sxNFMwQ0tmUldmeW9QWGE4M2JvcGNCbnlEUGM0ZERTcG1YTnRYNmN2VnlQbmh3TzluaDRVcEFxMXlPYkdtUkxaV3JBZmJvTVlFTA?oc=5",
       "title": "미·유럽서 '초가공식품' 규제 논의…\"K푸드 수출 제약 대비해야\" - 아시아경제",
