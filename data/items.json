@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:29:40.418Z",
+  "updatedAt": "2027-01-01T13:10:57.096Z",
   "feedFailures": 0,
   "items": [
     {
@@ -48,6 +48,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "네덜란드, 설탕 함유량 비례 차등 세율 도입…유럽 설탕세 정밀화 흐름 선도 &nbsp;&nbsp; 얼리어답터뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBpQ19DQ1F0OVBhU0ZNWjFKMDhqcURUU2FycVFsTERvSmNLVVRTOFI3NnExemxnYjhld3RuRmFCcEw4cVE?oc=5",
+      "title": "설탕 함유량 비례 차등 과세…네덜란드, 가공식품 전반 설탕세 개편 추진 - 한국공공정책신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBpQ19DQ1F0OVBhU0ZNWjFKMDhqcURUU2FycVFsTERvSmNLVVRTOFI3NnExemxnYjhld3RuRmFCcEw4cVE?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-12-19T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "설탕 함유량 비례 차등 과세…네덜란드, 가공식품 전반 설탕세 개편 추진 &nbsp;&nbsp; 한국공공정책신문",
       "reviewStatus": "미검토"
     },
     {
