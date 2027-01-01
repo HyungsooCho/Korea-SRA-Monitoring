@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T13:10:57.096Z",
-  "feedFailures": 0,
+  "updatedAt": "2027-01-01T19:01:23.258Z",
+  "feedFailures": 2,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FM0pSMmtlQzl0QUt1SlpaTFR3bkpoQzVwdm4zT1FuWGhoRFlDZ0ZyZExXQjBPbzd3RWlOQWRxeGMzclBjRUltNks0Yjh1WjgxcXUyYkpkejJ1UVdYYXc?oc=5",
@@ -2017,6 +2017,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "이재명 대통령 \"설탕세 아닌 설탕 부담금 의견 물은 것\"‥잇따라 정정 요청 &nbsp;&nbsp; MBC 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93aktTcjBaVWxuNVA5OHJ1T01RLVFpZzUxUW92WnZZNkJuYWxDeUF6bzZaR3dlaVlkWUFXZGdKakRFUG1pVkpIMUJpZnNmSW5zZ3NhWnF0bnREZ9IBX0FVX3lxTE9QbzFxLVhQdXByTVJXXzFvQXFWd2NjdUt6ZlpfOTZPUi04UFdtR0R0Y2RDcy1XcWZtUVk3bWJlbTRKOGw3bmpGdG9hZktndkV6aGpETHRSaTI2d25DUGhB?oc=5",
+      "title": "‘설탕세’ 논란 재점화, 식품업계 “소비자 부담 불가피”···“다음은 소금세?” 반응도 - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93aktTcjBaVWxuNVA5OHJ1T01RLVFpZzUxUW92WnZZNkJuYWxDeUF6bzZaR3dlaVlkWUFXZGdKakRFUG1pVkpIMUJpZnNmSW5zZ3NhWnF0bnREZ9IBX0FVX3lxTE9QbzFxLVhQdXByTVJXXzFvQXFWd2NjdUt6ZlpfOTZPUi04UFdtR0R0Y2RDcy1XcWZtUVk3bWJlbTRKOGw3bmpGdG9hZktndkV6aGpETHRSaTI2d25DUGhB?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "‘설탕세’ 논란 재점화, 식품업계 “소비자 부담 불가피”···“다음은 소금세?” 반응도 &nbsp;&nbsp; 경향신문",
       "reviewStatus": "미검토"
     },
     {
