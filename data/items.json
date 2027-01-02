@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:13:45.425Z",
-  "feedFailures": 1,
+  "updatedAt": "2027-01-02T13:01:41.781Z",
+  "feedFailures": 0,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94UEo1MEFOUW1qVGRSbDcxdzZWQ3B3TEdmaDVhWGZ3TjNmVnk4R1RxODRweG1pWGFkUHZkbXdrS0VvdWNUVnZ6VHVxbm55NUJGeUtVV1huVDAwb28zZjdING1PY1o2LWdIV0xfc213?oc=5",
@@ -12,6 +12,18 @@
         "PFAS"
       ],
       "summary": "뉴멕시코 식품 160개 검사…일부서 PFAS 검출 &nbsp;&nbsp; 팸타임스 FAM Times",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOelozd0RIUDdoY0tycVFnOXZzVDBCWDVJOEFQRGgtcTg4cllFck9adkFzYU1CSWhjanVvTHpsZGtVa2pnRDFrcjhBVmhabG95MW0xeVpyTGNVaTJxdXZPN00ybFJQb0o0d2dYMVhWN1ZhV2Rhel9rSnhfVzdCSXdWN1Q1b0VzdEdyd2tvNGoyaW15TTRZcE1ZU2lVT3M3eHZJcjhjZFVLcUN3cl9WX21GdkpYWDZSX2dyTG1wSl9GNXV3QklxRGpndHZGaXNyTGNLd2h0TG0yaTd2YmxycERZd3lWdW9lTGt3WUYtTlhQWlE2Qm5NRzQ4LVVFV2t0SU0?oc=5",
+      "title": "민주당, ‘설탕세’ 입법 추진…첨가당 함량별 과금체계 도입 > 뉴스 - 한의신문",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOelozd0RIUDdoY0tycVFnOXZzVDBCWDVJOEFQRGgtcTg4cllFck9adkFzYU1CSWhjanVvTHpsZGtVa2pnRDFrcjhBVmhabG95MW0xeVpyTGNVaTJxdXZPN00ybFJQb0o0d2dYMVhWN1ZhV2Rhel9rSnhfVzdCSXdWN1Q1b0VzdEdyd2tvNGoyaW15TTRZcE1ZU2lVT3M3eHZJcjhjZFVLcUN3cl9WX21GdkpYWDZSX2dyTG1wSl9GNXV3QklxRGpndHZGaXNyTGNLd2h0TG0yaTd2YmxycERZd3lWdW9lTGt3WUYtTlhQWlE2Qm5NRzQ4LVVFV2t0SU0?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2027-01-01T20:47:55.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "민주당, ‘설탕세’ 입법 추진…첨가당 함량별 과금체계 도입 > 뉴스 &nbsp;&nbsp; 한의신문",
       "reviewStatus": "미검토"
     },
     {
@@ -2053,6 +2065,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "이재명 대통령 \"설탕세 아닌 설탕 부담금 의견 물은 것\"‥잇따라 정정 요청 &nbsp;&nbsp; MBC 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94UEx0N2ctYVExbHBKY25YUXhiWlRSZ3RlSXk5RURfV2RoOGVqSE9Vd1V0QXMzaWttVE5jbmd6RG9LcTF2NzRoUlFJZHg1cFk0dFNPcVpqcjhBMUpNZ0tlZ3NzT09ISFRIZUlJ?oc=5",
+      "title": "이재명, SNS로 ‘설탕세’ 꺼냈다…“공공의료에 재투자” - 주간조선",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94UEx0N2ctYVExbHBKY25YUXhiWlRSZ3RlSXk5RURfV2RoOGVqSE9Vd1V0QXMzaWttVE5jbmd6RG9LcTF2NzRoUlFJZHg1cFk0dFNPcVpqcjhBMUpNZ0tlZ3NzT09ISFRIZUlJ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-01-28T08:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "이재명, SNS로 ‘설탕세’ 꺼냈다…“공공의료에 재투자” &nbsp;&nbsp; 주간조선",
       "reviewStatus": "미검토"
     },
     {
