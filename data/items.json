@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-02T01:16:24.620Z",
-  "feedFailures": 0,
+  "updatedAt": "2027-01-02T07:13:45.425Z",
+  "feedFailures": 1,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94UEo1MEFOUW1qVGRSbDcxdzZWQ3B3TEdmaDVhWGZ3TjNmVnk4R1RxODRweG1pWGFkUHZkbXdrS0VvdWNUVnZ6VHVxbm55NUJGeUtVV1huVDAwb28zZjdING1PY1o2LWdIV0xfc213?oc=5",
+      "title": "뉴멕시코 식품 160개 검사…일부서 PFAS 검출 - 팸타임스 FAM Times",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94UEo1MEFOUW1qVGRSbDcxdzZWQ3B3TEdmaDVhWGZ3TjNmVnk4R1RxODRweG1pWGFkUHZkbXdrS0VvdWNUVnZ6VHVxbm55NUJGeUtVV1huVDAwb28zZjdING1PY1o2LWdIV0xfc213?oc=5",
+      "source": "Google News KR: PFAS",
+      "date": "2027-01-02T05:13:39.000Z",
+      "topics": [
+        "PFAS"
+      ],
+      "summary": "뉴멕시코 식품 160개 검사…일부서 PFAS 검출 &nbsp;&nbsp; 팸타임스 FAM Times",
+      "reviewStatus": "미검토"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FM0pSMmtlQzl0QUt1SlpaTFR3bkpoQzVwdm4zT1FuWGhoRFlDZ0ZyZExXQjBPbzd3RWlOQWRxeGMzclBjRUltNks0Yjh1WjgxcXUyYkpkejJ1UVdYYXc?oc=5",
       "title": "한국인 혈액 속 과불화화합물(PFAS), 어패류·채소류 섭취와 연관 - 기후에너지데이터뱅크",
@@ -517,6 +529,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "국민 80% 설탕세 찬성…제로음료까지 과세 논란, 독일은 도입 합의 &nbsp;&nbsp; 부산경남대표방송 KNN 뉴스",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abEdMUHU3M0JDbzRhTnpjS082SU4zT25lU19lSEFUdFp3c2toUHpxYkxITXhCd1dJQVNwRmFNcVV0RnFqV1padDVKaWVmajIxaHVtMXhSWS1CY2steGVoYVJaT29BUUc1SEE?oc=5",
+      "title": "[국감] 청소년 카페인 섭취 관리 사각지대···식약처장 \"제도 논의할 때\" - 서울파이낸스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abEdMUHU3M0JDbzRhTnpjS082SU4zT25lU19lSEFUdFp3c2toUHpxYkxITXhCd1dJQVNwRmFNcVV0RnFqV1padDVKaWVmajIxaHVtMXhSWS1CY2steGVoYVJaT29BUUc1SEE?oc=5",
+      "source": "Google News KR: 카페인",
+      "date": "2026-10-13T07:00:00.000Z",
+      "topics": [
+        "Caffeine"
+      ],
+      "summary": "[국감] 청소년 카페인 섭취 관리 사각지대···식약처장 \"제도 논의할 때\" &nbsp;&nbsp; 서울파이낸스",
       "reviewStatus": "미검토"
     },
     {
@@ -1633,6 +1657,18 @@
         "Sugar Tax / Sugar-sweetened beverages"
       ],
       "summary": "허성무 의원, 설탕세 대안 ‘영양 등급제’ 도입 법적 근거 마련 나서 &nbsp;&nbsp; 경남도민일보",
+      "reviewStatus": "미검토"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IcmNuY0Y3a0ROTVVfVE9TWER0QjZEX1YwZy1QQWNWcDZMSHMycUpGVE5Bcy12ZGhtUmJXcndNaXRONmYwUlpweUZUdVlrdVNmTTE1S3dNY2pHUVBpQjUxSXRQcTBMQQ?oc=5",
+      "title": "“설탕세 대신 영양등급제”…허성무 의원, ‘식품 등급표시’ 법안 발의 - 푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IcmNuY0Y3a0ROTVVfVE9TWER0QjZEX1YwZy1QQWNWcDZMSHMycUpGVE5Bcy12ZGhtUmJXcndNaXRONmYwUlpweUZUdVlrdVNmTTE1S3dNY2pHUVBpQjUxSXRQcTBMQQ?oc=5",
+      "source": "Google News KR: 설탕세",
+      "date": "2026-03-23T07:00:00.000Z",
+      "topics": [
+        "Sugar Tax / Sugar-sweetened beverages"
+      ],
+      "summary": "“설탕세 대신 영양등급제”…허성무 의원, ‘식품 등급표시’ 법안 발의 &nbsp;&nbsp; 푸드투데이",
       "reviewStatus": "미검토"
     },
     {
